@@ -19,3 +19,9 @@
 - **V3-B** 对 200700 使用 Full K64，对 200601、200900 使用 Candidate K64。SemanticAware 总体 Precision / Recall / F1 为 95.19% / 82.39% / 88.33%，较 Candidate 少 25 个误报和 67 个命中。[运行 `20261205_195002_743384`](../experiments/neighborhood_v3b/20261205_195002_743384/README.md)
 
 两项使用 `splits_v1`（数据版本 `v1.0`），归档代码由 `pseudo-v3.0` 定位。运行命令、实际配置、指标口径和复跑验证见对应总结。下一阶段计划对比连通分量、方向一致性和杆线空间关联。
+
+## 2026-12-05 · pseudo-v4.1
+
+V4-A 使用 `splits_v1`（数据版本 `v1.0`）的三个验证场景，在固定原始 200700 导线预测的前提下，对 200601 和 200900 的提议点比较 0.5、1.0、2.0 m 连通分量筛选。分量保留阈值为至少 8 点且水平跨度至少 2 m。0.5 m 的总体 Precision / Recall / F1 / Macro Recall 为 96.61% / 82.31% / 88.89% / 66.76%，跨类别 Precision 为 19.39%。CoreOnly 总体 F1 为 89.38%。完整 V2 杆塔模块集成和 RandLA-Net 训练仍待开展。
+
+归档代码由 `pseudo-v4.1` 定位。执行 `/home/wwt/.venvs/whu-randla/bin/python -B scripts/pseudo_label/connectivity_v4a.py`。基线重现和全部三份 CSV 的独立复核均通过。参数、逐场景指标与限制见总结。[运行 `20261205_200019_962931`](../experiments/connectivity_v4a/20261205_200019_962931/README.md)

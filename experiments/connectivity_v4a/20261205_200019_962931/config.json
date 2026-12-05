@@ -1,0 +1,27 @@
+{
+  "run_id": "20261205_200019_962931",
+  "dataset_version": "v1.0",
+  "validation_scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ],
+  "radii": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "min_points": 8,
+  "min_horizontal_span": 2.0,
+  "knn_scale": 64,
+  "line_rule": {
+    "linearity_min": 0.8,
+    "planarity_max": 0.15,
+    "verticality_max": 0.2
+  },
+  "filter_scope": [
+    200601,
+    200900
+  ],
+  "test_data_used": false
+}
