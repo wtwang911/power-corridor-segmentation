@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "mode": "E2",
+  "epochs": 5,
+  "optimizer_steps": 1260,
+  "best_foreground_miou": 0.218302983258158,
+  "purpose": "fixed-pilot short diagnostic, not final benchmark"
+}

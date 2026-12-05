@@ -1,0 +1,72 @@
+{
+  "mode": "E2",
+  "epochs": 5,
+  "seed": 42,
+  "model": {
+    "num_layers": 4,
+    "d_out": [
+      16,
+      64,
+      128,
+      256
+    ],
+    "num_classes": 3
+  },
+  "points_per_block": 4096,
+  "batch_size": 1,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "class_weights": null,
+  "input_features": "centered XYZ",
+  "precision": "FP32",
+  "sampling": "fixed pilot blocks; shuffle order each epoch; no augmentation",
+  "validation": "full scene XY Morton blocks, score each original point exactly once, exclude fine ignore",
+  "validation_epochs": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "model_selection": "max pooled foreground mIoU",
+  "pseudo_label_version": "V5.1",
+  "pseudo_directory": "/home/wwt/projects/power-corridor/data/processed/pseudo_labels_v5_1/from_v5_20261205_201658_560350",
+  "sample_directory": "/home/wwt/projects/power-corridor/data/processed/sampling_v6/20261205_204923_312901",
+  "sample_sha256": {
+    "0040": "842d8316cdb20f9404afcfe1a6dfd0aa4a2e54b2fc7dc57bb7a1af20cbee7206",
+    "0050": "ea9ca553048faee21c80eba4b4daaa91375dac1a6249f2690eda35e0d62c75f1",
+    "0070": "9ad89d1098287df7c44da994f545c79e70fbdcff3ab9fa58c19aeaf9d5c159a6",
+    "1109": "6f6a601fe46ce253ae10c69bbfb113972d443c0a4b590f323630e1a6ef029f7a",
+    "1209": "a7fb749a1316ff80a941391cb7f3a855bc4467d5421df251213861bd1e923bd1",
+    "1318": "2f5dfb7e078d50ad6eb793e71877fabb7bd513cc11c5c31d32108afd5b826c80",
+    "1615": "73fec7575c2c7693262032a09d6c406c0e76c7803eb1dc67238dfa6ada8c0296",
+    "1622": "7bbd9721c5229d0a51cf05a343f9b09d37fde4114b8312d142ead7f43ba99ace",
+    "1917": "ebdc6c0561ab127f3ab3377a389dfce99b2c84955e9bf50a70b47b285df5a579",
+    "2408": "110e32a0b083164465ef9dd0a74b4700947bf735872b0cfe8f22836922a3a334",
+    "2525": "e599fb7862a992421ff79bf65978ac10fb2e7fef07bc20d7a82f7589fccdf800",
+    "3024": "b6714c01df902e786f049007986d34d3cfec6c22aeb4a88cc9a0fa609df7f145",
+    "3322": "13ac037ecdecce0e2b1b092fee637e1350e7bfd500ebddcddba7f184547d78e4",
+    "3722": "c470da5a3da9419c310bc45fb32aff5673b348a3cd0ea60759a395d478241fb4",
+    "3940": "b4407a0700f028a7915e38a3ad61d971e0217a0fabb2f4eafb9e552af958ace1",
+    "4032": "2dd428d9f7a9d329497bcd8b80795f6fc18beefd003363cb52243c8774af3d2c",
+    "4315": "58487706461044b789c0e84c6e8c07573a2c91ec63f1861f4a9418fb198d17a3",
+    "4324": "d8bba9c0003b8717bba60e96c8b48555f89ba5ca64a1e523e1b1104b3f166ba6",
+    "4933": "c76f510412549bfa042f4ac7d28543a996770ab74a2f7f2d3be2195449d769dc",
+    "5033": "f2781ce93420f2d4aa3390f77e75dfd54a53f97941809f8a1ce456a21bbd9a74",
+    "5536": "2cb841adf595593b91138b2ef2d480329380dfa37125103ed1b5a2db6b1b26de"
+  },
+  "split_manifest_sha256": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+  "pilot_config_sha256": "91e1e75d4539a20ea0a4f4b20ec457b7a6122f2823cce3c4b6b132a9e242b92b",
+  "upstream_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+  "upstream_remote": "https://github.com/tsunghan-wu/RandLA-Net-pytorch.git",
+  "code_sha256": {
+    "train.py": "a998e0acc4641f673b9cb69761ce7fc77f061d9fc3856c32abb88dddec661f46",
+    "evaluate.py": "bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a",
+    "dataset.py": "03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f",
+    "losses.py": "6307faaba226cf484572217f6aaad8c8b3db016819662e44ded6ab194a361986"
+  },
+  "torch": "2.10.0+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "test_data_used": false
+}

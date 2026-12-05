@@ -64,3 +64,9 @@ E1、E2、E3 在一次前向上的 Loss 分别为 1.836142、1.684577、1.726298
 运行 `20261205_204923_312901` 使用 `splits_v1`（数据版本 `v1.0`）和 `pseudo-v5.1` 修复后的训练伪标签。21 个训练场景通过数据审计，采样 252 个 4,096 点局部块，累计 1,032,192 个采样点次。实际中心类型为 Uniform 84、Tower 84、Line 53、UniformFallback 31。点次中 Background / Tower / Line / Ignore 占比为 89.68% / 3.96% / 2.06% / 4.30%。
 
 全批含目标块 141/252（55.95%），普通随机中心子组为 4/84（4.76%）。E1、E2、E3 的无有效监督块均为 0。采用 `/home/wwt/.venvs/whu-randla/bin/python -B code/randla_weak_v6/sampling.py` 复跑，三份 CSV 和 21 个索引文件逐字节一致。点次包含块间重复点，正式训练与精度评估仍待开展。[采样设置与复跑记录](../experiments/randla_v6/sampling_pilot/20261205_204923_312901/README.md)
+
+## 2026-12-05 · randla-v6-short-train
+
+首个 E2 短周期诊断 `E2_20261205_205617_903306` 使用 `splits_v1`、V5.1 伪标签和采样批次 `20261205_204923_312901` 的固定 252 块。Batch Size=1、中心化 XYZ 输入、Adam 0.001。命令为 `/home/wwt/.venvs/whu-randla/bin/python -B code/randla_weak_v6/train.py --mode E2 --epochs 5`。
+
+5 轮共完成 1,260 次更新，训练 Loss 由 0.527536 降至 0.247140。Epoch 3 的验证 Foreground mIoU 最高，为 21.83%，Tower / Line IoU 分别为 17.96% / 25.70%，三分类 mIoU 为 47.12%。验证波动明显，前景精确率较低，尚未超过 V5 几何伪标签基线。当前无法确定波动主因。最佳检查点的完整验证复核与记录一致，正式论文实验及最终测试仍待开展。[训练记录与曲线](../experiments/randla_v6/short_train/E2_20261205_205617_903306/README.md)
