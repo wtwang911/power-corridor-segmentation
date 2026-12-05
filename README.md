@@ -1,11 +1,12 @@
 # 电力廊道点云弱监督精细语义分割
 
-基于 WHU-Urban3D ALS 粗粒度标签研究 Background、Tower、Line 三分类。当前归档涵盖 V0 冻结数据集、V1 多尺度几何伪标签、[V2 语义先验与杆塔补充实验](experiments/pseudo_label_v2/20261205_193447_107705/README.md)、[V3-A 邻域构建消融](experiments/neighborhood_ablation_v3/20261205_194615_469157/README.md) 和 [V3-B 语义自适应实验](experiments/neighborhood_v3b/20261205_195002_743384/README.md)。RandLA-Net 的历史二分类短跑单独存档，V6 三分类弱监督网络仍在规划中。
+基于 WHU-Urban3D ALS 粗粒度标签研究 Background、Tower、Line 三分类。当前归档涵盖 V0 冻结数据集、V1 多尺度几何伪标签、[V2 语义先验与杆塔补充实验](experiments/pseudo_label_v2/20261205_193447_107705/README.md)、[V3-A 邻域构建消融](experiments/neighborhood_ablation_v3/20261205_194615_469157/README.md) 和 [V3-B 语义自适应实验](experiments/neighborhood_v3b/20261205_195002_743384/README.md)。RandLA-Net 的历史二分类短跑单独存档。V6 三分类弱监督已完成单批次验收和基于 V5.1 伪标签的全训练集目标感知采样，正式训练与分割精度评估仍待开展。
 
 | 入口 | 用途 |
 |---|---|
 | [冻结数据](docs/dataset_description.md) | 划分、类别映射、精标审计与本地 H5 校验 |
-| [实验日志](docs/experiment_log.md) | 几何特征、单尺度与多尺度投票结果 |
+| [实验日志](docs/experiment_log.md) | 几何、伪标签及弱监督实验记录 |
+| [V6 目标感知采样](experiments/randla_v6/sampling_pilot/20261205_204923_312901/README.md) | V5.1 数据审计、采样分布及复跑 |
 | [复现与 Git 操作](docs/version_history.md) | 独立目录复跑、提交、功能分支、标签与回退 |
 | [算法路线](docs/research_plan.md) | V0–V6 阶段及评估边界 |
 | [变更记录](CHANGELOG.md) | 已纳入版本管理的成果 |

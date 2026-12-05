@@ -58,3 +58,9 @@ E1、E2、E3 在一次前向上的 Loss 分别为 1.836142、1.684577、1.726298
 原始标签审计覆盖 `splits_v1`（数据版本 `v1.0`）的 21 个训练场景和 3 个验证场景。仅 2408 存在负数编码，共 69,581 个 `-9223372036854775808`。V5.1 仅将这些点改为 Ignore、权重 0、来源 255，剩余冲突为 0。修复后 47,908,813 点中，Background / Tower / Line / Ignore 分别为 47,172,844 / 54,670 / 56,368 / 624,931。
 
 使用 `audit_invalid_labels.py` 和 `repair_pseudo_v5_1.py` 从同一 V5 父批次复跑，两个 CSV 与 21 个本地 V5.1 NPZ 均逐字节匹配。正式训练读取 V5.1；V5 继续作为可追溯父版本。此前中断的采样批次只保留局部产物。[审计批次](../experiments/invalid_label_audit/20261205_203553_331006/audit.csv) · [修复批次](../experiments/pseudo_label_v5_1/20261205_204102_433576/README.md)
+
+## 2026-12-05 · randla-v6-sampling
+
+运行 `20261205_204923_312901` 使用 `splits_v1`（数据版本 `v1.0`）和 `pseudo-v5.1` 修复后的训练伪标签。21 个训练场景通过数据审计，采样 252 个 4,096 点局部块，累计 1,032,192 个采样点次。实际中心类型为 Uniform 84、Tower 84、Line 53、UniformFallback 31。点次中 Background / Tower / Line / Ignore 占比为 89.68% / 3.96% / 2.06% / 4.30%。
+
+全批含目标块 141/252（55.95%），普通随机中心子组为 4/84（4.76%）。E1、E2、E3 的无有效监督块均为 0。采用 `/home/wwt/.venvs/whu-randla/bin/python -B code/randla_weak_v6/sampling.py` 复跑，三份 CSV 和 21 个索引文件逐字节一致。点次包含块间重复点，正式训练与精度评估仍待开展。[采样设置与复跑记录](../experiments/randla_v6/sampling_pilot/20261205_204923_312901/README.md)
