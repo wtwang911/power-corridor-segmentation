@@ -1,0 +1,33 @@
+{
+  "run_id": "20261205_194615_469157",
+  "dataset_version": "v1.0",
+  "validation_scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ],
+  "methods": [
+    "Full",
+    "Candidate",
+    "SameSemantic"
+  ],
+  "scales": [
+    16,
+    32,
+    64
+  ],
+  "candidate_labels": [
+    200700,
+    200601,
+    200900
+  ],
+  "line_rule": {
+    "linearity_min": 0.8,
+    "planarity_max": 0.15,
+    "verticality_max": 0.2
+  },
+  "batch_size": 4096,
+  "workers": 4,
+  "git_commit": "213940fc2ac79748c4bb6aa2c43789bcf8529fe4",
+  "git_status": "?? experiments/neighborhood_ablation_v3/\n?? scripts/pseudo_label/neighborhood_ablation_v3.py"
+}

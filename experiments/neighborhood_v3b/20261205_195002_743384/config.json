@@ -1,0 +1,24 @@
+{
+  "run_id": "20261205_195002_743384",
+  "dataset_version": "v1.0",
+  "validation_scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ],
+  "previous_experiment": "/home/wwt/projects/power-corridor/experiments/neighborhood_ablation_v3/20261205_194615_469157",
+  "scale": 64,
+  "semantic_aware": {
+    "200700": "Full",
+    "200601": "Candidate",
+    "200900": "Candidate"
+  },
+  "line_rule": {
+    "linearity_min": 0.8,
+    "planarity_max": 0.15,
+    "verticality_max": 0.2
+  },
+  "diagnostic_scene": "0923",
+  "diagnostic_ply": "/home/wwt/projects/power-corridor/data/processed/v3b_visualization/20261205_195002_743384/0923_candidate_K64_diagnosis.ply",
+  "test_data_used": false
+}

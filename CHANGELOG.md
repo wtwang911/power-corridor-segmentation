@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-05 · pseudo-v3.0
+
+- 归档 V3-A 的三种邻域、三种尺度消融，以及 V3-B 的语义自适应策略和 0923 点级诊断。两项均使用冻结验证集候选点。
+- Candidate K64 将场景平均 Recall 由 58.09% 提高到 69.01%，总体 F1 由 88.89% 降至 88.37%。SemanticAware 整体 F1 为 88.33%，下一阶段计划比较空间约束对误报和真实导线保留率的影响。[V3-A](experiments/neighborhood_ablation_v3/20261205_194615_469157/README.md) · [V3-B](experiments/neighborhood_v3b/20261205_195002_743384/README.md)
+
 ## 2026-12-05 · pseudo-v2.0
 
 - 归档 V1-K64 错误来源诊断、V2-A 语义先验与 V2-B 杆塔补充消融。三个验证场景合并后 V2-B 的 Tower Precision / Recall / F1 为 80.30% / 73.19% / 76.58%。

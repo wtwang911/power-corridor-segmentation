@@ -32,6 +32,42 @@ done
 )
 ```
 
+## 复核 V3
+
+标签 `pseudo-v3.0` 定位 V3-A 和 V3-B 的已核对代码，完整提交号可用 `git rev-parse 'pseudo-v3.0^{commit}'` 获取。两项使用 `splits_v1`（数据版本 `v1.0`）及 0923、1116、2428 的原始和精标 H5。先用 `sha256sum -c data/manifests/frozen_inputs_v1.sha256` 核对本地数据。复跑环境为 Python 3.11.17，依赖版本见实验总结。[V3-A](../experiments/neighborhood_ablation_v3/20261205_194615_469157/README.md) · [V3-B](../experiments/neighborhood_v3b/20261205_195002_743384/README.md)
+
+在项目根目录执行以下命令。V3-B 的输入路径固定为原 V3-A 运行编号，因此将新生成的 V3-A 场景 CSV 复制到临时工程中的该位置。两次复跑的输出均写入临时工程。
+
+```bash
+(
+set -eu
+py=/home/wwt/.venvs/whu-randla/bin/python
+run=$(mktemp -d)
+a=experiments/neighborhood_ablation_v3/20261205_194615_469157
+b=experiments/neighborhood_v3b/20261205_195002_743384
+mkdir -p "$run/scripts/pseudo_label" "$run/scripts/geometry" "$run/data/processed"
+cp scripts/pseudo_label/{neighborhood_ablation_v3,diagnose_v3b}.py "$run/scripts/pseudo_label/"
+cp scripts/geometry/extract_features.py "$run/scripts/geometry/"
+ln -s "$PWD/data/raw" "$run/data/raw"
+for name in fine_labeled_v1 splits_v1; do
+  ln -s "$PWD/data/processed/$name" "$run/data/processed/$name"
+done
+"$py" -B "$run/scripts/pseudo_label/neighborhood_ablation_v3.py"
+a_run=$(find "$run/experiments/neighborhood_ablation_v3" -mindepth 1 -maxdepth 1 -type d)
+for file in scene_metrics.csv summary_metrics.csv line_neighborhood_diagnostics.csv; do
+  cmp "$a/$file" "$a_run/$file"
+done
+mkdir -p "$run/$a"
+cp "$a_run/scene_metrics.csv" "$run/$a/"
+"$py" -B "$run/scripts/pseudo_label/diagnose_v3b.py"
+for file in scene_metrics.csv summary_metrics.csv; do
+  cmp "$b/$file" "$run"/experiments/neighborhood_v3b/*/"$file"
+done
+)
+```
+
+五份 CSV 应与归档文件逐字节一致。JSON 中的运行编号、Git 元数据或绝对路径随复跑环境变化。点级诊断 PLY 存在本地，复跑时可在临时工程的 `data/processed/v3b_visualization/` 查看。
+
 ## 日常操作
 
 ```bash
