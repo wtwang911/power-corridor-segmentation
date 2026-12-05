@@ -8,3 +8,7 @@
 两项使用 splits_v1，原始运行时的项目 Git 哈希、命令行历史均未记录。本次复跑使用 Python 3.11.17 和根目录 requirements.txt；几何与投票流程无随机采样。由标签 `v1.0.0` 定位复核代码，运行步骤见版本说明。
 
 后续在 experiments/<新编号>/README.md 记录实验目的、算法版本、运行前 `git rev-parse HEAD`、数据划分与校验清单、依赖版本、设备、种子、配置、完整命令、评估范围及指标定义、结果路径、结论与局限；将摘要追加到本表，同时更新 CHANGELOG。
+
+## 2026-12-05 · pseudo-v2.0
+
+运行 `20261205_193447_107705` 使用 splits_v1（数据版本 v1.0）的三个验证场景。归档代码由 `pseudo-v2.0` 定位。运行命令为 `/home/wwt/.venvs/whu-randla/bin/python scripts/pseudo_label/pilot_rules_v2.py`。K=64，Tower 来源限于 200700；补充仅作用于 Ignore，要求高差 ≥1.5 m 且竖直程度 ≥0.4 或散乱度 ≥0.12。V2-B 在候选点上的 Tower F1 为 76.58%，Precision 为 80.30%，未达到 85% 目标。逐场景表现、跨类别导线局限及复核说明见[实验总结](../experiments/pseudo_label_v2/20261205_193447_107705/README.md)。

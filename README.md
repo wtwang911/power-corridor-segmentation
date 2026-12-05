@@ -1,6 +1,6 @@
 # 电力廊道点云弱监督精细语义分割
 
-基于 WHU-Urban3D ALS 粗粒度标签研究 Background、Tower、Line 三分类。当前归档涵盖 V0 冻结数据集和 V1 多尺度几何伪标签。RandLA-Net 的历史二分类短跑单独存档，V6 三分类弱监督网络仍在规划中。
+基于 WHU-Urban3D ALS 粗粒度标签研究 Background、Tower、Line 三分类。当前归档涵盖 V0 冻结数据集、V1 多尺度几何伪标签和 [V2 语义先验与杆塔补充实验](experiments/pseudo_label_v2/20261205_193447_107705/README.md)。RandLA-Net 的历史二分类短跑单独存档，V6 三分类弱监督网络仍在规划中。
 
 | 入口 | 用途 |
 |---|---|
