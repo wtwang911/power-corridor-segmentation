@@ -68,6 +68,17 @@ done
 
 五份 CSV 应与归档文件逐字节一致。JSON 中的运行编号、Git 元数据或绝对路径随复跑环境变化。点级诊断 PLY 存在本地，复跑时可在临时工程的 `data/processed/v3b_visualization/` 查看。
 
+## 复核 V5
+
+`pseudo-v5.0` 固定统一伪标签生成与初始置信度赋权方案。运行批次为验证 `20261205_201524_815250` 和训练 `20261205_201658_560350`，使用 `splits_v1`（`v1.0`）。原始配置中的 Git HEAD 为 V4-A 提交 `0468a8dae652e27953534092bccb6fff97de0bc3`，脚本 SHA-256 可与归档代码核对。运行命令、参数、输入哈希及结果见实验总结。[V5 实验总结](../experiments/pseudo_label_v5/README.md)
+
+复核在临时工程中使用只读 H5 和既有的 K=16/32/64 特征包，依次运行生成脚本的 `--split val` 和 `--split train`。五份 CSV 与训练侧的 21 个 NPZ 均逐字节匹配。训练产物位于本地 `data/processed/pseudo_labels_v5/20261205_201658_560350/`，文件按场景编号索引。检查归档提交与脚本哈希可从项目根目录执行以下命令。
+
+```bash
+git rev-parse 'pseudo-v5.0^{commit}'
+git show pseudo-v5.0:scripts/pseudo_label/generate_pseudo_v5.py | sha256sum
+```
+
 ## 日常操作
 
 ```bash

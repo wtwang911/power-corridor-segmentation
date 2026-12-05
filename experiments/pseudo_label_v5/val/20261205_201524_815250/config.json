@@ -1,0 +1,67 @@
+{
+  "scale": 64,
+  "candidate_labels": [
+    200700,
+    200601,
+    200900
+  ],
+  "electric_label": 200700,
+  "linearity_line_min": 0.8,
+  "planarity_line_max": 0.15,
+  "verticality_line_max": 0.2,
+  "linearity_tower_min": 0.45,
+  "verticality_tower_min": 0.8,
+  "height_tower_min": 1.0,
+  "expand_height": 1.5,
+  "expand_verticality": 0.4,
+  "expand_scattering": 0.12,
+  "background_planarity_min": 0.65,
+  "background_verticality_max": 0.2,
+  "background_height_max": 0.45,
+  "background_weight": 1.0,
+  "line_weight": 1.0,
+  "tower_seed_weight": 1.0,
+  "tower_expand_weight": 0.5,
+  "ignore_weight": 0.0,
+  "algorithm_version": "V5",
+  "run_id": "20261205_201524_815250",
+  "split": "val",
+  "scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ],
+  "dataset_version": "v1.0",
+  "split_manifest_sha256": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+  "script_sha256": "97faba91a4ecb6c8be569511df3b63ce75d52927ba98a4ce9f8f809a2450c08f",
+  "git_commit": "0468a8dae652e27953534092bccb6fff97de0bc3",
+  "class_map": {
+    "0": "Background",
+    "1": "Tower",
+    "2": "Line",
+    "255": "Ignore"
+  },
+  "provenance_map": {
+    "0": "Outside_candidate_background",
+    "1": "Geometry_background",
+    "2": "Tower_seed",
+    "3": "Line_seed",
+    "4": "Tower_expansion",
+    "255": "Uncertain"
+  },
+  "statistics": {
+    "total_points": 6511249,
+    "candidate_points": 228306,
+    "background": 6357188,
+    "tower": 22181,
+    "line": 48911,
+    "ignore": 82969,
+    "tower_seed": 9898,
+    "tower_expansion": 12283,
+    "line_seed": 48911,
+    "geometry_background": 74245,
+    "outside_candidate_background": 6282943
+  },
+  "test_data_used": false,
+  "data_output": null
+}
