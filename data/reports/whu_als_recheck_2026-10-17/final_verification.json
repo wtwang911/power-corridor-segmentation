@@ -1,0 +1,30 @@
+{
+  "completed_utc": "2026-10-17T06:32:38.230038+00:00",
+  "status": "passed",
+  "raw_files_sha256_checked": 86,
+  "raw_h5_modified": false,
+  "source_index_and_semantic_values_verified_for_all_preview_points": true,
+  "translated_xyz_spotcheck_per_file": 32,
+  "total_electric_points_retained": 754472,
+  "png_integrity_checked": 35,
+  "manual_review_rows": 35,
+  "manual_judgments_all_pending": true,
+  "package_versions_unchanged": true,
+  "installed_package_count": 56,
+  "legacy_baseline_files_unchanged": 6,
+  "upstream_clean": true,
+  "dependencies_installed": false,
+  "training_or_optimizer_update_executed": false,
+  "experiment_plan_status": "awaiting_user_confirmation",
+  "primary_manual_review_working_copy": "E:/codex/Projects/Research/论文/data/reports/whu_als_recheck_2026-10-17/manual_review.csv",
+  "images_visually_reviewed": [
+    "0814.png (dense)",
+    "0050.png (sparse), after axis-layout correction"
+  ],
+  "scripts_sha256": {
+    "prepare_review.py": "b3ac605deae12fcacad4fcac857b063e1618899785cc2a87b4817fdfa7f34564",
+    "finalize.py": "5c3c8a5bc78a63597ba5f0ee9b70a5f8488f41e86bde173fd3b82963e52cea77",
+    "write_report.py": "326b509ebb672942283ea200f03a79360e198d35ea1ebf65c006f980a172a032",
+    "audit_whu.py": "61d78c4459a37e6c10b917c0a6c980eb7bb627f58f17dcaeebca9e4ed43a9ea8"
+  }
+}

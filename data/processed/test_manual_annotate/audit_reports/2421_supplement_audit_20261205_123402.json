@@ -1,0 +1,13 @@
+{
+  "scene": "2421",
+  "source_semantic": 200900,
+  "source_count": 30477,
+  "ignore_count": 182,
+  "background_count": 30295,
+  "duplicates": 0,
+  "extra_indices": 0,
+  "electric_overlap": 0,
+  "coord_errors": 0,
+  "semantic_errors": 0,
+  "passed": true
+}

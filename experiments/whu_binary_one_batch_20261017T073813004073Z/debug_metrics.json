@@ -1,0 +1,24 @@
+{
+  "confusion_matrix_gt_rows_pred_columns": [
+    [
+      748,
+      1322
+    ],
+    [
+      0,
+      2026
+    ]
+  ],
+  "valid_points": 4096,
+  "ignored_points": 0,
+  "OA": 0.67724609375,
+  "class_IoU_other_electric": [
+    0.36135265700483093,
+    0.6051373954599761
+  ],
+  "mIoU": 0.4832450262324035,
+  "electric_precision": 0.6051373954599761,
+  "electric_recall": 1.0,
+  "electric_F1": 0.7540007443245255,
+  "warning": "Same training batch after one update; not validation/test accuracy or paper evidence"
+}

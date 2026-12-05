@@ -1,0 +1,17 @@
+{
+  "output_checksums.json": "17e334249ab7547b1b826cd4b628b81f31810d9af611926c5ddecc866694c88f",
+  "baseline_parent_hashes_before.json": "d7c237e1f416028a0da1ebdae08f1142b64eb6066ace131f5c5f15241e5d57d6",
+  "checkpoint_one_step.pt": "fd3d53947c9ff1153780fa0a160db39ac37e1bd1b1994a65d3163a7d30247b1a",
+  "manual_review.csv": "befa8091f5072eb7a4291ab564aee2540110fa7d3486705207a3d632dc238092",
+  "single_batch_check.py": "4f85fa13e7f4aad40fa7ad7d0c652105c4ed64dd84236649e9d5881d960108f2",
+  "README.md": "490ef2c637dfa4b9162cc6f46953501c1512732876ef0139c11f9000750e202a",
+  "upstream_version_tsunghan.json": "42a8e41b24dc29df27ba8bf8517de0e4cd08f583d10de49fd5f5f236c91c2ba0",
+  "result.json": "57305b53621abc225b8b56673da273ad66886f459c835bcfe08f16743bb4ca02",
+  "debug_metrics.json": "a3e3c3269732e628a091d61c01fe010c2cb27ef7029a14a4d41532176f0e92b4",
+  "candidate_splits.csv": "da3ff0a881523ee79790ea784ce38a13f91126fd05e7ad020f1f253f66313b34",
+  "batch.npz": "496f34cb74d7677387687275a72d126e62fc75bf7bc91ae8ca669c102a4bd76d",
+  "environment.json": "afebeb97a62f3fdc3e8589d1cd06e8e5e017b92677509098de82e989dd3b275a",
+  "verification.json": "f601e0e6634a143e7d0b660b05158c258a71facca2c9cbf521bc4eec26eda2aa",
+  "smoke_test_tsunghan.py": "d6eb4550632ee262a0a45a6800c92b46b061453415fb5e1ab90000bd67213e60",
+  "debug_prediction.npy": "49eedea48ae0eb1fe80540e762cfa4f7b37697ece9b3edc905293258715b166b"
+}

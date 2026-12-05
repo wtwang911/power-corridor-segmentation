@@ -1,0 +1,114 @@
+{
+  "scene_count": 10,
+  "total_points": 23000838,
+  "original_annotation": 552245,
+  "supplement_annotation": 1141,
+  "labels": {
+    "background": 22762334,
+    "tower": 69729,
+    "line": 166033,
+    "ignore": 2742
+  },
+  "scenes": [
+    {
+      "scene": "0814",
+      "total": 3194737,
+      "background": 3137907,
+      "tower": 0,
+      "line": 56830,
+      "ignore": 0,
+      "original_annotation": 368094,
+      "supplement_annotation": 0
+    },
+    {
+      "scene": "0923",
+      "total": 2085685,
+      "background": 2084791,
+      "tower": 0,
+      "line": 719,
+      "ignore": 175,
+      "original_annotation": 1135,
+      "supplement_annotation": 719
+    },
+    {
+      "scene": "1116",
+      "total": 2312865,
+      "background": 2235435,
+      "tower": 21941,
+      "line": 55475,
+      "ignore": 14,
+      "original_annotation": 78340,
+      "supplement_annotation": 0
+    },
+    {
+      "scene": "1225",
+      "total": 2136951,
+      "background": 2098755,
+      "tower": 15989,
+      "line": 22182,
+      "ignore": 25,
+      "original_annotation": 38361,
+      "supplement_annotation": 0
+    },
+    {
+      "scene": "2421",
+      "total": 3144828,
+      "background": 3140394,
+      "tower": 1307,
+      "line": 2945,
+      "ignore": 182,
+      "original_annotation": 4322,
+      "supplement_annotation": 182
+    },
+    {
+      "scene": "2428",
+      "total": 2112699,
+      "background": 2107857,
+      "tower": 2346,
+      "line": 2442,
+      "ignore": 54,
+      "original_annotation": 4842,
+      "supplement_annotation": 0
+    },
+    {
+      "scene": "3729",
+      "total": 2744413,
+      "background": 2743479,
+      "tower": 419,
+      "line": 481,
+      "ignore": 34,
+      "original_annotation": 881,
+      "supplement_annotation": 53
+    },
+    {
+      "scene": "4317",
+      "total": 1627501,
+      "background": 1612072,
+      "tower": 6544,
+      "line": 7840,
+      "ignore": 1045,
+      "original_annotation": 15668,
+      "supplement_annotation": 187
+    },
+    {
+      "scene": "4725",
+      "total": 2241383,
+      "background": 2237614,
+      "tower": 1606,
+      "line": 1127,
+      "ignore": 1036,
+      "original_annotation": 3827,
+      "supplement_annotation": 0
+    },
+    {
+      "scene": "5828",
+      "total": 1399776,
+      "background": 1364030,
+      "tower": 19577,
+      "line": 15992,
+      "ignore": 177,
+      "original_annotation": 36775,
+      "supplement_annotation": 0
+    }
+  ]
+}

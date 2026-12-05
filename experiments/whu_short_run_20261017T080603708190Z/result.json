@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "epochs_completed": 5,
+  "optimizer_steps": 500,
+  "best": {
+    "epoch": 3,
+    "electric_IoU": 0.21839706121239238,
+    "loss": 0.621100735597272
+  },
+  "elapsed_seconds": 142.40909771400004,
+  "raw_and_upstream_unchanged": true,
+  "best_checkpoint_repeat_validation": "passed",
+  "warning": "Single held-out scene, mixed Electric label; not SCI benchmark evidence"
+}

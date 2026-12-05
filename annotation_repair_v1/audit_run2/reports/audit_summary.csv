@@ -1,0 +1,7 @@
+﻿scene,original_rows,original_valid_unique,original_duplicate_indices,category_counts,ignore_rows,ignore_unique,ignore_ratio,missing,overlap,within_file_duplicates,outside_rows,xyz_mismatch_rows,invalid_records
+1116,78340,78340,0,background:910; line:55479; tower:21941,0,0,0.0,14,4,0,0,0,0
+2421,4322,4322,0,background:70; line:2945; tower:1307,0,0,0.0,0,0,0,0,0,0
+2428,4842,4842,0,ignore:54; line:2441; tower:2346,54,54,0.011152416356877323,1,0,0,0,0,0
+4317,15668,15668,0,background:426; ignore:1045; line:7840; tower:6356,1045,1045,0.06669645136584121,1,0,0,0,0,0
+4725,3827,3827,0,background:58; ignore:1036; line:1127,1036,1036,0.2707081264698197,1606,0,0,0,0,0
+5828,36784,36775,0,background:1029; ignore:120; line:16001; other_electric:66; tower:19577,120,111,0.003018354860639021,0,9,0,0,0,18

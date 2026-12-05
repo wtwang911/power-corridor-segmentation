@@ -1,0 +1,3442 @@
+{
+  "0010.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2783311,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5437,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2783311
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5437
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2783311
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5437
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0020.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2639506,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          10311,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2639506
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5156
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2639506
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5156
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0030.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2760921,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5393,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2760921
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5393
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2760921
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5393
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0040.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2555155,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9982,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2555155
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4991
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2555155
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4991
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0050.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2390334,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9338,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2390334
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4669
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2390334
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4669
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0060.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3122255,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6099,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3122255
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6099
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3122255
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6099
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0070.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3121211,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6097,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3121211
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6097
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3121211
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6097
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0080.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2496018,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9751,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2496018
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4876
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2496018
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4876
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0090.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3003241,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5866,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3003241
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5866
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3003241
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5866
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0813.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2706950,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          10575,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2706950
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5288
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2706950
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5288
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0814.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3194737,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6240,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3194737
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6240
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3194737
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6240
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "0923.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2085685,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8148,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2085685
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4074
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2085685
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4074
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1109.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2401208,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9380,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2401208
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4690
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2401208
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4690
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1116.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2312865,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9035,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2312865
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4518
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2312865
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4518
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1205.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1328904,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5192,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1328904
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5192
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1328904
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5192
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1207.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1816571,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7096,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1816571
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3548
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1816571
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3548
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1209.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2179298,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8513,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2179298
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4257
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2179298
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4257
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1225.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2136951,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8348,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2136951
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4174
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2136951
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4174
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1318.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1865650,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7288,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1865650
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3644
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1865650
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3644
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1515.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2814424,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5497,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2814424
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5497
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2814424
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5497
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1519.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2404582,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9393,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2404582
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4697
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2404582
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4697
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1520.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3454270,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6747,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3454270
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6747
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3454270
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6747
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1523.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2102550,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8214,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2102550
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4107
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2102550
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4107
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1615.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          996773,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7788,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          996773
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3894
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          996773
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3894
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1622.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2928557,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5720,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2928557
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5720
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2928557
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5720
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1721.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2348812,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9176,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2348812
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4588
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2348812
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4588
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1824.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2145514,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8381,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2145514
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4191
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2145514
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4191
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "1917.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3497104,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6831,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3497104
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6831
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3497104
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6831
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2123.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2360868,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9223,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2360868
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4612
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2360868
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4612
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2127.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2768563,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5408,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2768563
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5408
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2768563
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5408
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2222.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1227134,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          4794,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1227134
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4794
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1227134
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4794
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2318.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3258336,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6364,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3258336
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6364
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3258336
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6364
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2320.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          447927,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          3500,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          447927
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3500
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          447927
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3500
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2321.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2631509,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          10280,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2631509
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5140
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2631509
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5140
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2322.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1802807,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7043,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1802807
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3522
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1802807
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3522
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2323.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2187856,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8547,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2187856
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4274
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2187856
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4274
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2325.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2982689,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5826,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2982689
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5826
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2982689
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5826
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2327.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2490908,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9731,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2490908
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4866
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2490908
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4866
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2408.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2123368,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8295,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2123368
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4148
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2123368
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4148
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2409.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2617465,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          10225,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2617465
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5113
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2617465
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5113
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2421.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3144828,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6143,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3144828
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6143
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3144828
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6143
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2428.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2112699,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8253,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2112699
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4127
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2112699
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4127
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2518.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2884925,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5635,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2884925
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5635
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2884925
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5635
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2519.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          874993,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6836,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          874993
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3418
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          874993
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3418
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2523.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2383963,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9313,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2383963
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4657
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2383963
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4657
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2525.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2519523,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9842,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2519523
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4921
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2519523
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4921
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2707.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2579035,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          10075,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2579035
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5038
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2579035
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5038
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2828.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2729590,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          10663,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2729590
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5332
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2729590
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5332
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2911.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1921600,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7507,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1921600
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3754
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1921600
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3754
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2914.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1082782,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          4230,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1082782
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4230
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1082782
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4230
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2916.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3102078,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6059,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3102078
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6059
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3102078
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6059
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2919.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2091048,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8169,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2091048
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4085
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2091048
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4085
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2921.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2296125,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8970,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2296125
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4485
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2296125
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4485
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "2950.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1580563,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6175,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1580563
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6175
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1580563
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6175
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3016.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3343607,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6531,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3343607
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6531
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3343607
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6531
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3024.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3409767,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6660,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3409767
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6660
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3409767
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6660
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3116.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3821591,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7465,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3821591
+        ],
+        "dtype": "int64",
+        "chunks": [
+          7465
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3821591
+        ],
+        "dtype": "int64",
+        "chunks": [
+          7465
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3217.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1912230,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7470,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1912230
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3735
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1912230
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3735
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3322.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2637911,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          10305,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2637911
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5153
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2637911
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5153
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3529.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2942584,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5748,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2942584
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5748
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2942584
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5748
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3722.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2726661,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          10652,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2726661
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5326
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2726661
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5326
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3724.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2591243,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          10123,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2591243
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5062
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2591243
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5062
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3727.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2101579,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8210,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2101579
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4105
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2101579
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4105
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3728.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2298833,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8980,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2298833
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4490
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2298833
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4490
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3729.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2744413,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5361,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2744413
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5361
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2744413
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5361
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3730.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3541048,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6917,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3541048
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6917
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3541048
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6917
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3830.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1992121,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7782,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1992121
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3891
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1992121
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3891
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3917.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2487334,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9717,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2487334
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4859
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2487334
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4859
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3922.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3059398,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5976,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3059398
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5976
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3059398
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5976
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "3940.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1237516,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          4835,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1237516
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4835
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1237516
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4835
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4025.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1564667,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6112,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1564667
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6112
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1564667
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6112
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4032.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1885314,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7365,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1885314
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3683
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1885314
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3683
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4119.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          3016910,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5893,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          3016910
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5893
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          3016910
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5893
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4314.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1442571,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5636,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1442571
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5636
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1442571
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5636
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4315.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1387072,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5419,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1387072
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5419
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1387072
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5419
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4316.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1201712,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          4695,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1201712
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4695
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1201712
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4695
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4317.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1627501,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6358,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1627501
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6358
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1627501
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6358
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4324.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2037728,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7960,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2037728
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3980
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2037728
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3980
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4725.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2241383,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8756,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2241383
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4378
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2241383
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4378
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4929.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1890205,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7384,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1890205
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3692
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1890205
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3692
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4930.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2247202,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          8779,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2247202
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4390
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2247202
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4390
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "4933.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          2437559,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          9522,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          2437559
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4761
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          2437559
+        ],
+        "dtype": "int64",
+        "chunks": [
+          4761
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "5033.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1989207,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7771,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1989207
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3886
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1989207
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3886
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "5232.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1827805,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          7140,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1827805
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3570
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1827805
+        ],
+        "dtype": "int64",
+        "chunks": [
+          3570
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "5536.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1581897,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          6180,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1581897
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6180
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1581897
+        ],
+        "dtype": "int64",
+        "chunks": [
+          6180
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  },
+  "5828.h5": {
+    "datasets": {
+      "coords": {
+        "shape": [
+          1399776,
+          3
+        ],
+        "dtype": "float64",
+        "chunks": [
+          5468,
+          1
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "instances": {
+        "shape": [
+          1399776
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5468
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      },
+      "semantics": {
+        "shape": [
+          1399776
+        ],
+        "dtype": "int64",
+        "chunks": [
+          5468
+        ],
+        "compression": "gzip",
+        "attributes": {}
+      }
+    },
+    "root_attributes": {}
+  }
+}

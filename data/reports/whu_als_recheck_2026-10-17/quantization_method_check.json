@@ -1,0 +1,9 @@
+{
+  "multiplication_formula": "np.rint(float64_xyz * 1000).astype(int64)",
+  "matched_unique_bins_multiply": 3107166,
+  "division_formula": "np.rint(float64_xyz / 0.001).astype(int64)",
+  "matched_unique_bins_divide": 3107166,
+  "legacy_report_count": 3107083,
+  "legacy_implementation_not_recorded": true,
+  "note": "Both current float64 multiplication/division formulas agree. Historical result differs by 83 bins; cause is unverified, not assigned to floating-point effects without evidence. Raw hashes match; exact XYZ matching is the primary overlap evidence."
+}

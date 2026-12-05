@@ -1,0 +1,60 @@
+{
+  "time": "2026-12-01T16:46:29.404400",
+  "candidate_semantics": [
+    200700
+  ],
+  "scenes": {
+    "3729": {
+      "source_count": 881,
+      "categories": {
+        "background": 0,
+        "tower": 391,
+        "line": 471,
+        "ignore": 19
+      },
+      "covered_unique": 881,
+      "overlaps": [],
+      "missing_count": 0,
+      "missing_indices": [],
+      "extra_count": 0,
+      "extra_indices": [],
+      "errors": [],
+      "passed": true
+    },
+    "0814": {
+      "source_count": 368094,
+      "categories": {
+        "background": 311264,
+        "tower": 0,
+        "line": 56830,
+        "ignore": 0
+      },
+      "covered_unique": 368094,
+      "overlaps": [],
+      "missing_count": 0,
+      "missing_indices": [],
+      "extra_count": 0,
+      "extra_indices": [],
+      "errors": [],
+      "passed": true
+    },
+    "0923": {
+      "source_count": 1135,
+      "categories": {
+        "background": 960,
+        "tower": 0,
+        "line": 0,
+        "ignore": 175
+      },
+      "covered_unique": 1135,
+      "overlaps": [],
+      "missing_count": 0,
+      "missing_indices": [],
+      "extra_count": 0,
+      "extra_indices": [],
+      "errors": [],
+      "passed": true
+    }
+  },
+  "overall_pass": true
+}

@@ -1,0 +1,14 @@
+{
+  "status": "ready",
+  "optimizer_steps": 0,
+  "gpu_model_executed": false,
+  "validation_blocks": 565,
+  "validation_scored_points": 2312865,
+  "validation_electric_points": 78340,
+  "target_coverage_exactly_once": true,
+  "source_files": [
+    "1318.h5",
+    "4324.h5",
+    "1116.h5"
+  ]
+}

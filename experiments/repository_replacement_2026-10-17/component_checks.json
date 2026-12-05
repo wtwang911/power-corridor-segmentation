@@ -1,0 +1,53 @@
+{
+  "core_semantic_checks": {
+    "local_max_pool": "passed",
+    "nearest_neighbor_interpolation": "passed",
+    "locse_10_dimensions": "passed",
+    "attention_neighbor_normalization_and_weighted_sum": "passed",
+    "five_layer_probe": {
+      "failed_as_expected": true,
+      "error": "Given groups=1, weight of size [128, 256, 1, 1], expected input[1, 160, 1024, 1] to have 256 channels, but got 160 channels instead"
+    },
+    "bn_momentum_semantics": {
+      "pytorch_momentum": 0.99,
+      "running_mean_after_mean10_batch": 9.899999618530273,
+      "tf_momentum_099_expected_running_mean": 0.1,
+      "not_numerically_identical": true
+    }
+  },
+  "confirmed_upstream_pipeline_issues": {
+    "metric_keyword_only_error": {
+      "confirmed": true,
+      "error": "too many positional arguments",
+      "signature": "(y_true, y_pred, *, labels=None, sample_weight=None, normalize=None)"
+    },
+    "class_weights_rank_error": {
+      "confirmed": true,
+      "error": "weight tensor should be defined either for all 3 classes or no classes but got weight tensor of shape: [1, 3]"
+    },
+    "class_zero_discarded": {
+      "confirmed": true,
+      "input_points": 2,
+      "valid_points": 1,
+      "reason": "Correct for SemanticKITTI convention; incorrect for WHU class 0 vehicle mapping"
+    },
+    "negative_ignore_not_supported": {
+      "confirmed": true,
+      "error": "index -100 is out of bounds for dimension 0 with size 4"
+    },
+    "original_data_pipeline_import": {
+      "confirmed": true,
+      "error": "No module named 'pandas'"
+    }
+  },
+  "compilers": {
+    "g++": null,
+    "gcc": null,
+    "nvcc": null
+  },
+  "upstream_modified": false,
+  "extensions_built": false,
+  "dependencies_installed": false,
+  "optimizer_steps": 0,
+  "note": "Negative probes intentionally reproduce compatibility issues; no upstream fixes or model training performed."
+}

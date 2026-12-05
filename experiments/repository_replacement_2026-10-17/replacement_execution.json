@@ -1,0 +1,79 @@
+{
+  "started_utc": "2026-10-17T05:45:55.181339+00:00",
+  "old_repository": "https://github.com/idsia-robotics/RandLA-Net-pytorch.git",
+  "old_commit": "322e0f8f9d2c1443ae180bb4c48f3b54446546e6",
+  "approved_delete_target": "/home/wwt/projects/power-corridor/code/randla_net_baseline/upstream",
+  "backup": "/mnt/e/codex/Projects/Research/论文/archive/baselines/idsia_322e0f8_20261017T054425Z",
+  "backup_verified": true,
+  "new_repository": "https://github.com/tsunghan-wu/RandLA-Net-pytorch.git",
+  "new_remote_preflight": "ref: refs/heads/main\tHEAD\n75adeacdb796db07e69ba990c36409c5d3ee886b\tHEAD\n",
+  "proxy_scope": "git command only; no persistent config changed",
+  "protected_experiment_files": {
+    "experiments/path_setup_2026-10-17/smoke_2408.json": "8fcffc3101702a1ea18a88fd94ed204c1d54346859b1b1de37da01e1070a1ff0",
+    "experiments/path_setup_2026-10-17/final_verification.json": "54ea887776a70134296f23b8a233328a33eb17144e50c411d2991bb01ba344b2",
+    "experiments/path_setup_2026-10-17/smoke_0814.log": "fc215de941e38d43c2e3137a270432ce4641a4edb9d9e18a61b33f29202502a5",
+    "experiments/path_setup_2026-10-17/copy_verification.json": "7422df3c81fc3a659a74683bddb3911e2e060474229f08594dd95f50b784a4fe",
+    "experiments/path_setup_2026-10-17/pip_check.txt": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+    "experiments/path_setup_2026-10-17/smoke_0814.json": "fc215de941e38d43c2e3137a270432ce4641a4edb9d9e18a61b33f29202502a5",
+    "experiments/path_setup_2026-10-17/README.md": "11b05eaa4da794e1731891d5466f40e3523a86e2bf50f4c6b1186cb8746d45fc",
+    "experiments/path_setup_2026-10-17/smoke_2408.log": "8fcffc3101702a1ea18a88fd94ed204c1d54346859b1b1de37da01e1070a1ff0",
+    "experiments/path_setup_2026-10-17/fresh_shell.txt": "4aaf8eff0e0b313358d80311b03e4ef23bbffcf467d269c0f5df1717b4e6fcb1",
+    "experiments/path_setup_2026-10-17/whu_h5_copy_2026-10-17.csv": "fc207163807901746ce1d028cef6f7b04df856a60bef6dee6e1c40a393cbef88",
+    "experiments/path_setup_2026-10-17/commands.json": "887d120841c2705e369c75b2ffda6758863308f02b8f4f7224dae2d8dc7c394c"
+  },
+  "parent_files": [
+    {
+      "path": "/home/wwt/projects/power-corridor/code/randla_net_baseline/README.md",
+      "sha256": "f6070ccda6c870a8d33fbfde594b4aa75e6a2a8125503984b56333ef24f78dba",
+      "bytes": 6586
+    },
+    {
+      "path": "/home/wwt/projects/power-corridor/code/randla_net_baseline/requirements-core.in",
+      "sha256": "7902dd8e7f9965809669a032835e49e2ecbd1c2a7f35b402b4e58000b36baf5f",
+      "bytes": 141
+    },
+    {
+      "path": "/home/wwt/projects/power-corridor/code/randla_net_baseline/requirements-core.lock.txt",
+      "sha256": "becfab330ac6b188c57b0ad5962bbb64183fefa5f2e2af1e550eb119ada0f457",
+      "bytes": 1588
+    },
+    {
+      "path": "/home/wwt/projects/power-corridor/code/randla_net_baseline/requirements.lock.txt",
+      "sha256": "4030909b0f00f590aec8a0ec8230e6f7dfe065bbf6b4b0e1f13a0ca3581535f2",
+      "bytes": 1512
+    },
+    {
+      "path": "/home/wwt/projects/power-corridor/code/randla_net_baseline/smoke_test.py",
+      "sha256": "8c5436fe67c7d025d52fb8f5c462d96a89820b68c50be896ccc8c720e56f25cd",
+      "bytes": 6162
+    },
+    {
+      "path": "/home/wwt/projects/power-corridor/code/randla_net_baseline/upstream_version.json",
+      "sha256": "f9d4d6daf20df773bf52da7a008071e275aa5859b7e3d0bd5a8a101a17d05cb6",
+      "bytes": 780
+    }
+  ],
+  "old_deleted": true,
+  "clone_completed": true,
+  "clone_command": [
+    "git",
+    "-c",
+    "http.proxy=http://127.0.0.1:7897",
+    "-c",
+    "http.version=HTTP/1.1",
+    "clone",
+    "--branch",
+    "main",
+    "--",
+    "https://github.com/tsunghan-wu/RandLA-Net-pytorch.git",
+    "/home/wwt/projects/power-corridor/code/randla_net_baseline/upstream"
+  ],
+  "clone_exit_code": 0,
+  "new_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+  "branch": "main",
+  "remote": "origin\thttps://github.com/tsunghan-wu/RandLA-Net-pytorch.git (fetch)\norigin\thttps://github.com/tsunghan-wu/RandLA-Net-pytorch.git (push)\n",
+  "new_git_clean": true,
+  "parent_files_unchanged": true,
+  "existing_experiment_files_unchanged": true,
+  "completed_utc": "2026-10-17T05:46:05.368016+00:00"
+}

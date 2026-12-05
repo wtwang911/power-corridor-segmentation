@@ -1,0 +1,14 @@
+{
+  "README_tsunghan.md": "ca7d340380384e5032b1280fdbe3f3265368d30a8d18a8161ba4858efba8c93f",
+  "single_batch_check.py": "4f85fa13e7f4aad40fa7ad7d0c652105c4ed64dd84236649e9d5881d960108f2",
+  "requirements.lock.txt": "4030909b0f00f590aec8a0ec8230e6f7dfe065bbf6b4b0e1f13a0ca3581535f2",
+  "requirements-core.lock.txt": "becfab330ac6b188c57b0ad5962bbb64183fefa5f2e2af1e550eb119ada0f457",
+  "README.md": "f6070ccda6c870a8d33fbfde594b4aa75e6a2a8125503984b56333ef24f78dba",
+  "requirements-core.in": "7902dd8e7f9965809669a032835e49e2ecbd1c2a7f35b402b4e58000b36baf5f",
+  "short_train_whu.py": "63b4a4472282894e4fbc2830ffba4028cdb9019aec93fd1f09906a148c07cdbf",
+  "upstream_version_tsunghan.json": "42a8e41b24dc29df27ba8bf8517de0e4cd08f583d10de49fd5f5f236c91c2ba0",
+  "short_train_config.json": "f968ec04e15dba39fd14949f19d8f1bf9070332538d69950230339b2c2efd9e7",
+  "smoke_test.py": "8c5436fe67c7d025d52fb8f5c462d96a89820b68c50be896ccc8c720e56f25cd",
+  "upstream_version.json": "f9d4d6daf20df773bf52da7a008071e275aa5859b7e3d0bd5a8a101a17d05cb6",
+  "smoke_test_tsunghan.py": "d6eb4550632ee262a0a45a6800c92b46b061453415fb5e1ab90000bd67213e60"
+}

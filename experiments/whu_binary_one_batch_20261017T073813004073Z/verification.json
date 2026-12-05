@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "all_4096_source_indices_and_raw_labels_checked": true,
+  "all_centered_coordinates_exactly_reproduced_float32": true,
+  "binary_targets_recomputed_match": true,
+  "checkpoint_optimizer_states": 118,
+  "all_optimizer_step_counters": 1,
+  "raw_h5_sha256_unchanged": true,
+  "upstream_clean": true,
+  "initial_output_checksums_match": true,
+  "authorization_scope": "One debug batch from 1318.h5 only; no approval or execution of full candidate split training"
+}

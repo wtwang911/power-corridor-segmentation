@@ -1,0 +1,8 @@
+{
+  "epoch": 3,
+  "electric_IoU": 0.21839706121239238,
+  "loss": 0.621100735597272,
+  "checkpoint": "epoch_003.pt",
+  "criterion": "max full-validation Electric IoU; tie lower CE; epoch0 excluded",
+  "repeat_validation": "passed"
+}

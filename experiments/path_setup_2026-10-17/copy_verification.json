@@ -1,0 +1,231 @@
+{
+  "completed_utc": "2026-10-17T05:28:46.593097+00:00",
+  "source_workspace": "/mnt/e/codex/Projects/Research/论文",
+  "active_workspace": "/home/wwt/projects/power-corridor",
+  "venv": "/home/wwt/.venvs/whu-randla",
+  "h5_count": 86,
+  "h5_bytes": 879796244,
+  "h5_copy_hashes_match": true,
+  "all_source_h5_unchanged": true,
+  "linux_h5_mode": "0444",
+  "code_files_matched_at_copy": 52,
+  "upstream_commit": "322e0f8f9d2c1443ae180bb4c48f3b54446546e6",
+  "upstream_clean": true,
+  "excluded_code_items": [
+    "__pycache__",
+    "*.pyc"
+  ],
+  "undergraduate_archive_copied": false,
+  "packages_installed": false,
+  "training_performed": false,
+  "code_copy": [
+    {
+      "file": "README.md",
+      "sha256": "f8fd5a9347cd54c4d3a9e86cc1766f888f52c3e08a90e844d6f472e0edf622c9"
+    },
+    {
+      "file": "requirements-core.in",
+      "sha256": "7902dd8e7f9965809669a032835e49e2ecbd1c2a7f35b402b4e58000b36baf5f"
+    },
+    {
+      "file": "requirements-core.lock.txt",
+      "sha256": "becfab330ac6b188c57b0ad5962bbb64183fefa5f2e2af1e550eb119ada0f457"
+    },
+    {
+      "file": "requirements.lock.txt",
+      "sha256": "4030909b0f00f590aec8a0ec8230e6f7dfe065bbf6b4b0e1f13a0ca3581535f2"
+    },
+    {
+      "file": "smoke_test.py",
+      "sha256": "8c5436fe67c7d025d52fb8f5c462d96a89820b68c50be896ccc8c720e56f25cd"
+    },
+    {
+      "file": "upstream/.git/HEAD",
+      "sha256": "9c178bbeaa18ca935624c46d7759fead24b256ec805074faaacaa97c31164b0d"
+    },
+    {
+      "file": "upstream/.git/config",
+      "sha256": "d35e97b081745c57a4a16477ba741863a19fd519df274bff08c09ce07f89daa2"
+    },
+    {
+      "file": "upstream/.git/description",
+      "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+    },
+    {
+      "file": "upstream/.git/hooks/applypatch-msg.sample",
+      "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+    },
+    {
+      "file": "upstream/.git/hooks/commit-msg.sample",
+      "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+    },
+    {
+      "file": "upstream/.git/hooks/fsmonitor-watchman.sample",
+      "sha256": "e0549964e93897b519bd8e333c037e51fff0f88ba13e086a331592bf801fa1d0"
+    },
+    {
+      "file": "upstream/.git/hooks/post-update.sample",
+      "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+    },
+    {
+      "file": "upstream/.git/hooks/pre-applypatch.sample",
+      "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+    },
+    {
+      "file": "upstream/.git/hooks/pre-commit.sample",
+      "sha256": "f9af7d95eb1231ecf2eba9770fedfa8d4797a12b02d7240e98d568201251244a"
+    },
+    {
+      "file": "upstream/.git/hooks/pre-merge-commit.sample",
+      "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+    },
+    {
+      "file": "upstream/.git/hooks/pre-push.sample",
+      "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+    },
+    {
+      "file": "upstream/.git/hooks/pre-rebase.sample",
+      "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+    },
+    {
+      "file": "upstream/.git/hooks/pre-receive.sample",
+      "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+    },
+    {
+      "file": "upstream/.git/hooks/prepare-commit-msg.sample",
+      "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+    },
+    {
+      "file": "upstream/.git/hooks/push-to-checkout.sample",
+      "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+    },
+    {
+      "file": "upstream/.git/hooks/sendemail-validate.sample",
+      "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+    },
+    {
+      "file": "upstream/.git/hooks/update.sample",
+      "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+    },
+    {
+      "file": "upstream/.git/index",
+      "sha256": "3084687f2850d887a0dd42c32a3f8ebdda73d6462784f2ce123f261a39a2e289"
+    },
+    {
+      "file": "upstream/.git/info/exclude",
+      "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+    },
+    {
+      "file": "upstream/.git/logs/HEAD",
+      "sha256": "44b6419266feb310b5bb64e39d595cdcdd96e73350878a022ec5de938301b34e"
+    },
+    {
+      "file": "upstream/.git/logs/refs/heads/main",
+      "sha256": "8c732a285c600c20b4f657a724cc0eb8c6e7383dea10f4a731e91983af147566"
+    },
+    {
+      "file": "upstream/.git/logs/refs/remotes/origin/HEAD",
+      "sha256": "8c732a285c600c20b4f657a724cc0eb8c6e7383dea10f4a731e91983af147566"
+    },
+    {
+      "file": "upstream/.git/objects/pack/pack-4a9a27e0cc7e56616cf8dded22fd17ecdd51967b.idx",
+      "sha256": "8f303a4abfc11222c203c70cbbc5409747f51b19a6cd11676e6d6dec743e4f7f"
+    },
+    {
+      "file": "upstream/.git/objects/pack/pack-4a9a27e0cc7e56616cf8dded22fd17ecdd51967b.pack",
+      "sha256": "a33f4f4906764347f8493eeb68cfdac6e9fb84e056c95ffe8548a510fffc6c92"
+    },
+    {
+      "file": "upstream/.git/objects/pack/pack-4a9a27e0cc7e56616cf8dded22fd17ecdd51967b.rev",
+      "sha256": "c71a0ca7592e6cc6b24fbb816b81c3be15a064f6642b376885ff367651499b0f"
+    },
+    {
+      "file": "upstream/.git/packed-refs",
+      "sha256": "e3506547ea9f72c0c74d903661e9d98d95b054aeb951e558c7b94b44322f1e79"
+    },
+    {
+      "file": "upstream/.git/refs/heads/main",
+      "sha256": "9c178bbeaa18ca935624c46d7759fead24b256ec805074faaacaa97c31164b0d"
+    },
+    {
+      "file": "upstream/.git/refs/remotes/origin/HEAD",
+      "sha256": "2bb6a24aa0fc6c484100f5d51a29bbad841cd2c755f5d93faa204e5dbb4eb2b4"
+    },
+    {
+      "file": "upstream/.gitignore",
+      "sha256": "79b6f8054f8ef5e9e78c18174bf57caf29b11410166b9268d6923e87520eb88f"
+    },
+    {
+      "file": "upstream/Definition.def",
+      "sha256": "8bd44cc45b9135845f96d68bdfaa079aabe1271dc07451cc00b2df662ddb9b22"
+    },
+    {
+      "file": "upstream/README.md",
+      "sha256": "7852ed2897ef15b67247222357d34c95b9da2a98791ca2553545a9c0bd926aaa"
+    },
+    {
+      "file": "upstream/RandLA-Net-pytorch_Visualization.gif",
+      "sha256": "1074c8014862d3c20a20dba6d8a87f123d25a0e22e499db851eb07e18fcb25b0"
+    },
+    {
+      "file": "upstream/data/pc_id=636/metadata/metadata.pickle",
+      "sha256": "69b49f48bb5ee1d28251a3285c55fa39fb6117dda8b7833fc59195e01af3a159"
+    },
+    {
+      "file": "upstream/data/pc_id=636/pc.pickle",
+      "sha256": "58b812348df50483eabb25ca00882c730cb00038a095d89ea73cccdfeae55b02"
+    },
+    {
+      "file": "upstream/data/pc_id=637/metadata/metadata.pickle",
+      "sha256": "f1a0f25b863bc19b7b1242c8848453b70b455a3e7fcf240b5e322a68d6293085"
+    },
+    {
+      "file": "upstream/data/pc_id=637/pc.pickle",
+      "sha256": "2d8980b5f7ab961bb21aeac7e2f68712367ad6b25060eac3e2f222984390ec71"
+    },
+    {
+      "file": "upstream/model/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "upstream/model/dataset.py",
+      "sha256": "bf1c5a79a4a7757d6c8f200c178d15384814313cf0eabe2edf2113b89e4ca363"
+    },
+    {
+      "file": "upstream/model/hyperparameters.py",
+      "sha256": "ca6a9c7c04fe88166be246e0a275e06aa4805a94e950cf9205463d0d8d55d217"
+    },
+    {
+      "file": "upstream/model/model.py",
+      "sha256": "058eb2a57ed8b2904e2455d845e0ffa4c133d49f95d363df622c735483b7379b"
+    },
+    {
+      "file": "upstream/model/sampler.py",
+      "sha256": "794587f1dc6ee2f0107a936112cd14e9c420d9d52e789994a5865801af2bb854"
+    },
+    {
+      "file": "upstream/model/testing.py",
+      "sha256": "bee26f8a0dcd552849cc0a3544921de2698a7f47adae36e21336faeda1a1f925"
+    },
+    {
+      "file": "upstream/model/training.py",
+      "sha256": "6eab720dc54c016a8cae780d696c442c8863cabce206393059ae5a943f0126cd"
+    },
+    {
+      "file": "upstream/model/utils.py",
+      "sha256": "01940005099832889618a37589191f62edcd5529a70eb1cf1f848d885f7b9534"
+    },
+    {
+      "file": "upstream/test.py",
+      "sha256": "628c9394e3a03c2e5df788a78c2b48df2131ab37957b244782bdfc81d79fe531"
+    },
+    {
+      "file": "upstream/train.py",
+      "sha256": "229c372d0a3d8ac3b0b3e05bc64ac48b11f68fc41b875391b78a7278c189cb66"
+    },
+    {
+      "file": "upstream_version.json",
+      "sha256": "f9d4d6daf20df773bf52da7a008071e275aa5859b7e3d0bd5a8a101a17d05cb6"
+    }
+  ]
+}

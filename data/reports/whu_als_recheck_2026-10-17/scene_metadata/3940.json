@@ -1,0 +1,19 @@
+{
+  "h5_id": "3940",
+  "source_h5": "/home/wwt/projects/power-corridor/data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/3940.h5",
+  "coordinate_offset": [
+    3078.984375,
+    4410.875,
+    44.65138578414917
+  ],
+  "display_dtype": "translated float32, original unchanged",
+  "point_count": 10578,
+  "electric_points_in_preview": 582,
+  "context_points_in_preview": 9996,
+  "electric_sampling": "all finite Electric points retained",
+  "context_sampling": "uniform sample of at most 10000 raw rows; keep known non-Electric finite points",
+  "context_seed": 20264957,
+  "raw_point_index_property": "source_index, zero-based",
+  "class_meaning": "mixed Electric only; tower/pole/wire judgments require human review",
+  "crs_and_unit": "unverified; axes are native coordinate units"
+}

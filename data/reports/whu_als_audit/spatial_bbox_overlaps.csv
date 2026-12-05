@@ -1,0 +1,2 @@
+﻿scene_a,scene_b,overlap_x,overlap_y,overlap_z,xy_overlap_area,overlap_fraction_of_smaller_bbox,coordinate_quantization_step_coordinate_unit,cross_scene_matched_coordinate_bins,matched_fraction_of_smaller_scene,semantic_agreement_count,semantic_disagreement_count,semantic_agreement_percent,status
+0060,0070,199.96875,199.75,48.500999450683594,39943.7578125,1.0,0.001,3107083,0.9954735517720525,3044540,62543,97.98708306150817,near-duplicate geometry; do not split across sets; provenance unresolved; tolerance value is in coordinate units; CRS/unit unverified

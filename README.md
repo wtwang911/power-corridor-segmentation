@@ -1,0 +1,65 @@
+# 电力廊道点云弱监督精细语义分割
+
+基于 WHU-Urban3D ALS 粗粒度标签研究 Background、Tower、Line 三分类。当前归档涵盖 V0 冻结数据集和 V1 多尺度几何伪标签。RandLA-Net 的历史二分类短跑单独存档，V6 三分类弱监督网络仍在规划中。
+
+| 入口 | 用途 |
+|---|---|
+| [冻结数据](docs/dataset_description.md) | 划分、类别映射、精标审计与本地 H5 校验 |
+| [实验日志](docs/experiment_log.md) | 几何特征、单尺度与多尺度投票结果 |
+| [复现与 Git 操作](docs/version_history.md) | 独立目录复跑、提交、功能分支、标签与回退 |
+| [算法路线](docs/research_plan.md) | V0–V6 阶段及评估边界 |
+| [变更记录](CHANGELOG.md) | 已纳入版本管理的成果 |
+
+在 WSL 项目根目录激活 `source ~/.venvs/whu-randla/bin/activate`。新环境使用 CPython 3.11.17 并执行 `python -m pip install -r requirements.txt`。从本地数据备份恢复 H5 后按复现说明运行。V1 参数快照见 configs/geometry/v1.json 和 configs/pseudo_label/v1.json，历史脚本直接使用源码常量。新实验在独立目录输出，避免重跑覆盖旧结果。
+
+## 2026-10-17 工程记录
+
+以下保留基线替换当日的环境、数据路径和验收说明。现行划分以上方冻结清单为准。
+
+
+## 当前基线（2026-10-17 仓库替换后）
+
+上游现为 **tsunghan-wu/RandLA-Net-pytorch**，commit `75adeacdb796db07e69ba990c36409c5d3ee886b`。当前运行方式见 [新基线说明](code/randla_net_baseline/README_tsunghan.md)，使用 `smoke_test_tsunghan.py`。基线父目录内旧 README、smoke_test.py 和 upstream_version.json 原样保留为历史记录，不能用于新实现。新仓库核心前向已通过，尚未训练；替换证据见 `experiments/repository_replacement_2026-10-17/`。
+
+当前唯一开发位置：`/home/wwt/projects/power-corridor`（WSL2 Ubuntu-24.04）。
+
+## 进入工程
+
+PowerShell：
+
+```powershell
+wsl -d Ubuntu-24.04 --cd /home/wwt/projects/power-corridor
+```
+
+Ubuntu：
+
+```bash
+source ~/.venvs/whu-randla/bin/activate
+cd ~/projects/power-corridor/code/randla_net_baseline
+```
+
+环境与当前基线使用说明见 [新基线 README](code/randla_net_baseline/README_tsunghan.md)。
+
+## 文件放置
+
+| 内容 | 目录 |
+|---|---|
+| 唯一活跃代码与依赖锁定文件 | `code/randla_net_baseline/` |
+| WHU 只读 H5 工作副本 | `data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/` |
+| PowerLineSeg 预留位置，尚未取得文件 | `data/raw/powerlineseg/` |
+| 后续处理结果 | `data/processed/<数据集>/<处理版本>/` |
+| 哈希清单与实际划分 | `data/manifests/` |
+| 原 WHU 审计副本，候选划分尚未落实 | `data/reports/whu_als_audit/` |
+| 运行中的配置、日志、指标、权重和预测 | `experiments/<实验ID>/` |
+
+本工程不包含本科旧代码、旧环境、原始压缩包或论文文献副本。H5 工作副本权限为 0444，仍须以只读方式打开；处理结果不写回 raw。
+
+Windows 资料与原始数据主副本仍在 `E:\codex\Projects\Research\论文`，WSL 可经 `/mnt/e/codex/Projects/Research/论文` 访问。Obsidian 仍在 `E:\学仓\学仓`。完整目录规则以 Windows 工程 `docs/plans/WSL2工作目录与路径说明_2026-10-17.md` 为准。
+
+## 记录与归档
+
+开发和运行以本工程为准；每次实验使用独立 ID，保留配置、代码版本、数据清单与 split。阶段完成后单向复制必要结果到 Windows `experiments/<实验ID>/`，不用双向同步；继续实验使用新 ID。
+
+本次路径验收见 [记录](experiments/path_setup_2026-10-17/README.md)：86 个 H5 复制校验通过，0814/2408 新路径 GPU 前向通过，优化器更新次数为 0，未训练。旧环境验收记录保留在 Windows，没有迁入或改写。
+
+Ubuntu 内文件仍占 E 盘物理空间，同盘归档不等于异盘备份。Ubuntu-20.04 的 InSAR/GMTSAR 不参与本工程。

@@ -1,0 +1,27 @@
+{
+  "completed_utc": "2026-10-17T05:32:40.324014+00:00",
+  "status": "passed",
+  "active_project": "/home/wwt/projects/power-corridor",
+  "windows_archive": "/mnt/e/codex/Projects/Research/论文/experiments/path_setup_2026-10-17",
+  "raw_files_rechecked_after_forward": 86,
+  "raw_source_and_linux_hashes_match_original_manifest": true,
+  "linux_raw_mode": "0444",
+  "application_files_except_readme_unchanged": true,
+  "readme_change": "Only path and role documentation updated.",
+  "git_metadata_note": "git status refreshed upstream/.git/index on the new filesystem; index byte identity is not used as a source-code invariant. Tracked source remains clean.",
+  "upstream_clean": true,
+  "fresh_shell_activation_passed": true,
+  "fresh_shell_command": [
+    "bash",
+    "-lc",
+    "source /home/wwt/.venvs/whu-randla/bin/activate && cd /home/wwt/projects/power-corridor/code/randla_net_baseline && pwd && python -c \"import sys, torch; print(sys.executable); print(torch.__version__); print(torch.cuda.is_available())\""
+  ],
+  "forward_scenes": [
+    "0814",
+    "2408"
+  ],
+  "training_performed": false,
+  "optimizer_steps": 0,
+  "packages_installed": false,
+  "undergraduate_archive_copied_or_changed": false
+}

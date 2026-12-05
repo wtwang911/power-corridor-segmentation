@@ -1,0 +1,2 @@
+# WSL Ubuntu x86_64, CPython 3.11.17, PyTorch cu126
+-r code/randla_net_baseline/requirements.lock.txt

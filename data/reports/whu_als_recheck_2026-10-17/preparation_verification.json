@@ -1,0 +1,22 @@
+{
+  "raw_h5_hashes_still_match": true,
+  "preview_count": 35,
+  "manual_review_rows": 35,
+  "all_manual_judgments_pending": true,
+  "baseline": {
+    "repository": "https://github.com/tsunghan-wu/RandLA-Net-pytorch.git",
+    "commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+    "git_clean": true,
+    "model_source_sha256": "3599819fff631aa85967f9a24699ef3a3e354aa3d03a21fd7381ab2005dee114",
+    "model_interface": "network.RandLANet.Network(config); features B,3,N; returns dict logits B,C,N",
+    "current_verified_depth": 4,
+    "proposed_binary_num_classes": 2,
+    "network_source_modified": false,
+    "forward_backward_optimizer_executed_in_this_audit": false
+  },
+  "all_outputs_are_new_reports": true,
+  "script_sha256": "871617dcbc24d42c7cfb270429f8436f9745df586cb573544575d8a2a960c68d",
+  "final_render_script_sha256": "b3ac605deae12fcacad4fcac857b063e1618899785cc2a87b4817fdfa7f34564",
+  "preview_count_after_layout_review": 35,
+  "preview_axis_scaling": "independent axes for legibility; PLY coordinates preserve metric shape"
+}

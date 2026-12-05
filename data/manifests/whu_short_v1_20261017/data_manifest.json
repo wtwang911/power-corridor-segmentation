@@ -1,0 +1,56 @@
+[
+  {
+    "file": "1318.h5",
+    "sha256": "243ede8ddf521e4053478d8b552578ec7353c3508bc97ee3ceb70eff96b8cf00",
+    "group": "RG009",
+    "points": 1865650,
+    "electric": 53698,
+    "path": "/home/wwt/projects/power-corridor/data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/1318.h5",
+    "min_xyz": [
+      1779.0,
+      3311.0,
+      12.486966133117676
+    ],
+    "max_xyz": [
+      1978.96875,
+      3510.75,
+      67.53121948242188
+    ]
+  },
+  {
+    "file": "4324.h5",
+    "sha256": "cd1d99fdd4694c29c989994d33f2968f6fb4d6025f12b1a6faece720baac739e",
+    "group": "RG052",
+    "points": 2037728,
+    "electric": 54442,
+    "path": "/home/wwt/projects/power-corridor/data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/4324.h5",
+    "min_xyz": [
+      7779.0,
+      4511.0,
+      12.622591018676758
+    ],
+    "max_xyz": [
+      7978.96875,
+      4710.75,
+      74.82081604003906
+    ]
+  },
+  {
+    "file": "1116.h5",
+    "sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+    "group": "RG005",
+    "points": 2312865,
+    "electric": 78340,
+    "path": "/home/wwt/projects/power-corridor/data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/1116.h5",
+    "min_xyz": [
+      1379.0,
+      2911.0,
+      13.260445594787598
+    ],
+    "max_xyz": [
+      1578.96875,
+      3110.75,
+      86.95645141601562
+    ]
+  }
+]

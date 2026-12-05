@@ -1,0 +1,22 @@
+{
+  "official_repository": "https://github.com/QingyongHu/RandLA-Net",
+  "official_commit": "6b5445f5f279d33d2335e85ed39ca8b68cb1c57e",
+  "files": [
+    {
+      "file": "RandLANet.py",
+      "url": "https://raw.githubusercontent.com/QingyongHu/RandLA-Net/6b5445f5f279d33d2335e85ed39ca8b68cb1c57e/RandLANet.py",
+      "sha256": "bb8e32118170608d493b953fb421193bcd5597beab52cf58a66da6f0a2176419"
+    },
+    {
+      "file": "helper_tool.py",
+      "url": "https://raw.githubusercontent.com/QingyongHu/RandLA-Net/6b5445f5f279d33d2335e85ed39ca8b68cb1c57e/helper_tool.py",
+      "sha256": "2a2cecca3a49e4501ababbfaad74d40ea991ec50a0bf500783851cfa5b8755fb"
+    },
+    {
+      "file": "helper_tf_util.py",
+      "url": "https://raw.githubusercontent.com/QingyongHu/RandLA-Net/6b5445f5f279d33d2335e85ed39ca8b68cb1c57e/helper_tf_util.py",
+      "sha256": "7775cf212c4fc853bfd4cd9292962530342e567ed79158d2f428475d5e1aa620"
+    }
+  ],
+  "executed_reference_code": false
+}

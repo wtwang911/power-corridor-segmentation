@@ -1,0 +1,20 @@
+{
+  "implementation": "scripts/geometry/extract_features.py",
+  "scales": [
+    16,
+    32,
+    64
+  ],
+  "workers": 4,
+  "batch_size": 4096,
+  "candidate_semantics": [
+    200700,
+    200601,
+    200900
+  ],
+  "validation_scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ]
+}

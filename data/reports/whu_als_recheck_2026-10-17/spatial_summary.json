@@ -1,0 +1,59 @@
+{
+  "bbox_positive_xy_pairs": 1,
+  "coordinate_matches": [
+    {
+      "h5_a": "0060",
+      "h5_b": "0070",
+      "quantization_step_native_units": 0.0,
+      "unique_xyz_a": 3120475,
+      "unique_xyz_b": 3119432,
+      "matched_unique_xyz": 3109775,
+      "matched_fraction_smaller_unique_set": 0.9969042441059782,
+      "matched_fraction_smaller_raw_file": 0.9963360375187708,
+      "representative_label_agreements": 3047202,
+      "representative_label_disagreements": 62573,
+      "label_comparison_rule": "first original row per unique coordinate/bin; not a label correction"
+    },
+    {
+      "h5_a": "0060",
+      "h5_b": "0070",
+      "quantization_step_native_units": 0.001,
+      "unique_xyz_a": 3117864,
+      "unique_xyz_b": 3116823,
+      "matched_unique_xyz": 3107166,
+      "matched_fraction_smaller_unique_set": 0.9969016527406273,
+      "matched_fraction_smaller_raw_file": 0.9955001440146148,
+      "representative_label_agreements": 3044617,
+      "representative_label_disagreements": 62549,
+      "label_comparison_rule": "first original row per unique coordinate/bin; not a label correction"
+    }
+  ],
+  "recomputed_spatial_groups": 58,
+  "candidate_split_counts": {
+    "train": {
+      "files": 60,
+      "points": 143285830,
+      "electric_files": 25,
+      "electric_points": 541138,
+      "unknown_label_points": 69581
+    },
+    "val": {
+      "files": 13,
+      "points": 28369969,
+      "electric_files": 5,
+      "electric_points": 113352,
+      "unknown_label_points": 0
+    },
+    "test": {
+      "files": 13,
+      "points": 28767085,
+      "electric_files": 5,
+      "electric_points": 99982,
+      "unknown_label_points": 0
+    }
+  },
+  "cross_split_group_conflicts": 0,
+  "old_proposal_revalidated_not_official": true,
+  "cross_split_positive_xy_bbox_pairs": 0,
+  "lineage_limitation": "H5 identifiers and coordinate groups; original acquisition lineage unverified"
+}

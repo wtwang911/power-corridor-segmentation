@@ -1,0 +1,28 @@
+﻿file,bytes,lines,column_counts,header,encoding,delimiter
+1116_background.txt,79205,910,{6: 910},,UTF-8 compatible,whitespace
+1116_electric.txt,3117328,78341,{6: 78341},X Y Z label linearity orig_idx,UTF-8 compatible,whitespace
+1116_line.txt,4763277,55479,{6: 55479},,UTF-8 compatible,whitespace
+1116_tower.txt,1877603,21941,{6: 21941},,UTF-8 compatible,whitespace
+2421_background.txt,5977,70,{6: 70},,UTF-8 compatible,whitespace
+2421_electric.txt,172059,4323,{6: 4323},X Y Z label linearity orig_idx,UTF-8 compatible,whitespace
+2421_line.txt,252950,2945,{6: 2945},,UTF-8 compatible,whitespace
+2421_tower.txt,111912,1307,{6: 1307},,UTF-8 compatible,whitespace
+2428_electric.txt,185366,4843,{6: 4843},X Y Z label linearity orig_idx,UTF-8 compatible,whitespace
+2428_ignore.txt,4488,54,{6: 54},,UTF-8 compatible,whitespace
+2428_line.txt,205892,2441,{6: 2441},,UTF-8 compatible,whitespace
+2428_tower.txt,197602,2346,{6: 2346},,UTF-8 compatible,whitespace
+4317_background.txt,36599,426,{6: 426},,UTF-8 compatible,whitespace
+4317_electric.txt,610391,15669,{6: 15669},X Y Z label linearity orig_idx,UTF-8 compatible,whitespace
+4317_ignore.txt,91959,1045,{6: 1045},,UTF-8 compatible,whitespace
+4317_line.txt,663199,7840,{6: 7840},,UTF-8 compatible,whitespace
+4317_tower.txt,539250,6356,{6: 6356},,UTF-8 compatible,whitespace
+4725_background.txt,4867,58,{6: 58},,UTF-8 compatible,whitespace
+4725_electric.txt,145463,3828,{6: 3828},X Y Z label linearity orig_idx,UTF-8 compatible,whitespace
+4725_ignore.txt,87747,1036,{6: 1036},,UTF-8 compatible,whitespace
+4725_line.txt,94671,1127,{6: 1127},,UTF-8 compatible,whitespace
+5828_backgroud.txt,89627,1029,{6: 1029},,UTF-8 compatible,whitespace
+5828_electric.txt,3598937,36784,{9: 36784},,UTF-8 compatible,whitespace
+5828_ignore.txt,12000,120,{9: 120},,UTF-8 compatible,whitespace
+5828_line.txt,1374746,16001,{6: 16001},,UTF-8 compatible,whitespace
+5828_other_electric.txt,5742,66,{6: 66},,UTF-8 compatible,whitespace
+5828_tower.txt,1677646,19577,{6: 19577},,UTF-8 compatible,whitespace

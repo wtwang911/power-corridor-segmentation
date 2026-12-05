@@ -1,0 +1,35 @@
+[
+  {
+    "command": [
+      "/home/wwt/.venvs/whu-randla/bin/python",
+      "smoke_test.py",
+      "--h5",
+      "/home/wwt/projects/power-corridor/data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/0814.h5",
+      "--output",
+      "/home/wwt/projects/power-corridor/experiments/path_setup_2026-10-17/smoke_0814.json"
+    ],
+    "cwd": "/home/wwt/projects/power-corridor/code/randla_net_baseline",
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/home/wwt/.venvs/whu-randla/bin/python",
+      "smoke_test.py",
+      "--h5",
+      "/home/wwt/projects/power-corridor/data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/2408.h5",
+      "--output",
+      "/home/wwt/projects/power-corridor/experiments/path_setup_2026-10-17/smoke_2408.json"
+    ],
+    "cwd": "/home/wwt/projects/power-corridor/code/randla_net_baseline",
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/home/wwt/.venvs/whu-randla/bin/python",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "exit_code": 0
+  }
+]

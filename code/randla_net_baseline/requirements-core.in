@@ -1,0 +1,8 @@
+# PyTorch is installed separately from its official CUDA 12.6 wheel index.
+numpy==1.26.4
+scipy
+h5py
+scikit-learn
+matplotlib
+tqdm
+tensorboard

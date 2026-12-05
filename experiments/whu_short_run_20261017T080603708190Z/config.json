@@ -1,0 +1,69 @@
+{
+  "purpose": "WHU short-run pipeline and learning diagnosis, not paper benchmark",
+  "upstream_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+  "upstream_remote": "https://github.com/tsunghan-wu/RandLA-Net-pytorch.git",
+  "train": [
+    {
+      "file": "1318.h5",
+      "sha256": "243ede8ddf521e4053478d8b552578ec7353c3508bc97ee3ceb70eff96b8cf00",
+      "group": "RG009",
+      "points": 1865650,
+      "electric": 53698
+    },
+    {
+      "file": "4324.h5",
+      "sha256": "cd1d99fdd4694c29c989994d33f2968f6fb4d6025f12b1a6faece720baac739e",
+      "group": "RG052",
+      "points": 2037728,
+      "electric": 54442
+    }
+  ],
+  "validation": {
+    "file": "1116.h5",
+    "sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+    "group": "RG005",
+    "points": 2312865,
+    "electric": 78340
+  },
+  "model": {
+    "num_layers": 4,
+    "d_out": [
+      16,
+      64,
+      128,
+      256
+    ],
+    "num_classes": 2
+  },
+  "points_per_block": 4096,
+  "batch_size": 1,
+  "neighbors": 16,
+  "sub_sampling_ratio": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "bn_momentum": 0.99,
+  "seed": 0,
+  "validation_seed": 100000,
+  "cpu_threads": 4,
+  "max_epochs": 5,
+  "electric_centers_per_scene": 25,
+  "uniform_centers_per_scene": 25,
+  "optimizer": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0
+  },
+  "loss": "unweighted CE, Other=0, Electric=1, ignore=-100",
+  "near_collapse_thresholds": [
+    0.001,
+    0.999
+  ],
+  "probe": "/home/wwt/projects/power-corridor/experiments/whu_binary_one_batch_20261017T073813004073Z/batch.npz"
+}

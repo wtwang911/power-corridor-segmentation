@@ -1,0 +1,36 @@
+{
+  "completed_utc": "2026-10-17T05:54:15.780326+00:00",
+  "status": "passed",
+  "distro": "Ubuntu-24.04",
+  "active_project": "/home/wwt/projects/power-corridor",
+  "upstream_path": "/home/wwt/projects/power-corridor/code/randla_net_baseline/upstream",
+  "new_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+  "branch": "main",
+  "upstream_clean_including_ignored": true,
+  "tracked_upstream_files_sha256_verified": 43,
+  "legacy_custom_files_preserved": 6,
+  "existing_experiment_files_preserved": 11,
+  "whu_h5_verified_in_linux_and_windows": 86,
+  "linux_h5_mode": "0444",
+  "backup_archive_sha256_verified": true,
+  "package_versions_before_after_identical": true,
+  "installed_package_count": 56,
+  "dependencies_installed": false,
+  "extensions_built": false,
+  "upstream_network_modified": false,
+  "optimizer_steps": 0,
+  "complete_training_executed": false,
+  "pretrained_checkpoint_loaded": false,
+  "forward_scenes": [
+    "0814",
+    "2408"
+  ],
+  "known_pipeline_limitations_recorded": true,
+  "data_loader_powerlineseg_training_adapter_implemented": false,
+  "adapter_snapshot_sha256": {
+    "README_tsunghan.md": "ca7d340380384e5032b1280fdbe3f3265368d30a8d18a8161ba4858efba8c93f",
+    "requirements.lock.txt": "4030909b0f00f590aec8a0ec8230e6f7dfe065bbf6b4b0e1f13a0ca3581535f2",
+    "upstream_version_tsunghan.json": "42a8e41b24dc29df27ba8bf8517de0e4cd08f583d10de49fd5f5f236c91c2ba0",
+    "smoke_test_tsunghan.py": "d6eb4550632ee262a0a45a6800c92b46b061453415fb5e1ab90000bd67213e60"
+  }
+}

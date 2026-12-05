@@ -1,0 +1,38 @@
+{
+  "completed_utc": "2026-10-17T06:23:46.903528+00:00",
+  "raw_directory": "/home/wwt/projects/power-corridor/data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5",
+  "file_count": 86,
+  "total_points": 200422884,
+  "electric_label_code": 200700,
+  "electric_points": 754472,
+  "electric_percent": 0.3764400476344807,
+  "electric_scene_count": 35,
+  "unknown_label_counts": {
+    "-9223372036854775808": 69581
+  },
+  "empty_files": [],
+  "read_errors": {},
+  "nonfinite_coordinate_rows": 0,
+  "byte_duplicate_groups": [],
+  "all_raw_hashes_unchanged": true,
+  "all_raw_hashes_match_previous_manifest": true,
+  "official_label_source": "https://whu3d.com/dataset/docs/whu-3d/en/dataset/WHU-ALS-Dataset.html",
+  "label_reference": {
+    "100500": "vehicle",
+    "100600": "non_vehicle",
+    "200000": "bridge",
+    "200101": "building",
+    "200200": "water",
+    "200301": "tree",
+    "200400": "vegetation",
+    "200500": "low_vegetation",
+    "200601": "light",
+    "200700": "electric",
+    "200800": "ground",
+    "200900": "others"
+  },
+  "class_names_source": "Official table; numeric codes/counts independently scanned, no old mapping imported",
+  "raw_open_mode": "r",
+  "h5_attributes_contain_class_names": false,
+  "script_sha256": "61d78c4459a37e6c10b917c0a6c980eb7bb627f58f17dcaeebca9e4ed43a9ea8"
+}

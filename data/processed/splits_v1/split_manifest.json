@@ -1,0 +1,79 @@
+{
+  "version": "v1.0",
+  "splits": {
+    "train": [
+      "0040",
+      "0050",
+      "0070",
+      "1109",
+      "1209",
+      "1318",
+      "1615",
+      "1622",
+      "1917",
+      "2408",
+      "2525",
+      "3024",
+      "3322",
+      "3722",
+      "3940",
+      "4032",
+      "4315",
+      "4324",
+      "4933",
+      "5033",
+      "5536"
+    ],
+    "val": [
+      "0923",
+      "1116",
+      "2428"
+    ],
+    "test": [
+      "0814",
+      "1225",
+      "2421",
+      "3729",
+      "4317",
+      "4725",
+      "5828"
+    ]
+  },
+  "excluded": {
+    "0010": "official_data_quality_issue",
+    "0813": "adjacent_to_test_0814",
+    "3830": "adjacent_to_test_3729",
+    "4316": "adjacent_to_test_4317"
+  },
+  "statistics": {
+    "train": {
+      "scene_count": 21,
+      "point_count": 47908813
+    },
+    "val": {
+      "scene_count": 3,
+      "point_count": 6511249
+    },
+    "test": {
+      "scene_count": 7,
+      "point_count": 16489589
+    }
+  },
+  "spatial_check": {
+    "threshold_m": 20,
+    "minimum_distance_m": 200.25,
+    "closest_pair": [
+      "4315",
+      "4317"
+    ],
+    "passed": true
+  },
+  "label_map": {
+    "0": "Background",
+    "1": "Tower",
+    "2": "Line",
+    "255": "Ignore"
+  },
+  "train_label_source": "semantics",
+  "evaluation_label_source": "fine_labels"
+}

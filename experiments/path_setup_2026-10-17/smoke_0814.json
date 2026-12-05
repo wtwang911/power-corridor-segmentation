@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "training_performed": false,
+  "optimizer_steps": 0,
+  "python": "3.11.17",
+  "torch": "2.10.0+cu126",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "h5py": "3.16.0",
+  "cuda_runtime": "12.6",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "compute_capability": [
+    8,
+    6
+  ],
+  "cuda_arch_list": [
+    "sm_50",
+    "sm_60",
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90"
+  ],
+  "peak_allocated_mib": 55.53564453125,
+  "peak_reserved_mib": 80.0,
+  "input_h5": "/home/wwt/projects/power-corridor/data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/0814.h5",
+  "input_sha256": "2b705bf49f65bcb3eca7e9e0694164f79a4c578bc0c981b63d933f92ff4d8eca",
+  "raw_input_unchanged": true,
+  "upstream_commit": "322e0f8f9d2c1443ae180bb4c48f3b54446546e6",
+  "upstream_clean": true,
+  "adapter": "Only fc1 changed at construction: Linear(6,8) -> Linear(3,8), XYZ only.",
+  "parameter_count": 4993084,
+  "points": 4096,
+  "batch_size": 1,
+  "layer_point_counts": [
+    4096,
+    1024,
+    256,
+    64,
+    16
+  ],
+  "logits_shape": [
+    4096,
+    12
+  ],
+  "untrained_cross_entropy": 2.4515950679779053,
+  "sample_raw_label_counts": {
+    "200101": 119,
+    "200301": 95,
+    "200400": 18,
+    "200500": 454,
+    "200700": 461,
+    "200800": 2949
+  },
+  "sample_ignored_count": 0,
+  "ignore_index": -100,
+  "raw_to_model_label": {
+    "100500": 0,
+    "100600": 1,
+    "200000": 2,
+    "200101": 3,
+    "200200": 4,
+    "200301": 5,
+    "200400": 6,
+    "200500": 7,
+    "200601": 8,
+    "200700": 9,
+    "200800": 10,
+    "200900": 11
+  },
+  "purpose": "Environment acceptance only. Random weights and tiny sample give no accuracy evidence."
+}

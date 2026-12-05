@@ -1,0 +1,20 @@
+{
+  "implementation": "scripts/pseudo_label/pilot_rules.py",
+  "background": {
+    "planarity_min": 0.65,
+    "verticality_max": 0.2,
+    "height_range_max": 0.45
+  },
+  "tower": {
+    "linearity_min": 0.45,
+    "verticality_min": 0.8,
+    "height_range_min": 1
+  },
+  "line": {
+    "linearity_min": 0.8,
+    "planarity_max": 0.15,
+    "verticality_max": 0.2
+  },
+  "min_agreeing_scales": 2,
+  "ignore": 255
+}

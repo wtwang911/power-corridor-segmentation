@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "file_set_pass": true,
+  "totals": {
+    "1": 215,
+    "2": 729,
+    "255": 197
+  },
+  "files": [
+    {
+      "scene": "0923",
+      "file": "0923_line_supplement.txt",
+      "source_semantic": 200900,
+      "target_label": 2,
+      "expected_count": 719,
+      "actual_count": 719,
+      "duplicates": 0,
+      "old_overlap": 0,
+      "supplement_overlap": 0,
+      "source_errors": 0,
+      "coord_errors": 0,
+      "old_annotation_pass": true,
+      "passed": true
+    },
+    {
+      "scene": "2421",
+      "file": "2421_ignore_supplement.txt",
+      "source_semantic": 200900,
+      "target_label": 255,
+      "expected_count": 182,
+      "actual_count": 182,
+      "duplicates": 0,
+      "old_overlap": 0,
+      "supplement_overlap": 0,
+      "source_errors": 0,
+      "coord_errors": 0,
+      "old_annotation_pass": true,
+      "passed": true
+    },
+    {
+      "scene": "3729",
+      "file": "3729_tower_200601_supplement.txt",
+      "source_semantic": 200601,
+      "target_label": 1,
+      "expected_count": 28,
+      "actual_count": 28,
+      "duplicates": 0,
+      "old_overlap": 0,
+      "supplement_overlap": 0,
+      "source_errors": 0,
+      "coord_errors": 0,
+      "old_annotation_pass": true,
+      "passed": true
+    },
+    {
+      "scene": "3729",
+      "file": "3729_line_200601_supplement.txt",
+      "source_semantic": 200601,
+      "target_label": 2,
+      "expected_count": 10,
+      "actual_count": 10,
+      "duplicates": 0,
+      "old_overlap": 0,
+      "supplement_overlap": 0,
+      "source_errors": 0,
+      "coord_errors": 0,
+      "old_annotation_pass": true,
+      "passed": true
+    },
+    {
+      "scene": "3729",
+      "file": "3729_ignore_200601_supplement.txt",
+      "source_semantic": 200601,
+      "target_label": 255,
+      "expected_count": 15,
+      "actual_count": 15,
+      "duplicates": 0,
+      "old_overlap": 0,
+      "supplement_overlap": 0,
+      "source_errors": 0,
+      "coord_errors": 0,
+      "old_annotation_pass": true,
+      "passed": true
+    },
+    {
+      "scene": "4317",
+      "file": "4317_tower_200601_supplement.txt",
+      "source_semantic": 200601,
+      "target_label": 1,
+      "expected_count": 187,
+      "actual_count": 187,
+      "duplicates": 0,
+      "old_overlap": 0,
+      "supplement_overlap": 0,
+      "source_errors": 0,
+      "coord_errors": 0,
+      "old_annotation_pass": true,
+      "passed": true
+    }
+  ]
+}

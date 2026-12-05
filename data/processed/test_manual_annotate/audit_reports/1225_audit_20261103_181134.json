@@ -1,0 +1,49 @@
+{
+  "scene": "1225",
+  "time": "2026-11-03T18:11:34.392614",
+  "candidate_semantics": [
+    200700,
+    200900
+  ],
+  "candidate_count": 38361,
+  "categories": {
+    "tower": {
+      "count": 15989,
+      "unique": 15989,
+      "duplicates": 0,
+      "coord_errors": 0,
+      "semantic_errors": 0,
+      "vis_errors": 0
+    },
+    "line": {
+      "count": 22182,
+      "unique": 22182,
+      "duplicates": 0,
+      "coord_errors": 0,
+      "semantic_errors": 0,
+      "vis_errors": 0
+    },
+    "background": {
+      "count": 165,
+      "unique": 165,
+      "duplicates": 0,
+      "coord_errors": 0,
+      "semantic_errors": 0,
+      "vis_errors": 0
+    },
+    "ignore": {
+      "count": 25,
+      "unique": 25,
+      "duplicates": 0,
+      "coord_errors": 0,
+      "semantic_errors": 0,
+      "vis_errors": 0
+    }
+  },
+  "covered_unique": 38361,
+  "overlap_count": 0,
+  "missing_count": 0,
+  "extra_count": 0,
+  "errors": [],
+  "passed": true
+}

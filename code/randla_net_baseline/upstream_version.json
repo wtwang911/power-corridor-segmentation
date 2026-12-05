@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/idsia-robotics/RandLA-Net-pytorch",
+  "commit": "322e0f8f9d2c1443ae180bb4c48f3b54446546e6",
+  "commit_time": "2021-11-05T16:22:56+01:00",
+  "source_unchanged": true,
+  "files_sha256": {
+    "model/model.py": "058eb2a57ed8b2904e2455d845e0ffa4c133d49f95d363df622c735483b7379b",
+    "model/dataset.py": "bf1c5a79a4a7757d6c8f200c178d15384814313cf0eabe2edf2113b89e4ca363",
+    "model/hyperparameters.py": "ca6a9c7c04fe88166be246e0a275e06aa4805a94e950cf9205463d0d8d55d217",
+    "Definition.def": "8bd44cc45b9135845f96d68bdfaa079aabe1271dc07451cc00b2df662ddb9b22"
+  },
+  "adapter": "smoke_test.py constructs an XYZ-only Linear(3,8) input projection; upstream source unchanged",
+  "tensorflow_reference": "https://github.com/QingyongHu/RandLA-Net"
+}

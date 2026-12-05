@@ -1,0 +1,78 @@
+{
+  "status": "PROPOSED_NOT_APPROVED_NOT_EXECUTED",
+  "goal": "Temporary Electric vs known-other binary pipeline validation, not tower/pole/wire classification",
+  "upstream_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+  "raw_label_to_binary": {
+    "100500": 0,
+    "100600": 0,
+    "200000": 0,
+    "200101": 0,
+    "200200": 0,
+    "200301": 0,
+    "200400": 0,
+    "200500": 0,
+    "200601": 0,
+    "200700": 1,
+    "200800": 0,
+    "200900": 0
+  },
+  "unknown_codes_to_ignore": [
+    "-9223372036854775808"
+  ],
+  "ignore_index": -100,
+  "unknown_future_codes_policy": "stop and report; never silently map to background",
+  "model": {
+    "class": "network.RandLANet.Network",
+    "num_layers": 4,
+    "d_out": [
+      16,
+      64,
+      128,
+      256
+    ],
+    "num_classes": 2,
+    "upstream_modified": false
+  },
+  "candidate_split_file": "candidate_splits.csv",
+  "split_is_official": false,
+  "source_acquisition_scene_lineage_verified": false,
+  "single_batch": {
+    "source_h5": "0814.h5",
+    "split": "train",
+    "points": 4096,
+    "batch_size": 1,
+    "neighbors": 16,
+    "seed": 0,
+    "workers": 0,
+    "crop": "Try at most 32 seeded Electric-center candidates; choose a nearest-4096 crop with both valid classes; fail clearly if none",
+    "sampling_purpose": "debug only; no change to formal evaluation distribution",
+    "loss": "unweighted CrossEntropyLoss(ignore_index=-100)",
+    "optimizer": "Adam",
+    "learning_rate": 0.01,
+    "optimizer_steps": 1,
+    "pretrained_weights": false,
+    "checks": [
+      "source hashes unchanged",
+      "both binary classes present",
+      "ignore mapping fixture",
+      "logits shape (1,2,4096)",
+      "finite loss and existing gradients",
+      "at least one parameter changed after update",
+      "eval output finite",
+      "save/reload model and optimizer; eval outputs close"
+    ],
+    "training_not_yet_started": true
+  },
+  "metrics": [
+    "confusion_matrix rows=truth columns=prediction",
+    "OA",
+    "mIoU",
+    "per-class IoU",
+    "Electric Precision",
+    "Electric Recall",
+    "Electric F1"
+  ],
+  "evaluation_protocol": "ignore=-100; NaN for zero denominators; exclude union=0 only from mIoU; record class support",
+  "full_training_authorized": false,
+  "relabeling_authorized": false
+}
