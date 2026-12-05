@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scene": "1318",
+  "seed": 42,
+  "points": 4096,
+  "batch_size": 1,
+  "model_config": {
+    "num_layers": 4,
+    "d_out": [
+      16,
+      64,
+      128,
+      256
+    ],
+    "num_classes": 3
+  },
+  "upstream_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+  "torch_version": "2.10.0+cu126",
+  "cuda_version": "12.6",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "losses": {
+    "E1": 1.8361424207687378,
+    "E2": 1.6845773458480835,
+    "E3": 1.7262983322143555
+  },
+  "optimizer_steps": 1,
+  "updated_parameter_tensors": 118,
+  "peak_allocated_mib": 130.0078125,
+  "peak_reserved_mib": 144.0,
+  "test_data_used": false,
+  "purpose": "Pipeline check, not accuracy experiment"
+}

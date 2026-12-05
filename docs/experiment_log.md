@@ -46,3 +46,9 @@ V4-A 使用 `splits_v1`（数据版本 `v1.0`）的三个验证场景，在固�
 V5 使用 `splits_v1`（数据版本 `v1.0`）和 Full K64 特征，以原始 200700 内的 CoreOnly 导线种子、V2-A 杆塔种子和 V2-B 杆塔补充生成完整场景伪标签。两类种子和背景的初始监督权重为 1.0，杆塔补充为 0.5，Ignore 为 0。原始运行时的 HEAD 是 `0468a8dae652e27953534092bccb6fff97de0bc3`，归档代码由 `pseudo-v5.0` 定位。运行命令为 `/home/wwt/.venvs/whu-randla/bin/python -B scripts/pseudo_label/generate_pseudo_v5.py --split val` 或 `--split train`。
 
 验证运行 `20261205_201524_815250` 的完整场景 Background、Tower、Line F1 分别为 99.44%、76.58%、89.38%。训练运行 `20261205_201658_560350` 的 21 个场景均通过验收。训练数据有明显类别不平衡，7 个场景缺少 Line 伪标签，3 个场景贡献 95.31% 的 Line 伪标签。Tower Expansion 占 Tower 的 65.14%。后续 E1–E3 将分别验证新增杆塔标签和置信度加权的训练效果。[配置、运行记录与对照计划](../experiments/pseudo_label_v5/README.md)
+
+## 2026-12-05 · randla-v6-smoke
+
+在 `splits_v1`（数据版本 `v1.0`）训练场景 1318 上，使用 V5 训练批次 `20261205_201658_560350` 和固定种子 42，抽取 4,096 点诊断块。第三方 PyTorch 上游为 `tsunghan-wu/RandLA-Net-pytorch` 的 `75adeacdb796db07e69ba990c36409c5d3ee886b`。四层三分类网络参数量 1,236,539，CUDA 峰值已分配显存 130.01 MiB、峰值保留显存 144.00 MiB。
+
+E1、E2、E3 在一次前向上的 Loss 分别为 1.836142、1.684577、1.726298。E3 的 Ignore 点直接分类梯度为零，一次 Adam 更新改变 118 个参数张量。执行 `/home/wwt/.venvs/whu-randla/bin/python -B code/randla_weak_v6/smoke_check.py`，独立复跑与原始记录一致。本阶段只验收单批次训练链路，模型分割精度仍待评估。[运行 `20261205_202904_213790`](../experiments/randla_v6/smoke_check/20261205_202904_213790/README.md)
