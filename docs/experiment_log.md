@@ -52,3 +52,9 @@ V5 使用 `splits_v1`（数据版本 `v1.0`）和 Full K64 特征，以原始 20
 在 `splits_v1`（数据版本 `v1.0`）训练场景 1318 上，使用 V5 训练批次 `20261205_201658_560350` 和固定种子 42，抽取 4,096 点诊断块。第三方 PyTorch 上游为 `tsunghan-wu/RandLA-Net-pytorch` 的 `75adeacdb796db07e69ba990c36409c5d3ee886b`。四层三分类网络参数量 1,236,539，CUDA 峰值已分配显存 130.01 MiB、峰值保留显存 144.00 MiB。
 
 E1、E2、E3 在一次前向上的 Loss 分别为 1.836142、1.684577、1.726298。E3 的 Ignore 点直接分类梯度为零，一次 Adam 更新改变 118 个参数张量。执行 `/home/wwt/.venvs/whu-randla/bin/python -B code/randla_weak_v6/smoke_check.py`，独立复跑与原始记录一致。本阶段只验收单批次训练链路，模型分割精度仍待评估。[运行 `20261205_202904_213790`](../experiments/randla_v6/smoke_check/20261205_202904_213790/README.md)
+
+## 2026-12-05 · pseudo-v5.1
+
+原始标签审计覆盖 `splits_v1`（数据版本 `v1.0`）的 21 个训练场景和 3 个验证场景。仅 2408 存在负数编码，共 69,581 个 `-9223372036854775808`。V5.1 仅将这些点改为 Ignore、权重 0、来源 255，剩余冲突为 0。修复后 47,908,813 点中，Background / Tower / Line / Ignore 分别为 47,172,844 / 54,670 / 56,368 / 624,931。
+
+使用 `audit_invalid_labels.py` 和 `repair_pseudo_v5_1.py` 从同一 V5 父批次复跑，两个 CSV 与 21 个本地 V5.1 NPZ 均逐字节匹配。正式训练读取 V5.1；V5 继续作为可追溯父版本。此前中断的采样批次只保留局部产物。[审计批次](../experiments/invalid_label_audit/20261205_203553_331006/audit.csv) · [修复批次](../experiments/pseudo_label_v5_1/20261205_204102_433576/README.md)

@@ -21,8 +21,8 @@ RAW = PROJECT / (
 )
 
 PSEUDO = (
-    PROJECT / "data/processed/pseudo_labels_v5"
-    / "20261205_201658_560350"
+    PROJECT / "data/processed/pseudo_labels_v5_1"
+    / "from_v5_20261205_201658_560350"
 )
 
 SPLITS = PROJECT / "data/processed/splits_v1"
