@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-07 · randla-v6.1a-diagnosis
+
+- 归档 Epoch 3 误识别来源诊断。总体及三个验证场景的混淆矩阵逐项复现，Foreground mIoU 为 21.8303%。
+- 背景误检占全部分类错误的 83.89%。记录原始语义来源和高置信度误检分布。Batch Size、动态采样和困难负样本对照仍待开展。[诊断记录](experiments/randla_v6_1/diagnosis_v6_1a/20261207_162416_581552/README.md)
+
 ## 2026-12-05 · randla-v6-short-train
 
 - 归档首个 E2 三分类短周期诊断。固定 252 个训练块，完成 5 轮、1,260 次更新。最佳为第 3 轮，验证 Foreground mIoU 为 21.83%，三分类 mIoU 为 47.12%。

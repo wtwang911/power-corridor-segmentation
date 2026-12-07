@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "checkpoint_epoch": 3,
+  "exact_reproduction": true,
+  "metrics": {
+    "confusion_matrix": [
+      [
+        6287874,
+        40918,
+        99291
+      ],
+      [
+        6341,
+        14533,
+        3413
+      ],
+      [
+        1481,
+        15696,
+        41459
+      ]
+    ],
+    "gt_counts": [
+      6428083,
+      24287,
+      58636
+    ],
+    "pred_counts": [
+      6295696,
+      71147,
+      144163
+    ],
+    "valid_points": 6511006,
+    "oa": 0.9743296197238952,
+    "miou": 0.47120172029327095,
+    "foreground_miou": 0.218302983258158,
+    "classes": {
+      "Background": {
+        "precision": 0.9987575638976215,
+        "recall": 0.9781880538879165,
+        "f1": 0.9883657991859179,
+        "iou": 0.9769991943634967
+      },
+      "Tower": {
+        "precision": 0.2042672213867064,
+        "recall": 0.5983859678017046,
+        "f1": 0.3045665066957269,
+        "iou": 0.17963931224583132
+      },
+      "Line": {
+        "precision": 0.2875841928927672,
+        "recall": 0.7070570980285149,
+        "f1": 0.40886789382590644,
+        "iou": 0.2569666542704847
+      }
+    }
+  },
+  "output_experiment_directory": "/home/wwt/projects/power-corridor/experiments/randla_v6_1/diagnosis_v6_1a/20261207_162416_581552",
+  "output_data_directory": "/home/wwt/projects/power-corridor/data/processed/randla_diagnosis_v6_1/20261207_162416_581552",
+  "scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ],
+  "test_data_used": false,
+  "optimizer_steps": 0
+}
