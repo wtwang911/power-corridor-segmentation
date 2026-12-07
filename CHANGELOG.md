@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-07 · V6.1-B Batch Size 4
+
+- 新增独立的批大小对照入口，支持 Batch Size 1 和 4。逐块构建近邻及插值索引，逐块归约交叉熵，沿用 V6 完整场景验证。
+- 完成 E2 Batch Size=4 五轮诊断，315 次更新。最佳 Epoch 5，Foreground mIoU 12.9791%。[实验对照](experiments/randla_v6_1/batch_size_ablation/20261207_165545_862279/summary.md)
+
 ## 2026-12-07 · randla-v6.1a-diagnosis
 
 - 归档 Epoch 3 误识别来源诊断。总体及三个验证场景的混淆矩阵逐项复现，Foreground mIoU 为 21.8303%。
