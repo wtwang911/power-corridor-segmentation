@@ -1,0 +1,40 @@
+--- train_equal_step.py（首次）
++++ train_equal_step.py（对齐启动）
+@@ -199,10 +199,17 @@
+         order_equal = (catalog == archived_order["block_catalog"] and
+                        all(orders[str(i)] == archived_order["epoch_block_indices"][str(i)] for i in range(1, 6)))
+         b.write_json(out / "sampling_order.json", dict(seed=b.SEED, block_catalog=catalog, epoch_block_indices=orders))
+-        val = b.prepare_validation()
+         sys.path.insert(0, str(b.UPSTREAM))
+         from network.RandLANet import Network
+ 
++        # 补齐 V6.1-B 的启动顺序；临时模型更新与正式 1,260 步分开。
++        warmup_hash = b.smoke(Network, blocks, out)
++        warmup = b.read_json(out / "smoke_check.json")
++        reference_warmup = b.read_json(REFERENCE / "smoke_check.json")
++        assert warmup_hash == cfg["initial_model_state_sha256"]
++        assert abs(warmup["loss"] - reference_warmup["loss"]) <= 1e-6
++        torch.cuda.empty_cache()
++        val = b.prepare_validation()
+         model, optimizer = b.create_model(Network)
+         assert not optimizer.state
+         initial = b.state_sha256(model)
+@@ -214,6 +221,8 @@
+                             cudnn_benchmark=torch.backends.cudnn.benchmark).items()}
+         config = {**cfg, "run_id": run_id, "epochs": EPOCHS, "optimizer_steps_per_epoch": len(blocks) // BATCH,
+                   "total_optimizer_steps": 1260, "learning_rate_scheduler": None, "resume": False,
++                  "startup_smoke_detached": True, "startup_smoke_optimizer_steps": 1,
++                  "prior_reproduction_attempt": "20261208_134353_166569",
+                   "reference_v6_1b": str(REFERENCE), "reference_v6_1b_config_sha256": b.sha(REFERENCE / "config.json"),
+                   "initial_model_state_sha256": initial, "initial_matches_v6_1b": initial_equal,
+                   "first_five_orders_match_v6_1b": order_equal, "validation_epochs": list(range(1, EPOCHS + 1)),
+@@ -307,7 +316,6 @@
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("--self-check", action="store_true", help="仅运行 V6.1-B 的共用逻辑模拟验收")
+     args = parser.parse_args()
+-    if args.self_check:
+-        b.self_check()
+-    else:
++    b.self_check()
++    if not args.self_check:
+         run()

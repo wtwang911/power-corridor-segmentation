@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "stage": "第 5 轮复现检查",
+  "exception": "AssertionError",
+  "message": "前五轮与 V6.1-B 不一致；停止，差异和环境见 reproduction_epoch5.json",
+  "completed_epochs": 5,
+  "optimizer_steps": 315,
+  "train_points_seen": 5160960
+}

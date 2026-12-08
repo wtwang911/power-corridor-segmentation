@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-08 · randla-v6.1c-equal-step
+
+- 归档 E2 Batch Size 4 的 20 轮等更新对照，完成 1,260 次更新。全 20 轮和五个匹配点最佳 Foreground mIoU 分别为 18.8497% 和 10.5958%。
+- 保留三次复现 FAIL、两个提前停止的批次、GPU 数值探针和源码校验补丁。当前 Batch Size 对照阶段结束。正式训练需增加确定性检查和多种子统计，研究主线转向 V7 TASP。[阶段归档](experiments/randla_v6_1/equal_step_ablation/README.md)
+
 ## 2026-12-07 · V6.1-B Batch Size 4
 
 - 新增独立的批大小对照入口，支持 Batch Size 1 和 4。逐块构建近邻及插值索引，逐块归约交叉熵，沿用 V6 完整场景验证。

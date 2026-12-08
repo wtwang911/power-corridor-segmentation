@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "optimizer_steps": 1,
+  "temporary_model": true,
+  "initial_model_state_sha256": "a43ceaea7c6c54bc340768b29d056a3f050f19ba034a016a783baa6e7152fc66",
+  "updated_parameter_tensors": 118,
+  "loss": 1.3048551082611084,
+  "shapes": {
+    "features": [
+      4,
+      3,
+      4096
+    ],
+    "logits": [
+      4,
+      3,
+      4096
+    ],
+    "labels": [
+      4,
+      4096
+    ],
+    "confidence": [
+      4,
+      4096
+    ],
+    "xyz": [
+      [
+        4,
+        4096,
+        3
+      ],
+      [
+        4,
+        1024,
+        3
+      ],
+      [
+        4,
+        256,
+        3
+      ],
+      [
+        4,
+        64,
+        3
+      ]
+    ],
+    "neigh_idx": [
+      [
+        4,
+        4096,
+        16
+      ],
+      [
+        4,
+        1024,
+        16
+      ],
+      [
+        4,
+        256,
+        16
+      ],
+      [
+        4,
+        64,
+        16
+      ]
+    ],
+    "sub_idx": [
+      [
+        4,
+        1024,
+        16
+      ],
+      [
+        4,
+        256,
+        16
+      ],
+      [
+        4,
+        64,
+        16
+      ],
+      [
+        4,
+        16,
+        16
+      ]
+    ],
+    "interp_idx": [
+      [
+        4,
+        4096,
+        1
+      ],
+      [
+        4,
+        1024,
+        1
+      ],
+      [
+        4,
+        256,
+        1
+      ],
+      [
+        4,
+        64,
+        1
+      ]
+    ]
+  },
+  "block_local_indices": true,
+  "ignore_logit_gradient_zero": true,
+  "gradients_finite": true,
+  "peak_allocated_mib": 505.453125,
+  "peak_reserved_mib": 524.0,
+  "blocks": [
+    {
+      "scene": "0040",
+      "block": 0
+    },
+    {
+      "scene": "0040",
+      "block": 1
+    },
+    {
+      "scene": "0040",
+      "block": 2
+    },
+    {
+      "scene": "0040",
+      "block": 3
+    }
+  ]
+}

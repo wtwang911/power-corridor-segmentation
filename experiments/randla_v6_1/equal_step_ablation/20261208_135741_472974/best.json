@@ -1,0 +1,6 @@
+{
+  "epoch": 5,
+  "foreground_miou": 0.18849737452529336,
+  "matched_best_epoch": 8,
+  "matched_best_foreground_miou": 0.10595827273749713
+}

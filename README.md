@@ -1,6 +1,6 @@
 # 电力廊道点云弱监督精细语义分割
 
-基于 WHU-Urban3D ALS 粗粒度标签研究 Background、Tower、Line 三分类。当前归档涵盖 V0 冻结数据集、V1 多尺度几何伪标签、[V2 语义先验与杆塔补充实验](experiments/pseudo_label_v2/20261205_193447_107705/README.md)、[V3-A 邻域构建消融](experiments/neighborhood_ablation_v3/20261205_194615_469157/README.md) 和 [V3-B 语义自适应实验](experiments/neighborhood_v3b/20261205_195002_743384/README.md)。RandLA-Net 的历史二分类短跑单独存档。V6 三分类弱监督已完成单批次验收和基于 V5.1 伪标签的全训练集目标感知采样，正式训练与分割精度评估仍待开展。
+基于 WHU-Urban3D ALS 粗粒度标签研究 Background、Tower、Line 三分类。当前归档涵盖 V0 冻结数据集、V1 多尺度几何伪标签、[V2 语义先验与杆塔补充实验](experiments/pseudo_label_v2/20261205_193447_107705/README.md)、[V3-A 邻域构建消融](experiments/neighborhood_ablation_v3/20261205_194615_469157/README.md) 和 [V3-B 语义自适应实验](experiments/neighborhood_v3b/20261205_195002_743384/README.md)。RandLA-Net 的历史二分类短跑单独存档。V6 三分类弱监督已完成单批次验收和基于 V5.1 伪标签的全训练集目标感知采样，已归档 E2 短训、误识别诊断和两种批大小对照。V6.1-C 为探索性结果，三次严格复现均为 FAIL。当前转向 V7 TASP 拓扑关联增强伪标签研究。
 
 | 入口 | 用途 |
 |---|---|
@@ -8,7 +8,8 @@
 | [实验日志](docs/experiment_log.md) | 几何、伪标签及弱监督实验记录 |
 | [V6 目标感知采样](experiments/randla_v6/sampling_pilot/20261205_204923_312901/README.md) | V5.1 数据审计、采样分布及复跑 |
 | [复现与 Git 操作](docs/version_history.md) | 独立目录复跑、提交、功能分支、标签与回退 |
-| [算法路线](docs/research_plan.md) | V0–V6 阶段及评估边界 |
+| [V6.1-C 等更新对照](experiments/randla_v6_1/equal_step_ablation/README.md) | 三次运行、五个匹配点与数值复现诊断 |
+| [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
 | [变更记录](CHANGELOG.md) | 已纳入版本管理的成果 |
 
 在 WSL 项目根目录激活 `source ~/.venvs/whu-randla/bin/activate`。新环境使用 CPython 3.11.17 并执行 `python -m pip install -r requirements.txt`。从本地数据备份恢复 H5 后按复现说明运行。V1 参数快照见 configs/geometry/v1.json 和 configs/pseudo_label/v1.json，历史脚本直接使用源码常量。新实验在独立目录输出，避免重跑覆盖旧结果。
