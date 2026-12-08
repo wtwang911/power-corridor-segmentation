@@ -1,0 +1,22 @@
+{
+  "dataset_version": "v1.0",
+  "scenes": ["0923", "1116", "2428"],
+  "pilot_scene": "1116",
+  "tasp0_run": "20261208_150744_180927",
+  "candidate_raw_semantic": 200700,
+  "distance_multipliers": [0.5, 1.0, 1.5, 2.0],
+  "height_gap_fraction_of_distance": 0.6,
+  "section_margin_m": 0.35,
+  "horizontal_multiplier_of_component_radius": 1.0,
+  "structure_min_points": 8,
+  "structure_min_occupied_layers": 2,
+  "match_fractions": [0.25, 0.5, 0.75, 1.0],
+  "visualization_multiplier": 2.0,
+  "visualization_radius_m": 2.5,
+  "basis": {
+    "distance": "沿用 TASP-0 以未标注种子最近邻中位数定标的场景连接半径。半倍到两倍检查短程扩展敏感性。",
+    "height": "固定垂直间隙为同档三维距离的 60%，检验局部垂直连续性假设。",
+    "section": "沿用 TASP-0 的 0.35 m 截面边界容差。截面有效且分量至少覆盖两层、包含八点时，水平偏移约束为一个场景连接半径。",
+    "unknown": "缺少适用截面、分量过小或水平量缺失时，DHS 保留 DH 的决定并分组报告。"
+  }
+}

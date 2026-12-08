@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "reference": "/home/wwt/projects/power-corridor/experiments/pseudo_label_v5/val/20261205_201524_815250",
+  "aggregate_tower_line_tp_fp_fn": {
+    "Tower": [
+      17775,
+      4362,
+      6512
+    ],
+    "Line": [
+      48058,
+      847,
+      10578
+    ]
+  },
+  "per_scene": [
+    {
+      "scene": "0923",
+      "scope": "full_scene",
+      "class": "Background",
+      "tp": 2034330,
+      "fp": 206,
+      "fn": 50461,
+      "precision": 0.9998987484124144,
+      "recall": 0.9757956552959025,
+      "f1": 0.9877001752956247,
+      "valid_points": 2085510,
+      "assigned_points": 2035052,
+      "coverage": 0.9758054384778783
+    },
+    {
+      "scene": "0923",
+      "scope": "full_scene",
+      "class": "Tower",
+      "tp": 0,
+      "fp": 510,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": 0.0,
+      "valid_points": 2085510,
+      "assigned_points": 2035052,
+      "coverage": 0.9758054384778783
+    },
+    {
+      "scene": "0923",
+      "scope": "full_scene",
+      "class": "Line",
+      "tp": 0,
+      "fp": 6,
+      "fn": 719,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "valid_points": 2085510,
+      "assigned_points": 2035052,
+      "coverage": 0.9758054384778783
+    },
+    {
+      "scene": "1116",
+      "scope": "full_scene",
+      "class": "Background",
+      "tp": 2233584,
+      "fp": 94,
+      "fn": 1851,
+      "precision": 0.9999579169423704,
+      "recall": 0.9991719732401076,
+      "f1": 0.9995647905971499,
+      "valid_points": 2312851,
+      "assigned_points": 2299969,
+      "coverage": 0.9944302508030133
+    },
+    {
+      "scene": "1116",
+      "scope": "full_scene",
+      "class": "Tower",
+      "tp": 15798,
+      "fp": 3785,
+      "fn": 6143,
+      "precision": 0.8067201143849257,
+      "recall": 0.7200218768515565,
+      "f1": 0.7609093536268182,
+      "valid_points": 2312851,
+      "assigned_points": 2299969,
+      "coverage": 0.9944302508030133
+    },
+    {
+      "scene": "1116",
+      "scope": "full_scene",
+      "class": "Line",
+      "tp": 45880,
+      "fp": 828,
+      "fn": 9595,
+      "precision": 0.9822728440524108,
+      "recall": 0.8270392068499324,
+      "f1": 0.8979967313545306,
+      "valid_points": 2312851,
+      "assigned_points": 2299969,
+      "coverage": 0.9944302508030133
+    },
+    {
+      "scene": "2428",
+      "scope": "full_scene",
+      "class": "Background",
+      "tp": 2088860,
+      "fp": 0,
+      "fn": 18997,
+      "precision": 1.0,
+      "recall": 0.9909875290401579,
+      "f1": 0.9954733664433413,
+      "valid_points": 2112645,
+      "assigned_points": 2093095,
+      "coverage": 0.9907461973024336
+    },
+    {
+      "scene": "2428",
+      "scope": "full_scene",
+      "class": "Tower",
+      "tp": 1977,
+      "fp": 67,
+      "fn": 369,
+      "precision": 0.9672211350293543,
+      "recall": 0.8427109974424553,
+      "f1": 0.9006833712984055,
+      "valid_points": 2112645,
+      "assigned_points": 2093095,
+      "coverage": 0.9907461973024336
+    },
+    {
+      "scene": "2428",
+      "scope": "full_scene",
+      "class": "Line",
+      "tp": 2178,
+      "fp": 13,
+      "fn": 264,
+      "precision": 0.9940666362391603,
+      "recall": 0.8918918918918919,
+      "f1": 0.9402115260090654,
+      "valid_points": 2112645,
+      "assigned_points": 2093095,
+      "coverage": 0.9907461973024336
+    }
+  ],
+  "precise_labels_sha256": {
+    "0923": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+    "1116": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+    "2428": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74"
+  },
+  "prediction_source": "TASP-0 V5 rules and original cache replay; no validation prediction NPZ in TASP-0",
+  "per_scene_metrics_exact": true,
+  "predictions_frozen_before_precise_labels": true
+}

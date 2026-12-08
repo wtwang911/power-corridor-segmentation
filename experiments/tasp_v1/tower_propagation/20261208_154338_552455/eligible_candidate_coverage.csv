@@ -1,0 +1,5 @@
+﻿scene,total_points,all_v5_missed_tower,missed_outside_raw_200700,missed_raw_200700_without_seed,eligible_candidates,eligible_true_tower,eligible_precision,eligible_fraction_of_all_v5_misses,missed_v5_background,missed_raw_200700_v5_background,missed_v5_line,missed_raw_200700_v5_line,missed_v5_ignore,missed_raw_200700_v5_ignore
+0923,2085685,0,0,0,440,0,0.0,,0,0,0,0,0,0
+1116,2312865,6143,0,2,6860,5219,0.7620090524164111,0.8495848933745727,94,94,828,828,5221,5221
+2428,2112699,369,0,0,546,356,0.660482374768089,0.964769647696477,0,0,13,13,356,356
+ALL_DEV,6511249,6512,0,2,7846,5575,0.7121870209504343,0.8561117936117936,94,94,841,841,5577,5577

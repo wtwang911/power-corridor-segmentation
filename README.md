@@ -10,6 +10,7 @@
 | [复现与 Git 操作](docs/version_history.md) | 独立目录复跑、提交、功能分支、标签与回退 |
 | [V6.1-C 等更新对照](experiments/randla_v6_1/equal_step_ablation/README.md) | 三次运行、五个匹配点与数值复现诊断 |
 | [TASP-0 拓扑特征诊断](experiments/tasp_v0/diagnosis/README.md) | V5 基线复现、TT／LL／TL 关系覆盖、种子碎片化 |
+| [TASP-1 杆塔结构传播](experiments/tasp_v1/tower_propagation/README.md) | 同量与同召回匹配、塔线误赋与向下传播 |
 | [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
 | [变更记录](CHANGELOG.md) | 已纳入版本管理的成果 |
 

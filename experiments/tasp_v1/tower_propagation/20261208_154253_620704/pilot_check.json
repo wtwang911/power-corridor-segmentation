@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "simulation_pass": true,
+  "archived_v5_metrics_exact": {
+    "Background": [
+      6356774,
+      300,
+      71309
+    ],
+    "Tower": [
+      17775,
+      4362,
+      6512
+    ],
+    "Line": [
+      48058,
+      847,
+      10578
+    ]
+  },
+  "labels_opened": false,
+  "scene": "1116",
+  "prediction_file": "/home/wwt/projects/power-corridor/data/processed/tasp_v1/20261208_154253_620704/1116_predictions.npz",
+  "sha256": "cf8ed56f6bff094fd4e0ed976d5cf789c216eccf136167f67535548f18b13d7e",
+  "raw_points": 2312865,
+  "eligible": 6860,
+  "tower_seed": 7798,
+  "tower_components": 536,
+  "section_applied": 1091,
+  "radius_m": 0.592789039718009,
+  "distance_thresholds_m": {
+    "0.5": 0.2963945198590045,
+    "1.0": 0.592789039718009,
+    "1.5": 0.8891835595770134,
+    "2.0": 1.185578079436018
+  },
+  "height_thresholds_m": {
+    "0.5": 0.1778367119154027,
+    "1.0": 0.3556734238308054,
+    "1.5": 0.5335101357462081,
+    "2.0": 0.7113468476616108
+  },
+  "horizontal_threshold_m": 0.592789039718009,
+  "counts": {
+    "D": [
+      12,
+      212,
+      915,
+      2073
+    ],
+    "DH": [
+      11,
+      145,
+      531,
+      1203
+    ],
+    "DHS": [
+      11,
+      109,
+      396,
+      915
+    ]
+  },
+  "seconds": 0.392205684000146,
+  "process_peak_rss_mib": 188.83984375
+}
