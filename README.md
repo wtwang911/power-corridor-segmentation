@@ -12,7 +12,10 @@
 | [TASP-0 拓扑特征诊断](experiments/tasp_v0/diagnosis/README.md) | V5 基线复现、TT／LL／TL 关系覆盖、种子碎片化 |
 | [TASP-1 杆塔结构传播](experiments/tasp_v1/tower_propagation/README.md) | 同量与同召回匹配、塔线误赋与向下传播 |
 | [TASP-1C 塔线竞争](experiments/tasp_v1c/tower_line_competition/README.md) | 开发集全参数对照、导线证据缺口及误报权衡 |
+| [TASP-2A 导线发现](experiments/tasp_v2a/line_seed_discovery/README.md) | 方向图、独立片段、证据覆盖与漏识别恢复率更正 |
 | [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
+
+自 TASP-2B 起，1116 用于主要拓扑结构开发，2428 用于稀疏设施辅助开发。实际点云观察显示 0923 无真实杆塔，只有少量路灯和高度碎片化的导线，适合评价结构缺失及背景干扰。0923 曾参与方法开发，继续按冻结参数评估。报告同时列出三个场景、`TOPOLOGY_DEV`（1116+2428）和 `ALL_VAL`（三个原验证场景）。原冻结数据划分继续沿用。
 | [变更记录](CHANGELOG.md) | 已纳入版本管理的成果 |
 
 在 WSL 项目根目录激活 `source ~/.venvs/whu-randla/bin/activate`。新环境使用 CPython 3.11.17 并执行 `python -m pip install -r requirements.txt`。从本地数据备份恢复 H5 后按复现说明运行。V1 参数快照见 configs/geometry/v1.json 和 configs/pseudo_label/v1.json，历史脚本直接使用源码常量。新实验在独立目录输出，避免重跑覆盖旧结果。

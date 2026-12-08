@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "source_run": "20261208_162856_599268",
+  "changes": {
+    "candidate_generation_statistics": 16,
+    "graph_ablation_metrics": 16
+  },
+  "example": {
+    "scene": "1116",
+    "source": "A1",
+    "rule": "loose_union",
+    "v5_background": "42",
+    "v5_tower": "5815",
+    "points": "60659",
+    "true_background": "65",
+    "true_tower": "5696",
+    "true_line": "54884",
+    "truth_ignore": "14",
+    "precision": "0.9050045345865282",
+    "scene_line_recall": "0.9893465525011267",
+    "recovery_of_v5_missed_line": 0.9384054194893173,
+    "newly_covered_missed_line": 9004,
+    "source_line_recall": "0.9893465525011267",
+    "v5_missed_line_denominator": 9595
+  },
+  "source_artifact_sha256": {
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/candidate_generation_statistics.csv": "b55a34afd0044a43f6f72b7e56871ab7d7ca5a3899637a8346eb0b70679cd755",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/graph_ablation_metrics.csv": "144cd6e4d8a0a19173260939238b0c770250a46905da3fe0e3d939f466625aa7",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/new_seed_precision_recall.csv": "7236afdea5485c1b55d168f5c4b5b9820309c11d8250a570c58a1d5d9595e0a1",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/line_component_statistics.csv": "c7e0b4f81509c25605afb5a95c26555f0b7d4e7844391c1a52ad3f45064e54e5",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/candidate_by_v5_label.csv": "f8a26dd2ad2b06258cbd3833f30129c17c55a7c0e04f57afbf491f197aa3c058",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/line_evidence_coverage_comparison.csv": "c1c28d2eb62f7e1e6a2f76b79f25c33ee42a550987156f38b1eea32ebc8c4864",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/tower_vs_line_discriminability.csv": "aad596b99aa89e8ab2f20bed42be5e4ecb51a7735b474f5774e4b9c12dc70ced"
+  },
+  "source_point_outputs_unchanged": true,
+  "script_sha256": "ff859892007977f0b76dc4a25a749e9cbf81325b27f78b5c248241bfe337228b",
+  "denominator": "场景所有精标 Line 且 V5 预测非 Line",
+  "numerator": "当前范围中新覆盖的精标 Line 且 V5 预测非 Line",
+  "human_ignore_excluded_from_precision_and_miss_denominators": true
+}

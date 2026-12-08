@@ -1,0 +1,26 @@
+{
+  "data_version": "v1.0",
+  "scenes": ["0923", "1116", "2428"],
+  "pilot_scene": "1116",
+  "tasp0_run": "20261208_150744_180927",
+  "tasp1c_run": "20261208_160612_663409",
+  "scales": [16, 32, 64],
+  "source_codes": {"A1": 200700, "A2": 200900, "A3": 200601},
+  "v5_strict": {"linearity_min": 0.8, "planarity_max": 0.15, "verticality_max": 0.2},
+  "loose": {"linearity_min": 0.65, "planarity_max": 0.25, "verticality_max": 0.35, "min_passed_scales": 1},
+  "pca": {"primary_k": 32, "reliability_min": 0.55, "secondary_agreement_min": 0.85, "batch_size": 1536, "workers": 4},
+  "graph": {"baseline_radius_multiplier": 1.5, "candidate_nn_multiplier": 3.0, "radius_bounds_m": [0.55, 1.12],
+            "min_direction_cos": 0.9, "min_alignment_cos": 0.85, "max_edges": 2500000},
+  "components": {"min_points": 6, "min_horizontal_length_m": 1.0, "min_longitudinal_occupancy": 0.55,
+                 "min_direction_agreement": 0.72, "max_transverse_width_m": 0.85, "scene_span_warning": 0.75,
+                 "tower_near_m": 3.0, "local_neighbors": 12, "local_extent_m": 0.65, "local_min_linearity": 0.8,
+                 "local_max_rms_m": 0.30, "local_search_radius_multiplier": 2.0, "anchor_valid_share_min": 0.2},
+  "evidence": {"near_sigma_multiplier": 2.0, "orthogonal_sigma_multiplier": 1.0, "extension_m": 2.0},
+  "basis": {
+    "candidates": "V5 用 Electric K64 严格阈值复核，宽松阈值任一尺度通过用于候选发现。A1 至 A3 分开报告。",
+    "graph_radius": "TASP-0 Line 无标签连接尺度的1.5倍与本次候选正最近邻中位距离的3倍取大，再限制在0.55至1.12米。",
+    "edges": "三个图共用半径搜索。未知方向仅支持距离图，零长边剔除。方向和位移余弦约束由预设物理方向容差给定。",
+    "structure": "长度、层间覆盖和候选正交宽度只用于片段可用性及风险标记。利用局部拟合约束导线证据，不拟合全局悬链线。",
+    "comparison": "证据沿用 TASP-1C 的 sigma 和有效距离、正交距及延伸限制。仅作同一候选集合上的离线评价。"
+  }
+}

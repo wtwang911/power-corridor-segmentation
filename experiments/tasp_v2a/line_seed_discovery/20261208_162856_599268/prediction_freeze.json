@@ -1,0 +1,224 @@
+{
+  "geometry_and_evidence_frozen": true,
+  "precise_labels_opened": false,
+  "scenes": [
+    {
+      "status": "READY_FOR_GEOMETRIC_REVIEW",
+      "simulation_pass": true,
+      "scene": "1116",
+      "candidates": 60836,
+      "old_line_seeds": 46708,
+      "line_sigma_m": 0.3910820459968748,
+      "graph_radius_m": 0.5866230689953122,
+      "scene_diagonal_m": 282.6438810173723,
+      "positive_candidate_nn_median_m": 0.14682023654772458,
+      "reliable_direction": 56518,
+      "edge_counts": [
+        264247,
+        229290,
+        106861
+      ],
+      "duplicate_zero_edges": 2,
+      "structures": {
+        "G0": {
+          "components": 5603,
+          "qualified": 1075,
+          "independent_qualified": 0,
+          "broad": 3,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 24.731862830415746,
+          "largest_accepted_span_xy_m": 12.504725669222017
+        },
+        "G1": {
+          "components": 3352,
+          "qualified": 959,
+          "independent_qualified": 344,
+          "broad": 52,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 202.69375616693895,
+          "largest_accepted_span_xy_m": 46.67980190885561
+        },
+        "G2": {
+          "components": 7463,
+          "qualified": 980,
+          "independent_qualified": 354,
+          "broad": 26,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 88.87827437709397,
+          "largest_accepted_span_xy_m": 46.67980190885561
+        },
+        "G3": {
+          "components": 10946,
+          "qualified": 1901,
+          "independent_qualified": 321,
+          "broad": 3,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 39.13729090091061,
+          "largest_accepted_span_xy_m": 39.13729090091061
+        }
+      },
+      "fixed_candidates": 6860,
+      "old_evidence": 213,
+      "new_evidence": {
+        "G1": 1431,
+        "G2": 2271,
+        "G3": 2401,
+        "G3_independent": 1393
+      },
+      "geometry_outputs_sha256": {
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_candidates.npz": "8077759f4fc6d6c32956554574a650afa35a7bb0cbad9f809dea2fd8d2491b09",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_directions.npz": "64550c281f23b416127542b8ad188e28b37b6ed7057577a4d0539b12d0e87b1f",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_graphs.npz": "982d5d9f2ddc7059f538832b33a62b2a056452fbc1641039bf5eb1beb6f8b882",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_line_evidence.npz": "3b4b15dc2ce09c3fac38e798b98682c46b93c62812bab10ffd2444ac9301d18e",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_components.json": "a9e48ca391b5179602d93b3bfc28a06bf61532ff2643cf80cea9be6eaee4b828"
+      },
+      "fine_labels_opened": false,
+      "elapsed_seconds": 9.219331258000238,
+      "peak_rss_mib": 337.28515625
+    },
+    {
+      "scene": "0923",
+      "candidates": 15835,
+      "old_line_seeds": 6,
+      "line_sigma_m": 0.95,
+      "graph_radius_m": 1.12,
+      "scene_diagonal_m": 282.6438810173723,
+      "positive_candidate_nn_median_m": 0.03199958801269531,
+      "reliable_direction": 5169,
+      "edge_counts": [
+        554765,
+        52678,
+        25408
+      ],
+      "duplicate_zero_edges": 200,
+      "structures": {
+        "G0": {
+          "components": 1,
+          "qualified": 1,
+          "independent_qualified": 0,
+          "broad": 0,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 1.5811388300841898,
+          "largest_accepted_span_xy_m": 1.5811388300841898
+        },
+        "G1": {
+          "components": 467,
+          "qualified": 54,
+          "independent_qualified": 54,
+          "broad": 53,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 41.206523015931595,
+          "largest_accepted_span_xy_m": 17.63209077222551
+        },
+        "G2": {
+          "components": 11300,
+          "qualified": 81,
+          "independent_qualified": 81,
+          "broad": 29,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 17.738580173241036,
+          "largest_accepted_span_xy_m": 17.416570100410127
+        },
+        "G3": {
+          "components": 11680,
+          "qualified": 109,
+          "independent_qualified": 108,
+          "broad": 2,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 17.416570100410127,
+          "largest_accepted_span_xy_m": 17.416570100410127
+        }
+      },
+      "fixed_candidates": 440,
+      "old_evidence": 91,
+      "new_evidence": {
+        "G1": 0,
+        "G2": 79,
+        "G3": 215,
+        "G3_independent": 58
+      },
+      "geometry_outputs_sha256": {
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/0923_candidates.npz": "1924c791f5612523ea0446b8f2dcc36c0ea6308dcc25ae18b1722d696875ddcc",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/0923_directions.npz": "b7aceac586353541ff85ebff7bea45bed47eb19f1fa4d08d084dc935d1924542",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/0923_graphs.npz": "ff3996d6a0d39b1511cf08b63b5bd04ab1b9a48647f61ceb524495072ecbac47",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/0923_line_evidence.npz": "2b6afbb06a468e8d07a09342f85f70e2503ed66ed5f5354696e4cd42282a7b12",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/0923_components.json": "664f799f12fa9bd007bf8176c17edb08968517a4e9adb61d16a8ecc3714f4a01"
+      },
+      "fine_labels_opened": false,
+      "elapsed_seconds": 5.740029931999743,
+      "peak_rss_mib": 332.4609375
+    },
+    {
+      "scene": "2428",
+      "candidates": 5974,
+      "old_line_seeds": 2197,
+      "line_sigma_m": 0.4903701179110292,
+      "graph_radius_m": 0.7355551768665438,
+      "scene_diagonal_m": 282.6438810173723,
+      "positive_candidate_nn_median_m": 0.10497028441474016,
+      "reliable_direction": 3947,
+      "edge_counts": [
+        40063,
+        23079,
+        9447
+      ],
+      "duplicate_zero_edges": 8,
+      "structures": {
+        "G0": {
+          "components": 111,
+          "qualified": 9,
+          "independent_qualified": 0,
+          "broad": 5,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 24.89197363734945,
+          "largest_accepted_span_xy_m": 9.128049576032112
+        },
+        "G1": {
+          "components": 271,
+          "qualified": 32,
+          "independent_qualified": 28,
+          "broad": 13,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 41.32966974901324,
+          "largest_accepted_span_xy_m": 6.576473218982953
+        },
+        "G2": {
+          "components": 2277,
+          "qualified": 37,
+          "independent_qualified": 34,
+          "broad": 4,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 41.17346118861032,
+          "largest_accepted_span_xy_m": 10.320640726234007
+        },
+        "G3": {
+          "components": 2593,
+          "qualified": 66,
+          "independent_qualified": 37,
+          "broad": 0,
+          "scene_spanning": 0,
+          "largest_span_xy_m": 39.05529933632567,
+          "largest_accepted_span_xy_m": 39.05529933632567
+        }
+      },
+      "fixed_candidates": 546,
+      "old_evidence": 5,
+      "new_evidence": {
+        "G1": 14,
+        "G2": 52,
+        "G3": 166,
+        "G3_independent": 43
+      },
+      "geometry_outputs_sha256": {
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/2428_candidates.npz": "162276dd23210d5672ebb03eaa3cbc63f1a19dc053f2b990122fa66456030d85",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/2428_directions.npz": "adf9b6d0eb75564860be35297a43e5f265d236e24cc30cdf722b59c155236049",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/2428_graphs.npz": "1913951e865c91e722fb99acce4d29fc25c811529df36d69e1c6f3460c22abd5",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/2428_line_evidence.npz": "a18c6a82306715462311e60538452bc83882f53e4a3883f562e549db62dcc88b",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/2428_components.json": "295e6c36d9fd32e72257c278ea7f52b04d941e5faa9a75e04cf4717057cf5840"
+      },
+      "fine_labels_opened": false,
+      "elapsed_seconds": 1.9258213909997721,
+      "peak_rss_mib": 342.234375
+    }
+  ]
+}

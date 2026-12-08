@@ -31,6 +31,7 @@
 /data/processed/tasp_v0/
 /data/processed/tasp_v1/
 /data/processed/tasp_v1c/
+/data/processed/tasp_v2a/
 /code/randla_net_baseline/upstream/
 .venv*/
 venv*/

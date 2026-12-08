@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "experiment": "/home/wwt/projects/power-corridor/experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268",
+  "local_data": "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268",
+  "v5_line_seed_exact": true,
+  "fixed_query_indices_preserved": true,
+  "precise_labels_opened_after_freeze": true,
+  "development_only": true,
+  "test_data_used": false,
+  "training_data_generated": false,
+  "tower_competition_rerun": false,
+  "model_training": false,
+  "wall_seconds_finish": 11.223358053999618,
+  "peak_rss_mib": 443.17578125
+}

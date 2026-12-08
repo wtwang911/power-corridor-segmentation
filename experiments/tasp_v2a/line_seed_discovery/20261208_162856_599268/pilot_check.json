@@ -1,0 +1,74 @@
+{
+  "status": "READY_FOR_GEOMETRIC_REVIEW",
+  "simulation_pass": true,
+  "scene": "1116",
+  "candidates": 60836,
+  "old_line_seeds": 46708,
+  "line_sigma_m": 0.3910820459968748,
+  "graph_radius_m": 0.5866230689953122,
+  "scene_diagonal_m": 282.6438810173723,
+  "positive_candidate_nn_median_m": 0.14682023654772458,
+  "reliable_direction": 56518,
+  "edge_counts": [
+    264247,
+    229290,
+    106861
+  ],
+  "duplicate_zero_edges": 2,
+  "structures": {
+    "G0": {
+      "components": 5603,
+      "qualified": 1075,
+      "independent_qualified": 0,
+      "broad": 3,
+      "scene_spanning": 0,
+      "largest_span_xy_m": 24.731862830415746,
+      "largest_accepted_span_xy_m": 12.504725669222017
+    },
+    "G1": {
+      "components": 3352,
+      "qualified": 959,
+      "independent_qualified": 344,
+      "broad": 52,
+      "scene_spanning": 0,
+      "largest_span_xy_m": 202.69375616693895,
+      "largest_accepted_span_xy_m": 46.67980190885561
+    },
+    "G2": {
+      "components": 7463,
+      "qualified": 980,
+      "independent_qualified": 354,
+      "broad": 26,
+      "scene_spanning": 0,
+      "largest_span_xy_m": 88.87827437709397,
+      "largest_accepted_span_xy_m": 46.67980190885561
+    },
+    "G3": {
+      "components": 10946,
+      "qualified": 1901,
+      "independent_qualified": 321,
+      "broad": 3,
+      "scene_spanning": 0,
+      "largest_span_xy_m": 39.13729090091061,
+      "largest_accepted_span_xy_m": 39.13729090091061
+    }
+  },
+  "fixed_candidates": 6860,
+  "old_evidence": 213,
+  "new_evidence": {
+    "G1": 1431,
+    "G2": 2271,
+    "G3": 2401,
+    "G3_independent": 1393
+  },
+  "geometry_outputs_sha256": {
+    "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_candidates.npz": "8077759f4fc6d6c32956554574a650afa35a7bb0cbad9f809dea2fd8d2491b09",
+    "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_directions.npz": "64550c281f23b416127542b8ad188e28b37b6ed7057577a4d0539b12d0e87b1f",
+    "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_graphs.npz": "982d5d9f2ddc7059f538832b33a62b2a056452fbc1641039bf5eb1beb6f8b882",
+    "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_line_evidence.npz": "3b4b15dc2ce09c3fac38e798b98682c46b93c62812bab10ffd2444ac9301d18e",
+    "/home/wwt/projects/power-corridor/data/processed/tasp_v2a/20261208_162856_599268/1116_components.json": "a9e48ca391b5179602d93b3bfc28a06bf61532ff2643cf80cea9be6eaee4b828"
+  },
+  "fine_labels_opened": false,
+  "elapsed_seconds": 9.219331258000238,
+  "peak_rss_mib": 337.28515625
+}

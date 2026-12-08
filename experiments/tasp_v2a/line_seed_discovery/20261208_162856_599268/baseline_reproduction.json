@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "line_seed_rule_exact": true,
+  "v5_full_scene_tower_line": {
+    "Tower": [
+      17775,
+      4362,
+      6512
+    ],
+    "Line": [
+      48058,
+      847,
+      10578
+    ]
+  },
+  "reference_v0_components_exact": true,
+  "v1c_candidate_count": 7846,
+  "old_line_evidence_summary": {
+    "all": 309,
+    "true_line": 70,
+    "true_tower": 148,
+    "downward_false_line": 11
+  },
+  "fixed_candidate_true_counts": {
+    "tower": 5575,
+    "line": 1595
+  },
+  "baseline_old_capacity_downward": 233,
+  "precise_labels_opened_after_freeze": true
+}
