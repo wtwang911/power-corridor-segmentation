@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "exact": true,
+  "checked_scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ],
+  "checked_rows": [
+    27,
+    9,
+    15,
+    3
+  ],
+  "source_rule_map": {
+    "0": "Outside_candidate_background",
+    "1": "Geometry_background",
+    "2": "Tower_seed",
+    "3": "Line_seed",
+    "4": "Tower_expansion",
+    "255": "Uncertain"
+  },
+  "metrics": [
+    {
+      "scope": "full_scene",
+      "class": "Background",
+      "tp": 6356774,
+      "fp": 300,
+      "fn": 71309,
+      "precision": 0.9999528084776109,
+      "recall": 0.9889066460405069,
+      "f1": 0.9943990519631476
+    },
+    {
+      "scope": "full_scene",
+      "class": "Tower",
+      "tp": 17775,
+      "fp": 4362,
+      "fn": 6512,
+      "precision": 0.8029543298549939,
+      "recall": 0.7318730184872566,
+      "f1": 0.7657677063587799
+    },
+    {
+      "scope": "full_scene",
+      "class": "Line",
+      "tp": 48058,
+      "fp": 847,
+      "fn": 10578,
+      "precision": 0.9826807074941213,
+      "recall": 0.819598881233372,
+      "f1": 0.8937614491217303
+    },
+    {
+      "scope": "all_candidates",
+      "class": "Background",
+      "tp": 73831,
+      "fp": 300,
+      "fn": 71309,
+      "precision": 0.9959531100349381,
+      "recall": 0.508688163152818,
+      "f1": 0.6734223859972363
+    },
+    {
+      "scope": "all_candidates",
+      "class": "Tower",
+      "tp": 17775,
+      "fp": 4362,
+      "fn": 6512,
+      "precision": 0.8029543298549939,
+      "recall": 0.7318730184872566,
+      "f1": 0.7657677063587799
+    },
+    {
+      "scope": "all_candidates",
+      "class": "Line",
+      "tp": 48058,
+      "fp": 847,
+      "fn": 10578,
+      "precision": 0.9826807074941213,
+      "recall": 0.819598881233372,
+      "f1": 0.8937614491217303
+    },
+    {
+      "scope": "electric_only",
+      "class": "Background",
+      "tp": 446,
+      "fp": 94,
+      "fn": 1424,
+      "precision": 0.825925925925926,
+      "recall": 0.23850267379679144,
+      "f1": 0.37012448132780085
+    },
+    {
+      "scope": "electric_only",
+      "class": "Tower",
+      "tp": 17775,
+      "fp": 4362,
+      "fn": 6512,
+      "precision": 0.8029543298549939,
+      "recall": 0.7318730184872566,
+      "f1": 0.7657677063587799
+    },
+    {
+      "scope": "electric_only",
+      "class": "Line",
+      "tp": 48058,
+      "fp": 847,
+      "fn": 9859,
+      "precision": 0.9826807074941213,
+      "recall": 0.829773641590552,
+      "f1": 0.8997771994532962
+    }
+  ],
+  "scene_statistics": [
+    {
+      "scene": "0923",
+      "total_points": 2085685,
+      "candidate_points": 115750,
+      "background": 2034650,
+      "tower": 510,
+      "line": 6,
+      "ignore": 50519,
+      "tower_seed": 491,
+      "tower_expansion": 19,
+      "line_seed": 6,
+      "geometry_background": 64715,
+      "outside_candidate_background": 1969935
+    },
+    {
+      "scene": "1116",
+      "total_points": 2312865,
+      "candidate_points": 80908,
+      "background": 2233678,
+      "tower": 19586,
+      "line": 46708,
+      "ignore": 12893,
+      "tower_seed": 7798,
+      "tower_expansion": 11788,
+      "line_seed": 46708,
+      "geometry_background": 1721,
+      "outside_candidate_background": 2231957
+    },
+    {
+      "scene": "2428",
+      "total_points": 2112699,
+      "candidate_points": 31648,
+      "background": 2088860,
+      "tower": 2085,
+      "line": 2197,
+      "ignore": 19557,
+      "tower_seed": 1609,
+      "tower_expansion": 476,
+      "line_seed": 2197,
+      "geometry_background": 7809,
+      "outside_candidate_background": 2081051
+    }
+  ],
+  "precision_recall_scope": "full_scene / all_candidates / electric_only"
+}

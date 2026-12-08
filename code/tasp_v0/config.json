@@ -1,0 +1,62 @@
+{
+  "dataset_version": "v1.0",
+  "scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ],
+  "pilot_scene": "1116",
+  "candidate_codes": [
+    200700,
+    200601,
+    200900
+  ],
+  "reference": "experiments/pseudo_label_v5/val/20261205_201524_815250",
+  "neighbors_workers": 4,
+  "chunk_size": 2048,
+  "component_radius": {
+    "nn_multiplier": 3,
+    "tower_bounds_m": [
+      0.35,
+      1.05
+    ],
+    "line_bounds_m": [
+      0.35,
+      0.95
+    ],
+    "sensitivity_multiplier": 1.5
+  },
+  "search_m": {
+    "tower": 6,
+    "line": 4,
+    "tower_support": 1.25,
+    "tower_line": 8
+  },
+  "tower_fit": {
+    "layer_height_m": 1,
+    "min_points": 8,
+    "min_occupied_layers": 3,
+    "min_height_span_m": 1.5,
+    "section_margin_m": 0.35
+  },
+  "line_fit": {
+    "neighbors": 12,
+    "radius_m": 2.5,
+    "min_points": 6,
+    "min_extent_m": 0.65,
+    "min_linearity": 0.8,
+    "max_rms_m": 0.3,
+    "candidate_pca_k": 32,
+    "candidate_pca_min_linearity": 0.30,
+    "extension_m": 2,
+    "longitudinal_support_m": 0.6,
+    "endpoint_min_length_m": 1.5,
+    "endpoint_max_width_m": 0.75
+  },
+  "tl": {
+    "upper_height_quantile": 0.8,
+    "support_min_direction_cosine": 0.5,
+    "fit_radial_limit_m": 2.5
+  },
+  "method_note": "尺度预先按米级空间支持和无标签种子密度定义。阈值仅作为可计算性约束，验证真值不参与选择或拟合。"
+}

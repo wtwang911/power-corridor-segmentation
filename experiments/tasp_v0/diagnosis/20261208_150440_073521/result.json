@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ],
+  "v5_baseline_exact": true,
+  "relation_diagnostics_only": true,
+  "propagation_performed": false,
+  "training_performed": false,
+  "test_data_used": false,
+  "scene_summary": [
+    {
+      "scene": "0923",
+      "tower_seed": 491,
+      "line_seed": 6,
+      "expansion": 19,
+      "tower_components": 4,
+      "line_components": 1,
+      "candidate_points": 124018,
+      "candidate_background": 123124,
+      "tl_pairs": 2,
+      "directional_pairs": 0,
+      "both_component_majorities_correct": 0
+    },
+    {
+      "scene": "1116",
+      "tower_seed": 7798,
+      "line_seed": 46708,
+      "expansion": 11788,
+      "tower_components": 536,
+      "line_components": 5603,
+      "candidate_points": 143466,
+      "candidate_background": 66036,
+      "tl_pairs": 540,
+      "directional_pairs": 56,
+      "both_component_majorities_correct": 319
+    },
+    {
+      "scene": "2428",
+      "tower_seed": 1609,
+      "line_seed": 2197,
+      "expansion": 476,
+      "tower_components": 39,
+      "line_components": 111,
+      "candidate_points": 84050,
+      "candidate_background": 79208,
+      "tl_pairs": 10,
+      "directional_pairs": 0,
+      "both_component_majorities_correct": 10
+    }
+  ],
+  "large_data_directory": "/home/wwt/projects/power-corridor/data/processed/tasp_v0/20261208_150440_073521",
+  "experiment_directory": "/home/wwt/projects/power-corridor/experiments/tasp_v0/diagnosis/20261208_150440_073521"
+}

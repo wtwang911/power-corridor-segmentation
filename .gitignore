@@ -28,6 +28,7 @@
 !/data/processed/splits_v1/test.txt
 **/candidate_points/
 /data/reports/*/pointclouds/
+/data/processed/tasp_v0/
 /code/randla_net_baseline/upstream/
 .venv*/
 venv*/

@@ -9,6 +9,7 @@
 | [V6 目标感知采样](experiments/randla_v6/sampling_pilot/20261205_204923_312901/README.md) | V5.1 数据审计、采样分布及复跑 |
 | [复现与 Git 操作](docs/version_history.md) | 独立目录复跑、提交、功能分支、标签与回退 |
 | [V6.1-C 等更新对照](experiments/randla_v6_1/equal_step_ablation/README.md) | 三次运行、五个匹配点与数值复现诊断 |
+| [TASP-0 拓扑特征诊断](experiments/tasp_v0/diagnosis/README.md) | V5 基线复现、TT／LL／TL 关系覆盖、种子碎片化 |
 | [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
 | [变更记录](CHANGELOG.md) | 已纳入版本管理的成果 |
 
