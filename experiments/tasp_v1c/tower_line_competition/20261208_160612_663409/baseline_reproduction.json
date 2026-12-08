@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "tasp1_reference": "/home/wwt/projects/power-corridor/experiments/tasp_v1/tower_propagation/20261208_154338_552455",
+  "scenes": [
+    {
+      "scene": "0923",
+      "path": "/home/wwt/projects/power-corridor/data/processed/tasp_v1c/20261208_160612_663409/0923_competition.npz",
+      "sha256": "d3ea1496c3d2a4993a6b5a644a0a8e7bf1c0142b3450da53b2a796d0dd450384",
+      "candidates": 440,
+      "sigma_t_m": 0.656496853406546,
+      "sigma_l_m": 0.95,
+      "baseline_d_dh_masks_exact": true,
+      "lambda0_masks_exact": true,
+      "line_known": 91,
+      "seconds": 0.32851359999949636,
+      "peak_rss_mib": 257.05078125
+    },
+    {
+      "scene": "1116",
+      "path": "/home/wwt/projects/power-corridor/data/processed/tasp_v1c/20261208_160612_663409/1116_competition.npz",
+      "sha256": "97b4bfaeb2a133d88786f43ef1d532272fc20c14ecc26383ea82caf17cf55e3a",
+      "candidates": 6860,
+      "sigma_t_m": 0.592789039718009,
+      "sigma_l_m": 0.3910820459968748,
+      "baseline_d_dh_masks_exact": true,
+      "lambda0_masks_exact": true,
+      "line_known": 213,
+      "seconds": 0.454591679999794,
+      "peak_rss_mib": 273.15234375
+    },
+    {
+      "scene": "2428",
+      "path": "/home/wwt/projects/power-corridor/data/processed/tasp_v1c/20261208_160612_663409/2428_competition.npz",
+      "sha256": "fc3969298f837742ec37f42db2b70a7ea0dcbb1ed94f7e16304bed07c7d88b54",
+      "candidates": 546,
+      "sigma_t_m": 0.6080845210412925,
+      "sigma_l_m": 0.4903701179110292,
+      "baseline_d_dh_masks_exact": true,
+      "lambda0_masks_exact": true,
+      "line_known": 5,
+      "seconds": 0.20197781000024406,
+      "peak_rss_mib": 273.15234375
+    }
+  ],
+  "archived_rows_exact": 27,
+  "competing_zero_rows_exact": 24,
+  "exact_candidate_index_count": 7846,
+  "baseline_masks_exact": true,
+  "lambda0_masks_exact": true,
+  "lambda0_original_rank": true,
+  "pointwise_protection": true,
+  "line_metrics_unchanged": true,
+  "precise_labels_used_after_freeze": true
+}

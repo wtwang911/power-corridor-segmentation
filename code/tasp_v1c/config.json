@@ -1,0 +1,22 @@
+{
+  "data_version": "v1.0",
+  "development_scenes": ["0923", "1116", "2428"],
+  "tasp0_run": "20261208_150744_180927",
+  "tasp1_run": "20261208_154338_552455",
+  "lambdas": [0.0, 0.25, 0.5, 1.0],
+  "distance_multipliers": [0.5, 1.0, 1.5, 2.0],
+  "line_distance_limit_sigma": 2.0,
+  "line_orthogonal_limit_sigma": 1.0,
+  "line_zone_limit": 1,
+  "survival_min_competition": 0.0,
+  "matching_fractions": [0.25, 0.5, 0.75, 1.0],
+  "visualization": {"scene": "1116", "lambda": 1.0, "distance_multiplier": 2.0, "around_proposals_m": 2.0},
+  "basis": {
+    "sigma": "逐场景复用 TASP-0 未标注种子邻接半径。该半径为种子最近邻距离正值中位数的三倍，并使用原先的物理上下限。",
+    "line_known": "最近导线种子位于两个 sigma_L 内，同时具备 TASP-0 局部拟合，点处于拟合覆盖或原先允许的延伸内且正交距离不超过一个 sigma_L。",
+    "rejection": "保留竞争分数非负的 Tower 建议。负分表示加权的局部导线支持强于当前杆塔距离支持，拒绝后仍为 V5 Ignore。",
+    "ranking": "DC 直接以 C_TL 排序。DHC 用 TASP-1 的距离与高度联合激活分数代替排序中的 R_T；竞争拒绝仍用指定的 C_TL。lambda 为零时完整复用原排序与固定传播集合。",
+    "unknown": "全域最近导线距离只描述邻近。超界或局部连续性不足标为 unknown，模型惩罚为零；原始距离仍可用于事后区分度评价。",
+    "validation": "规则在读取精标前固定。角度和轴距可作描述性诊断，方向角没有参与本轮排序或拒绝。"
+  }
+}

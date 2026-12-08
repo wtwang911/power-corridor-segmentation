@@ -11,6 +11,7 @@
 | [V6.1-C 等更新对照](experiments/randla_v6_1/equal_step_ablation/README.md) | 三次运行、五个匹配点与数值复现诊断 |
 | [TASP-0 拓扑特征诊断](experiments/tasp_v0/diagnosis/README.md) | V5 基线复现、TT／LL／TL 关系覆盖、种子碎片化 |
 | [TASP-1 杆塔结构传播](experiments/tasp_v1/tower_propagation/README.md) | 同量与同召回匹配、塔线误赋与向下传播 |
+| [TASP-1C 塔线竞争](experiments/tasp_v1c/tower_line_competition/README.md) | 开发集全参数对照、导线证据缺口及误报权衡 |
 | [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
 | [变更记录](CHANGELOG.md) | 已纳入版本管理的成果 |
 

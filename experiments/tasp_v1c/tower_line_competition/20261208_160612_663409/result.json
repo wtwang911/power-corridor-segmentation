@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "experiment": "/home/wwt/projects/power-corridor/experiments/tasp_v1c/tower_line_competition/20261208_160612_663409",
+  "local_data": "/home/wwt/projects/power-corridor/data/processed/tasp_v1c/20261208_160612_663409",
+  "development_only": true,
+  "candidate_count": 7846,
+  "line_evidence_count": 309,
+  "d_dh_masks_exact": true,
+  "lambda0_exact": true,
+  "line_protected": true,
+  "network_trained": false,
+  "test_data_used": false,
+  "training_data_generated": false,
+  "wall_seconds": 3.7154010300000664,
+  "peak_rss_mib": 322.87109375
+}
