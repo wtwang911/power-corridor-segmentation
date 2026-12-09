@@ -1,0 +1,40 @@
+{
+  "data_version": "v1.0",
+  "v5_1_root": "data/processed/pseudo_labels_v5_1/from_v5_20261205_201658_560350",
+  "v5_1_audit": "experiments/pseudo_label_v5_1/20261205_204102_433576",
+  "v0_reference": "experiments/tasp_v0/diagnosis/20261208_150744_180927",
+  "tower_reference": "experiments/tasp_v1/tower_propagation/20261208_154338_552455",
+  "line_reference": "experiments/tasp_v2c/line_propagation/20261209_130247_329097",
+  "joint_reference": "experiments/tasp_v3a/joint_propagation/20261209_132626_921689",
+  "versions": {
+    "TASP-4A": {
+      "fraction": 0.5,
+      "output": "data/processed/pseudo_labels_tasp_v4a"
+    },
+    "TASP-4B": {
+      "fraction": 0.75,
+      "output": "data/processed/pseudo_labels_tasp_v4b"
+    }
+  },
+  "new_confidence": 0.5,
+  "review_radius_m": 12.0,
+  "concentration_flag_share": 0.25,
+  "script_sha256": {
+    "audit_training_labels.py": "6c99265942bcffcf842e013490ed87da33f9c40709258497380bf0171fff9cc2",
+    "generate_line_candidates.py": "b2cbf809720b4f0c58c2c30a9408b695b9544c201a29cebded8e17e112741ddf",
+    "generate_tower_candidates.py": "fb8e3e5287af9f2e7c3425ad0e572fb9ccf488fbd51d47a836fb10ef40ffc53d",
+    "joint_label_generation.py": "e6b31d222f7da6b8c518a6e5cfeb3ccc36848680b8a8f0cbc98217b3f3f9a89f",
+    "load_frozen_rules.py": "fb844ab03e76fef2f6c8856b64c65a6a147fcabc88ae51d61a8a3d81f0f6f55c",
+    "quality_review.py": "1c3a6e85dc9635b95ce2d013c941abdef74d3be9668ee56dc12ff66978b32b3f",
+    "run_generation.py": "1ce02c812d8bf17a0466bb7306cf462ac84cf57b2cda749dd4bd033d5da2ca9f",
+    "training_adapter.py": "de0265eddcab646b84f5b7c28028d3c0eacaeb0ce0fc787cf8c2c5d8e328e817",
+    "validate_reproduction.py": "70b94916c82bff79bf857485f06e4be6e45f551c0ae7de86d755a80119f7fa78"
+  },
+  "preset_sha256": "774c4002340fafa522b256f52fb2240e9e320c9e1aa55c57ebd2b9b770109233",
+  "git_base": "195961eed80d4e499e68e0d5b6704b51a4e0d48b",
+  "python": "/home/wwt/.venvs/whu-randla/bin/python",
+  "python_version": "3.11.17",
+  "numpy_version": "1.26.4",
+  "run_id": "20261209_182616_714975",
+  "local_audit": "/home/wwt/projects/power-corridor/data/processed/tasp_v4_audit/20261209_182616_714975"
+}

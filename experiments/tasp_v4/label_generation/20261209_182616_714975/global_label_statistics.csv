@@ -1,0 +1,3 @@
+﻿version,scenes,total,original_background,original_tower,original_line,original_ignore,updated_background,updated_tower,updated_line,updated_ignore,new_tower,new_line,new_total,conflicts,ignore_reduction,old_foreground_share,updated_foreground_share,supervision_coverage,zero_new_tower_scenes,zero_new_line_scenes,scenes_without_tower_seeds,scenes_using_historical_fallback
+TASP-4A,21,47908813,47172844,54670,56368,624931,47172844,62028,65939,608002,7358,9571,16929,239,16929,0.0023176946588094344,0.0026710534448014817,0.9873091825506092,3,4,1,0
+TASP-4B,21,47908813,47172844,54670,56368,624931,47172844,62028,71939,602002,7358,15571,22929,818,22929,0.0023176946588094344,0.0027962913629273178,0.9874344204687351,3,3,1,0

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "precise_labels_opened": false,
+  "scenes": [
+    {
+      "scene": "0923",
+      "file": "/home/wwt/projects/power-corridor/data/processed/tasp_v4_audit/20261209_182616_714975/validation/0923_reproduction.npz",
+      "sha256": "ec73244e69b0a46206b9a1f4a64a6ec1a2106d0a0aecc01961a980ed7fbb673a",
+      "queries": 501,
+      "predictions_equal": true,
+      "frozen_Tower_D2_equal": true,
+      "frozen_L0_scores_equal": true,
+      "tower_seed_points": 491,
+      "tower_radius_m": 0.656496853406546,
+      "tower_threshold_m": 1.312993706813092,
+      "tower_scale_status": "estimated"
+    },
+    {
+      "scene": "1116",
+      "file": "/home/wwt/projects/power-corridor/data/processed/tasp_v4_audit/20261209_182616_714975/validation/1116_reproduction.npz",
+      "sha256": "74e662779073f68acddf79897eb3ce723b100b33ee91f2dbd2ac6799f871522c",
+      "queries": 11510,
+      "predictions_equal": true,
+      "frozen_Tower_D2_equal": true,
+      "frozen_L0_scores_equal": true,
+      "tower_seed_points": 7798,
+      "tower_radius_m": 0.592789039718009,
+      "tower_threshold_m": 1.185578079436018,
+      "tower_scale_status": "estimated"
+    },
+    {
+      "scene": "2428",
+      "file": "/home/wwt/projects/power-corridor/data/processed/tasp_v4_audit/20261209_182616_714975/validation/2428_reproduction.npz",
+      "sha256": "395a0c258adacd8fdf8c208d2ebab1e1628de1a32d64a0f2c1473b0cd7c001c4",
+      "queries": 560,
+      "predictions_equal": true,
+      "frozen_Tower_D2_equal": true,
+      "frozen_L0_scores_equal": true,
+      "tower_seed_points": 1609,
+      "tower_radius_m": 0.6080845210412925,
+      "tower_threshold_m": 1.216169042082585,
+      "tower_scale_status": "estimated"
+    }
+  ]
+}

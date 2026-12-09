@@ -17,6 +17,7 @@
 | [TASP-2C 可靠种子导线传播](experiments/tasp_v2c/line_propagation/README.md) | 五范围传播、同量同召回与原索引冲突复核 |
 | [TASP-3A 塔线联合传播](experiments/tasp_v3a/joint_propagation/README.md) | 冲突策略、监督质量和同分组覆盖消融 |
 | [TASP-3B 双向支撑](experiments/tasp_v3b/bidirectional_support/README.md) | 关系覆盖、负向消融及独立人工初筛 |
+| [TASP-4A／4B 训练伪标签](experiments/tasp_v4/label_generation/20261209_182616_714975/summary.md) | 21 个训练场景、冻结规则、逐点验收及本地复现 |
 | [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
 
 自 TASP-2B 起，1116 用于主要拓扑结构开发，2428 用于稀疏设施辅助开发。实际点云观察显示 0923 无真实杆塔，只有少量路灯和高度碎片化的导线，适合评价结构缺失及背景干扰。0923 曾参与方法开发，继续按冻结参数评估。报告同时列出三个场景、`TOPOLOGY_DEV`（1116+2428）和 `ALL_VAL`（三个原验证场景）。原冻结数据划分继续沿用。

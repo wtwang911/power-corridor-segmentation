@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "run_id": "20261209_182616_714975",
+  "output_dirs": {
+    "TASP-4A": "/home/wwt/projects/power-corridor/data/processed/pseudo_labels_tasp_v4a/20261209_182616_714975",
+    "TASP-4B": "/home/wwt/projects/power-corridor/data/processed/pseudo_labels_tasp_v4b/20261209_182616_714975"
+  },
+  "local_audit": "/home/wwt/projects/power-corridor/data/processed/tasp_v4_audit/20261209_182616_714975",
+  "validation_masks_and_confusion_exact": true,
+  "training_scene_count": 21,
+  "training_output_files": 42,
+  "outputs_readback": true,
+  "tower_masks_equal": true,
+  "v4a_line_subset_of_v4b": true,
+  "protected_invalid_2408": 69581,
+  "test_data_used": false,
+  "training_fine_labels_read": false,
+  "network_training_performed": false,
+  "validation_training_files_generated": false,
+  "output_hashes_sha256": "6e44b962a6c21c735fed6aa14dbe1072b7217583ac84c3b0073a3d5bbe8dfeb1",
+  "elapsed_seconds": 62.18059418900157,
+  "peak_rss_mib": 810.6484375
+}

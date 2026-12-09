@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "version": "TASP-4A",
+      "scene": "0040",
+      "selected_added_points": 16,
+      "E2_new_weight": 1.0,
+      "E3_new_weight": 0.5,
+      "optimizer_steps": 0,
+      "status": "PASS"
+    },
+    {
+      "version": "TASP-4B",
+      "scene": "0040",
+      "selected_added_points": 16,
+      "E2_new_weight": 1.0,
+      "E3_new_weight": 0.5,
+      "optimizer_steps": 0,
+      "status": "PASS"
+    }
+  ]
+}

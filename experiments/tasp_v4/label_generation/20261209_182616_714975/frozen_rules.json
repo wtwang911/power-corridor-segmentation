@@ -1,0 +1,93 @@
+{
+  "version": "v1.0",
+  "gates": {
+    "TASP-4A": {
+      "fraction": 0.5,
+      "topology_target_count": 4174,
+      "topology_cut_count": 4174,
+      "minimum_score": 2.195963904261589,
+      "minimum_score_hex": "0x1.1915586000000p+1"
+    },
+    "TASP-4B": {
+      "fraction": 0.75,
+      "topology_target_count": 6261,
+      "topology_cut_count": 6261,
+      "minimum_score": 1.2233750820159912,
+      "minimum_score_hex": "0x1.392f1c0000000p+0"
+    }
+  },
+  "tower_multiplier": 2.0,
+  "tower_radius_rule": {
+    "nn_multiplier": 3,
+    "tower_bounds_m": [
+      0.35,
+      1.05
+    ],
+    "line_bounds_m": [
+      0.35,
+      0.95
+    ],
+    "sensitivity_multiplier": 1.5
+  },
+  "tower_search_m": 6,
+  "tower_workers": 4,
+  "line_loose": {
+    "linearity_min": 0.65,
+    "planarity_max": 0.25,
+    "verticality_max": 0.35,
+    "min_passed_scales": 1
+  },
+  "line_scales": [
+    16,
+    32,
+    64
+  ],
+  "line_score_formula": "loose pass count + 0.25 × mean finite linearity across K16/K32/K64 (nonfinite replaced by zero)",
+  "order": "跨场景复用完整精度阈值并用 >= 保留整个同分组",
+  "conflict": "tower_first",
+  "new_confidence": 0.5,
+  "new_provenance": {
+    "5": "TASP_Tower_propagation",
+    "6": "TASP_Line_propagation"
+  },
+  "source_sha256": {
+    "code/tasp_v0/build_seed_components.py": "7ba8746fde365c154169a0e671fabb5e7b8d9f4a51cf622e8561c548b34ac07b",
+    "code/tasp_v0/extract_relation_features.py": "2977233ce81c7a2c1cc3cedc41dec3c1bcc34aa43dcc56606ebfeda1dab70972",
+    "code/tasp_v0/config.json": "119ba91919fdd6bb20c8138c5dfbb6dec595e219ea22ae2de7532612b93ada57",
+    "code/tasp_v1/tower_distance_propagation.py": "9b5d599c32251ccbec5e89cd09d21f1ce33d781bcd98e63f0c8fcb960a57d599",
+    "code/tasp_v2a/extract_line_candidates.py": "55bde326c3365314025dcab8b64173cc5d03d17f18465980eeeff641271a61cb",
+    "code/tasp_v2c/propagate.py": "06185b246f721408d06472d231249452a68bae0e0469651587d6ec9478d1ddbc",
+    "code/tasp_v3a/resolve_conflicts.py": "b7a84684f7ac897a0496715dbdbd46f5f46c3820e01e81a57f3d1f87d7f8f7a7",
+    "scripts/pseudo_label/generate_pseudo_v5.py": "97faba91a4ecb6c8be569511df3b63ce75d52927ba98a4ce9f8f809a2450c08f",
+    "data/processed/splits_v1/split_manifest.json": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/config.json": "7f2671ccf2864880496270818793b9e256c7165e459124ff33d5486ae3b7e250",
+    "experiments/pseudo_label_v5_1/20261205_204102_433576/config.json": "516a36bbffb2860ae0618e50a60f7bb7f88f3e59f04b2e54fa946d33be0e997b",
+    "experiments/tasp_v0/diagnosis/20261208_150744_180927/baseline_reproduction.json": "3d707bfa9c6922436c6b1e2738b365d41e8fa974e788e468462a553d86410a9e",
+    "experiments/tasp_v0/diagnosis/20261208_150744_180927/config.json": "512e50aa97a0bf51538be8a06b8247fdd57db1b568fb472f0f94fde5442b98ed",
+    "experiments/tasp_v0/diagnosis/20261208_150744_180927/pilot_check.json": "7740074a64c609a0eb14a0ffc81ae69b06513da29c0cf7973383ceb234d0908c",
+    "experiments/tasp_v0/diagnosis/20261208_150744_180927/result.json": "52c80ad2f220ab3bffe066c775f7d99d91a4ccedac189fd7cffa16d5828c5361",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/baseline_reproduction.json": "5c5dee9c60d7532292e6a029e895955667d4fc2abb3badf1e44922daa79c14ae",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/config.json": "2cf274f3f43bc6b3064856db0b093443667dc2c39a9bfb7a12c0269b0c18739c",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/pilot_check.json": "52d2f963df25fd2c92d9e5b042bbc51fa1929b95c950182c19f328324480795c",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/result.json": "7611f1c5e4962d3eb20743de0354196c99faca8f7b2e2205d269476288988c38",
+    "experiments/tasp_v2c/line_propagation/20261209_130247_329097/baseline_reproduction.json": "6738c92d224d195c495b34a961e6df3ca914a95ac2803916f1148dd9321e2532",
+    "experiments/tasp_v2c/line_propagation/20261209_130247_329097/config.json": "89f3b450580b91c2acd757851adfe5da13838ae48774cc8812248a16c67d1227",
+    "experiments/tasp_v2c/line_propagation/20261209_130247_329097/prediction_freeze.json": "9958d1c0d96447a1be0c5c1e00653c56cf2a80481a6713dec97a1d2edd1da65c",
+    "experiments/tasp_v2c/line_propagation/20261209_130247_329097/result.json": "fba4b1297463b7cbd6e21efb268613f6603971ebb58e7b3ad28944de1a0e5df0",
+    "experiments/tasp_v3a/joint_propagation/20261209_132626_921689/baseline_reproduction.json": "9c3aee1dd879e7d9443211f375142464f7839a452f28cc61df3bd64017d7d341",
+    "experiments/tasp_v3a/joint_propagation/20261209_132626_921689/config.json": "e9f05a8b5503bc131c4605ff4980bd9139bd98bff5463049eafbeec5b4cbf44a",
+    "experiments/tasp_v3a/joint_propagation/20261209_132626_921689/prediction_freeze.json": "ade8aa372cf999df6522efcf779e81389d4dbf321313dde1b34b070620efc8c5",
+    "experiments/tasp_v3a/joint_propagation/20261209_132626_921689/result.json": "4674669eb38cd30e9e460a7610e947a00e7338eccc270d0a68dde44d9541a8b1",
+    "experiments/tasp_v3a/joint_propagation/20261209_132626_921689/confidence_sensitivity.csv": "430640f6d7798bd82e14f73e68c1af80a0bed7d3f3b9220af56e35afd678bb53",
+    "experiments/pseudo_label_v5_1/20261205_204102_433576/scene_statistics.csv": "017c80bbb1cd5ad2b1a20d77c90566e8bb46d056938500dc22bffd54572bc28d",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/0923.h5": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+    "data/processed/geometry_pilot_v1/0923_features.npz": "88de39f53b27f6e49e85413c13c8922bc2b74eee79195786a7aabe66fff89e5a",
+    "data/processed/tasp_v3a/20261209_132626_921689/0923_joint_predictions.npz": "9aa1a2069015e8571aae8264bef8956b831b6c0d8a27b717df825e331a6a8d90",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/1116.h5": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+    "data/processed/geometry_pilot_v1/1116_features.npz": "13fd36a6be3eec2c64d546fae2f144a9af474f99528dea2caf03b6ebc3ee2117",
+    "data/processed/tasp_v3a/20261209_132626_921689/1116_joint_predictions.npz": "49b0d7e8f298e95ffe47bc77a2793946237375ddd263ac5bfd0a8c55a2592f7a",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/2428.h5": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+    "data/processed/geometry_pilot_v1/2428_features.npz": "ff60b84017143ba7c306c4406683647421740e72b56321b4a97559efa32e7566",
+    "data/processed/tasp_v3a/20261209_132626_921689/2428_joint_predictions.npz": "9539ae1958c4f8ec0a9acc2040e0da94d4733fa3c443447e2f75c86c6f32f512"
+  }
+}
