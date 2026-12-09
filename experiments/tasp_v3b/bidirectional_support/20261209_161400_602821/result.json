@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "experiment": "/home/wwt/projects/power-corridor/experiments/tasp_v3b/bidirectional_support/20261209_161400_602821",
+  "local_data": "/home/wwt/projects/power-corridor/data/processed/tasp_v3b/20261209_161400_602821",
+  "original_v5_prediction_preserved": true,
+  "precise_labels_opened_after_freeze": true,
+  "baselines_exact": true,
+  "training_labels_generated": false,
+  "trained": false,
+  "test_data_used": false,
+  "no_automatic_parameter_selection": true,
+  "old_review_pending": 13,
+  "new_review_pending": 5,
+  "elapsed_seconds": 5.916833184001007,
+  "peak_rss_mib": 452.31640625
+}

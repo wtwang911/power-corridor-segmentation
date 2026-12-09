@@ -1,0 +1,11 @@
+﻿scope,group,new_total,new_valid_total,new_human_ignore,new_correct,new_accuracy,new_tower_total,new_tower_valid,new_tower_accuracy,new_tower_truth_background,new_tower_truth_tower,new_tower_truth_line,new_tower_truth_ignore,new_line_total,new_line_valid,new_line_accuracy,new_line_truth_background,new_line_truth_tower,new_line_truth_line,new_line_truth_ignore,workpoint
+0923,B0,90,82,8,0,0.0,0,0,,0,0,0,0,90,82,0.0,82,0,0,8,75
+0923,B1,265,257,8,0,0.0,183,183,0.0,183,0,0,0,82,74,0.0,74,0,0,8,75
+0923,B2,90,82,8,0,0.0,0,0,,0,0,0,0,90,82,0.0,82,0,0,8,75
+0923,B3,90,82,8,0,0.0,0,0,,0,0,0,0,90,82,0.0,82,0,0,8,75
+0923,B4,90,82,8,0,0.0,0,0,,0,0,0,0,90,82,0.0,82,0,0,8,75
+0923,B0,13,12,1,0,0.0,0,0,,0,0,0,0,13,12,0.0,12,0,0,1,50
+0923,B1,194,193,1,0,0.0,183,183,0.0,183,0,0,0,11,10,0.0,10,0,0,1,50
+0923,B2,13,12,1,0,0.0,0,0,,0,0,0,0,13,12,0.0,12,0,0,1,50
+0923,B3,13,12,1,0,0.0,0,0,,0,0,0,0,13,12,0.0,12,0,0,1,50
+0923,B4,13,12,1,0,0.0,0,0,,0,0,0,0,13,12,0.0,12,0,0,1,50

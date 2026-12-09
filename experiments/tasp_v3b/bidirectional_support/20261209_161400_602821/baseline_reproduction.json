@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "bitwise_gate_predictions": true,
+  "full_confusions_and_quality_exact": true,
+  "validated": [
+    {
+      "scope": "1116",
+      "group": "J0",
+      "exact": true,
+      "foreground_miou": 0.7144817827586845,
+      "new_total": 0,
+      "new_accuracy": null
+    },
+    {
+      "scope": "1116",
+      "group": "J3-50",
+      "exact": true,
+      "foreground_miou": 0.7758312934169682,
+      "new_total": 6102,
+      "new_accuracy": 0.8956079973779089
+    },
+    {
+      "scope": "1116",
+      "group": "J3-75",
+      "exact": true,
+      "foreground_miou": 0.7859861515177996,
+      "new_total": 7869,
+      "new_accuracy": 0.8779402415766052
+    },
+    {
+      "scope": "1116",
+      "group": "J3-100",
+      "exact": true,
+      "foreground_miou": 0.7829129247146671,
+      "new_total": 9289,
+      "new_accuracy": 0.7958611769777969
+    },
+    {
+      "scope": "2428",
+      "group": "J0",
+      "exact": true,
+      "foreground_miou": 0.8532405512233041,
+      "new_total": 0,
+      "new_accuracy": null
+    },
+    {
+      "scope": "2428",
+      "group": "J3-50",
+      "exact": true,
+      "foreground_miou": 0.9177507807957943,
+      "new_total": 366,
+      "new_accuracy": 0.9234972677595629
+    },
+    {
+      "scope": "2428",
+      "group": "J3-75",
+      "exact": true,
+      "foreground_miou": 0.9239400219224839,
+      "new_total": 408,
+      "new_accuracy": 0.9187192118226601
+    },
+    {
+      "scope": "2428",
+      "group": "J3-100",
+      "exact": true,
+      "foreground_miou": 0.9351817333956649,
+      "new_total": 479,
+      "new_accuracy": 0.9175475687103594
+    },
+    {
+      "scope": "0923",
+      "group": "J0",
+      "exact": true,
+      "foreground_miou": 0.0,
+      "new_total": 0,
+      "new_accuracy": null
+    },
+    {
+      "scope": "0923",
+      "group": "J3-50",
+      "exact": true,
+      "foreground_miou": 0.0,
+      "new_total": 13,
+      "new_accuracy": 0.0
+    },
+    {
+      "scope": "0923",
+      "group": "J3-75",
+      "exact": true,
+      "foreground_miou": 0.0,
+      "new_total": 90,
+      "new_accuracy": 0.0
+    },
+    {
+      "scope": "0923",
+      "group": "J3-100",
+      "exact": true,
+      "foreground_miou": 0.0,
+      "new_total": 224,
+      "new_accuracy": 0.0
+    },
+    {
+      "scope": "TOPOLOGY_DEV",
+      "group": "J0",
+      "exact": true,
+      "foreground_miou": 0.7247913491881421,
+      "new_total": 0,
+      "new_accuracy": null
+    },
+    {
+      "scope": "TOPOLOGY_DEV",
+      "group": "J3-50",
+      "exact": true,
+      "foreground_miou": 0.7873740464115317,
+      "new_total": 6468,
+      "new_accuracy": 0.8971861471861472
+    },
+    {
+      "scope": "TOPOLOGY_DEV",
+      "group": "J3-75",
+      "exact": true,
+      "foreground_miou": 0.7973625883745974,
+      "new_total": 8277,
+      "new_accuracy": 0.8799419659049692
+    },
+    {
+      "scope": "TOPOLOGY_DEV",
+      "group": "J3-100",
+      "exact": true,
+      "foreground_miou": 0.7948688259082487,
+      "new_total": 9768,
+      "new_accuracy": 0.8017639216490616
+    },
+    {
+      "scope": "ALL_VAL",
+      "group": "J0",
+      "exact": true,
+      "foreground_miou": 0.7141844098423831,
+      "new_total": 0,
+      "new_accuracy": null
+    },
+    {
+      "scope": "ALL_VAL",
+      "group": "J3-50",
+      "exact": true,
+      "foreground_miou": 0.7758216524159333,
+      "new_total": 6481,
+      "new_accuracy": 0.8955246913580247
+    },
+    {
+      "scope": "ALL_VAL",
+      "group": "J3-75",
+      "exact": true,
+      "foreground_miou": 0.7852039264482235,
+      "new_total": 8367,
+      "new_accuracy": 0.8713037232132168
+    },
+    {
+      "scope": "ALL_VAL",
+      "group": "J3-100",
+      "exact": true,
+      "foreground_miou": 0.7820259159372198,
+      "new_total": 9992,
+      "new_accuracy": 0.7860446410617333
+    }
+  ],
+  "diagnostic_pool_sizes": {
+    "full_eligible": 12571,
+    "full_original_conflict": 977,
+    "working_point_conflict": 380,
+    "full_l0_only_true_tower": 1613,
+    "working_point_l0_only_true_tower": 687,
+    "outside_d_local_tower": 0,
+    "no_directional_support": 12548
+  }
+}

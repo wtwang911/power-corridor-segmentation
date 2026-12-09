@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "precise_labels_opened": false,
+  "scenes": [
+    {
+      "scene": "1116",
+      "eligible": 11510,
+      "tower_regions": 86,
+      "reliable_line_fragments": 937,
+      "tower_reference_points": 6398,
+      "line_reference_points": 13048,
+      "reference_intersection": 0,
+      "potential_relations": 74,
+      "geometric_relations": 10,
+      "tower_direction_support": 2,
+      "line_direction_support": 20,
+      "file": "/home/wwt/projects/power-corridor/data/processed/tasp_v3b/20261209_161400_602821/1116_support_predictions.npz",
+      "sha256": "80cd324dcb96bc5e3878dacd7d14b248d948900c01d7267f3dc3eb3ff50e653a",
+      "relations_path": "/home/wwt/projects/power-corridor/data/processed/tasp_v3b/20261209_161400_602821/1116_tower_line_relations.json",
+      "relations_sha256": "8bc3fbf038ca13b2f0e1beb08bc2e1a5c16cc791f2471b5802495632682762ae"
+    },
+    {
+      "scene": "2428",
+      "eligible": 560,
+      "tower_regions": 23,
+      "reliable_line_fragments": 4,
+      "tower_reference_points": 1535,
+      "line_reference_points": 52,
+      "reference_intersection": 0,
+      "potential_relations": 2,
+      "geometric_relations": 1,
+      "tower_direction_support": 2,
+      "line_direction_support": 0,
+      "file": "/home/wwt/projects/power-corridor/data/processed/tasp_v3b/20261209_161400_602821/2428_support_predictions.npz",
+      "sha256": "05e5a4a9eaf030e547a57b64075031135f6acd68690393fcf8fa6503b1b99c56",
+      "relations_path": "/home/wwt/projects/power-corridor/data/processed/tasp_v3b/20261209_161400_602821/2428_tower_line_relations.json",
+      "relations_sha256": "6882066a688e440ba9bd315f4baf5a7005227f1ddc745a71c307272744cc3ca2"
+    },
+    {
+      "scene": "0923",
+      "eligible": 501,
+      "tower_regions": 3,
+      "reliable_line_fragments": 1,
+      "tower_reference_points": 485,
+      "line_reference_points": 6,
+      "reference_intersection": 0,
+      "potential_relations": 2,
+      "geometric_relations": 0,
+      "tower_direction_support": 0,
+      "line_direction_support": 0,
+      "file": "/home/wwt/projects/power-corridor/data/processed/tasp_v3b/20261209_161400_602821/0923_support_predictions.npz",
+      "sha256": "274ef8a312ba74a435aeb4eb47acbadb97a218e5ecac08e8f62d7971b9040a62",
+      "relations_path": "/home/wwt/projects/power-corridor/data/processed/tasp_v3b/20261209_161400_602821/0923_tower_line_relations.json",
+      "relations_sha256": "f94b1663547e96c43b1593a4227e242ddb5364f947b4c4317d5e20560b99150f"
+    }
+  ],
+  "review_manifest_sha256": "c8f3708ae893f1c2f92a4f74ec21e1b885ed9f75ac9050f7e0cb0391cca93ca1"
+}

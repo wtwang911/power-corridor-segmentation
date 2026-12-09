@@ -1,0 +1,24 @@
+{
+  "data_version": "v1.0",
+  "scenes": ["1116", "2428", "0923"],
+  "scopes": {"1116":["1116"],"2428":["2428"],"0923":["0923"],"TOPOLOGY_DEV":["1116","2428"],"ALL_VAL":["1116","2428","0923"]},
+  "joint_run": "20261209_132626_921689",
+  "seed_geometry_run": "20261208_150744_180927",
+  "fragment_run": "20261208_172019_934008",
+  "line_run": "20261209_130247_329097",
+  "tower": {"min_seed_points":8,"min_occupied_layers":2,"min_height_m":1.0,"max_anchor_m":3.0,
+            "max_section_gap_m":0.55,"max_vertical_gap_m":0.65,"core_section_gap_m":0.20},
+  "line": {"max_fragment_width_m":0.55,"max_fragment_rms_m":0.24,"min_fragment_length_m":1.0,
+           "max_anchor_m":1.5,"orthogonal_m":0.30,"max_axis_angle_deg":35.0,"extension_m":0.60},
+  "relation": {"search_m":4.0,"max_supported_distance_m":3.0,"min_outward_cos":0.70,"max_relative_z_m":1.0,
+               "min_departure_m":0.5,"edge_margin_m":1.5,"point_to_endpoint_m":4.0,"external_section_gap_m":0.30,
+               "min_region_interior_z_fraction":0.25},
+  "match_fractions": [0.25,0.5,0.75,1.0],
+  "review_radius_m": 3.0,
+  "basis": {
+    "scopes": "1116 与2428构成拓扑开发集。0923此前参与开发，用同一固定规则评价背景干扰。",
+    "scales": "复用TASP-0米制分层、TASP-2B种子片段和TASP-2C基本轴距口径。四米为共用端点半径；三米塔锚及1.5米线锚限制局部证据。所有参数在读取精标前锁定。",
+    "semantics": "B1只检查半径邻近；B2和B3分别采用单向几何证据；B4在双证据共存时仅在局部塔核内优先塔，否则保留基线。无方向或位置未决保持unknown。",
+    "evaluation": "在各类最终建议内，保留原裁决的点优先，并按原冻结分数排序。改判点排在其后，按本方向证据强度排序。同分按场景和原始索引。不比较两类分数量纲。"
+  }
+}

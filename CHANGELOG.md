@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-09 · tasp-v3b-bidirectional-support
+
+- 归档四个精确复现的基线及全部消融。J3-75 的前景 mIoU 为 78.5204%，B4 为 78.4982%。B4 未修复既有塔线错误，损伤 9 个正确 Tower。
+- 78 个潜在关系中 11 个几何相容，候选有效覆盖为 23 / 12,571。正式物理核查保持待审，截图初筛单独归档。后续训练标签采用冻结的简单联合规则。[TASP-3B 归档](experiments/tasp_v3b/bidirectional_support/README.md)
+
 ## 2026-12-09 · tasp-v3a-joint-propagation
 
 - 归档 J0–J6、两次逐字节一致的三景预测及完整同分组敏感性分析。ALL_VAL 的 J3-75 前景 mIoU 为 78.5204%，J3-50 的新增有效准确率为 89.5525%。
