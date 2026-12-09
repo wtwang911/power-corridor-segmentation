@@ -1,0 +1,55 @@
+{
+  "source_path": "/home/wwt/projects/power-corridor/experiments/randla_v7/label_version_ablation/20261209_191618_333746",
+  "archive_tag": "randla-v7.0-label-ablation",
+  "archive_commit": "9a065a6523f52269bcb401f74c09ebd9efd1e7b9",
+  "seed": 42,
+  "reused": true,
+  "optimizer_steps_added": 0,
+  "file_sha256": {
+    "V7-A": {
+      "best.pt": "c4ebcf8a8a3ef3397c1ece340fa9e026f12690c890027a6d913460e1c0a64735",
+      "last.pt": "67e0cc1d0ead90397ab26018d0faca457adc00bfcd458388f778184bed580cda",
+      "best.json": "6e0318197628a0e87e55c95bff2f9ce2afbcd8ccd31614609b6067a8abcf4af8",
+      "history.csv": "d09dcc2d39e26e82b9e362d5c9a06032bdcf42df6455f46b18a1396980029a19",
+      "result.json": "6ee8c0f70811850c7f76e8456f6b07036cc8fbe4257d08c810bf52c4259caab5",
+      "validation_epoch_001.json": "ad1cc3b358b45c50375b2ed845049e7e782894679dff8eb976e435070d622481",
+      "validation_epoch_002.json": "3e5917d9cf120ca3e885dfc6e23c02eab31a0bbe59f0f5819e205913d00a2657",
+      "validation_epoch_003.json": "6f86f908441d011f5f30498f24413a70860382315cdb585ada9466eec618a97c",
+      "validation_epoch_004.json": "638448d107e9a5e521ceac64ce2d8887724d666f09c572af348259344734471e",
+      "validation_epoch_005.json": "b3683682371f086e484013d3dcb3113d7fa00613f9f6230887ffb1865f3b975e"
+    },
+    "V7-B": {
+      "best.pt": "fcc253db2976d551e97b68eefc906cb343f32f437fc329d65f6d5067d775fcda",
+      "last.pt": "54b685254e698104b64959cde39bedcf5fa13c09a49d9b37416fff2df17eac8f",
+      "best.json": "4ff866730074cf33cad6658722f31eaaa9f5ac13dc9d8005419beb56dc43257d",
+      "history.csv": "7c623eb8e43b10594f07e3e7c5c1b5048adf017ad05d7ffea8e7c56f81522606",
+      "result.json": "078344a890d46dafc96b11ecb206c986dc54e3647ea096cd940788999ee225fb",
+      "validation_epoch_001.json": "e521ac0d14493501ffc320386da6eec19ed35d9ece770aaa3d6572aae2a2d88a",
+      "validation_epoch_002.json": "5deea7aaf23b3ce78d72541e6dbd5f9881670dc39fb8a8d90720ee08c3411ca7",
+      "validation_epoch_003.json": "210d064b3164ebf34b38bc7630ba0af4cac32fc7091c8369c5f48c709c3992fa",
+      "validation_epoch_004.json": "b5a2119779c09d9bb20e9805f0c00a49548fbee2ea3c86ebf27794b6b67c6cf5",
+      "validation_epoch_005.json": "3eec4082f7b7ba219562d36173d6f258f63d3b3a9c499e2b6d9edcc03ffc000d"
+    },
+    "V7-C": {
+      "best.pt": "5256512b156bc2a73e6a42f0cdfecde35fbd5f36668dd345c7279a664c9c2d85",
+      "last.pt": "dbb4d886848e35a68f9ed650e53d4be40bb063e890f5cd5ac544dbf484e6cc9a",
+      "best.json": "599f63b5e834b36182932064b9eb932f4b64fc76740be6f23f10ca7e6ebf11d7",
+      "history.csv": "eee0e3213babdfc2c4f274fe7321e6fc694cf8c91126d3b4383c18dea753402f",
+      "result.json": "562f267e5a7a8304b44f370a56acdeff38609ecbbf702076566e28573d7abe14",
+      "validation_epoch_001.json": "9d68e4c04eed29616c4217d273da7fcee52ace3ff347b797eb951b611ad0180e",
+      "validation_epoch_002.json": "23cd941a4328841bd514372254db26f6b06148d28e981029ba1bc76f8c506491",
+      "validation_epoch_003.json": "4eccfb79a5cb349fc4d5c80c7bb750ed88f4c145c2b76f305000ad269ab3a236",
+      "validation_epoch_004.json": "e372d88b1d42e13ae3f537257b1bd46af6a61c3fb4e70f89e24e976e6f3d4161",
+      "validation_epoch_005.json": "d16fb81ad89857906a9b642ab0aee05f7f9f4e4ea9b0f9cf40ed8fc2137c739b"
+    }
+  },
+  "sampling_order_sha256": "18bfb97ad68eba0a9e79546e433d6fe8fc3891e25f5d35366ed3f38c21526400",
+  "diagnostics_missing": [
+    "per-block loss",
+    "gradient norm",
+    "training prediction counts",
+    "live eval flag",
+    "per-epoch BatchNorm beyond best and last checkpoints"
+  ],
+  "reason": "same training protocol, exact input, archived initial and schedule audit, complete 5-epoch training"
+}

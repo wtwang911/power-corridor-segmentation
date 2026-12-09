@@ -19,6 +19,7 @@
 | [TASP-3B 双向支撑](experiments/tasp_v3b/bidirectional_support/README.md) | 关系覆盖、负向消融及独立人工初筛 |
 | [TASP-4A／4B 训练伪标签](experiments/tasp_v4/label_generation/20261209_182616_714975/summary.md) | 21 个训练场景、冻结规则、逐点验收及本地复现 |
 | [V7.0 RandLA-Net 标签版本对照](experiments/randla_v7/label_version_ablation/20261209_191618_333746/summary.md) | V5.1、TASP-4A、TASP-4B 的固定采样初筛及复现检查 |
+| [V7.0-R 三种子标签对照](experiments/randla_v7/label_version_multiseed/20261209_201336_868209/summary.md) | 42、43、44 配对结果、末轮 Line 退化与基线选择 |
 | [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
 
 自 TASP-2B 起，1116 用于主要拓扑结构开发，2428 用于稀疏设施辅助开发。实际点云观察显示 0923 无真实杆塔，只有少量路灯和高度碎片化的导线，适合评价结构缺失及背景干扰。0923 曾参与方法开发，继续按冻结参数评估。报告同时列出三个场景、`TOPOLOGY_DEV`（1116+2428）和 `ALL_VAL`（三个原验证场景）。原冻结数据划分继续沿用。

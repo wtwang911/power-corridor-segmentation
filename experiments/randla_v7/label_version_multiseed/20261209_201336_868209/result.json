@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "stage": "summary_complete",
+  "completed": [
+    {
+      "seed": 42,
+      "version": "V7-A",
+      "reused": true
+    },
+    {
+      "seed": 42,
+      "version": "V7-B",
+      "reused": true
+    },
+    {
+      "seed": 42,
+      "version": "V7-C",
+      "reused": true
+    },
+    {
+      "seed": 43,
+      "version": "V7-A",
+      "reused": false,
+      "optimizer_steps": 1260
+    },
+    {
+      "seed": 43,
+      "version": "V7-B",
+      "reused": false,
+      "optimizer_steps": 1260
+    },
+    {
+      "seed": 43,
+      "version": "V7-C",
+      "reused": false,
+      "optimizer_steps": 1260
+    },
+    {
+      "seed": 44,
+      "version": "V7-A",
+      "reused": false,
+      "optimizer_steps": 1260
+    },
+    {
+      "seed": 44,
+      "version": "V7-B",
+      "reused": false,
+      "optimizer_steps": 1260
+    },
+    {
+      "seed": 44,
+      "version": "V7-C",
+      "reused": false,
+      "optimizer_steps": 1260
+    }
+  ],
+  "test_data_used": false,
+  "new_trainings": 6,
+  "reused_trainings": 3,
+  "elapsed_training_run_seconds": 2695.061670089999,
+  "summary_source_sha256": "583e0325fbe9ab54e89ee3d7adb30f9d1829f854e6bf08ba50eee93a249033cb",
+  "validation_epochs_verified": 45,
+  "checkpoints_verified": 18,
+  "training_block_diagnostics_count": 7560
+}
