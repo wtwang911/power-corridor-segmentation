@@ -1,0 +1,32 @@
+{
+  "label_versions": {
+    "V7-A": "data/processed/pseudo_labels_v5_1/from_v5_20261205_201658_560350",
+    "V7-B": "data/processed/pseudo_labels_tasp_v4a/20261209_182616_714975",
+    "V7-C": "data/processed/pseudo_labels_tasp_v4b/20261209_182616_714975"
+  },
+  "tasp4_archive": "experiments/tasp_v4/label_generation/20261209_182616_714975",
+  "v6_reference": "experiments/randla_v6/short_train/E2_20261205_205617_903306/config.json",
+  "sampling_dir": "data/processed/sampling_v6/20261205_204923_312901",
+  "sampling_pilot_config": "experiments/randla_v6/sampling_pilot/20261205_204923_312901/config.json",
+  "split_version": "v1.0",
+  "model": {"num_layers": 4, "d_out": [16, 64, 128, 256], "num_classes": 3},
+  "mode": "E2",
+  "ignore": 255,
+  "input": "centered XYZ",
+  "precision": "FP32",
+  "points_per_block": 4096,
+  "knn": 16,
+  "batch_size": 1,
+  "epochs": 5,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "class_weights": null,
+  "augmentation": false,
+  "scheduler": null,
+  "dynamic_sampling": false,
+  "seed": 42,
+  "repeatability_steps": 20,
+  "cublas_workspace_config": ":4096:8",
+  "exposure_floor": {"minimum_distinct_fraction": 0.01, "minimum_blocks": 5},
+  "selection": "maximum ALL_VAL Foreground mIoU, earliest epoch on ties"
+}

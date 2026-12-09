@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "training_initial_states": {
+    "V7-A": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+    "V7-B": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+    "V7-C": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39"
+  },
+  "repeatability_initial_states": [
+    "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+    "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39"
+  ],
+  "sampling_order_sha256": "18bfb97ad68eba0a9e79546e433d6fe8fc3891e25f5d35366ed3f38c21526400",
+  "seed": 42
+}

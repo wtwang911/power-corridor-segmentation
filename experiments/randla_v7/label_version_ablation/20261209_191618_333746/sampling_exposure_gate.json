@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "groups": [
+    {
+      "version": "V7-B",
+      "group": "new_tower",
+      "point_count": 7358,
+      "unique_sampled": 3565,
+      "fraction": 0.4845066594183202,
+      "blocks": 78,
+      "passed": true
+    },
+    {
+      "version": "V7-B",
+      "group": "new_line",
+      "point_count": 9571,
+      "unique_sampled": 2871,
+      "fraction": 0.29996865531292444,
+      "blocks": 88,
+      "passed": true
+    },
+    {
+      "version": "V7-C",
+      "group": "new_line",
+      "point_count": 15571,
+      "unique_sampled": 5404,
+      "fraction": 0.3470554235437673,
+      "blocks": 99,
+      "passed": true
+    },
+    {
+      "version": "V7-C",
+      "group": "extra_b_line",
+      "point_count": 6000,
+      "unique_sampled": 2533,
+      "fraction": 0.4221666666666667,
+      "blocks": 89,
+      "passed": true
+    }
+  ],
+  "totals": {
+    "V7-A": {
+      "version": "V7-A",
+      "scope": "ALL_TRAIN",
+      "block": "SCENE",
+      "sampled_point_events": 1032192,
+      "distinct_original_points": 867140,
+      "background": 925670,
+      "tower": 40875,
+      "line": 21263,
+      "ignore": 44384,
+      "new_tower_point_events": 0,
+      "new_tower_unique_points": 0,
+      "new_tower_blocks": 0,
+      "new_line_point_events": 0,
+      "new_line_unique_points": 0,
+      "new_line_blocks": 0,
+      "extra_b_line_point_events": 0,
+      "extra_b_line_unique_points": 0,
+      "extra_b_line_blocks": 0,
+      "empty_supervision_blocks": 0,
+      "supervised_weight_1": 987808,
+      "ignored_weight_0": 44384
+    },
+    "V7-B": {
+      "version": "V7-B",
+      "scope": "ALL_TRAIN",
+      "block": "SCENE",
+      "sampled_point_events": 1032192,
+      "distinct_original_points": 867140,
+      "background": 925670,
+      "tower": 46903,
+      "line": 26267,
+      "ignore": 33352,
+      "new_tower_point_events": 6028,
+      "new_tower_unique_points": 3565,
+      "new_tower_blocks": 78,
+      "new_line_point_events": 5004,
+      "new_line_unique_points": 2871,
+      "new_line_blocks": 88,
+      "extra_b_line_point_events": 0,
+      "extra_b_line_unique_points": 0,
+      "extra_b_line_blocks": 0,
+      "empty_supervision_blocks": 0,
+      "supervised_weight_1": 998840,
+      "ignored_weight_0": 33352
+    },
+    "V7-C": {
+      "version": "V7-C",
+      "scope": "ALL_TRAIN",
+      "block": "SCENE",
+      "sampled_point_events": 1032192,
+      "distinct_original_points": 867140,
+      "background": 925670,
+      "tower": 46903,
+      "line": 30208,
+      "ignore": 29411,
+      "new_tower_point_events": 6028,
+      "new_tower_unique_points": 3565,
+      "new_tower_blocks": 78,
+      "new_line_point_events": 8945,
+      "new_line_unique_points": 5404,
+      "new_line_blocks": 99,
+      "extra_b_line_point_events": 3941,
+      "extra_b_line_unique_points": 2533,
+      "extra_b_line_blocks": 89,
+      "empty_supervision_blocks": 0,
+      "supervised_weight_1": 1002781,
+      "ignored_weight_0": 29411
+    }
+  }
+}

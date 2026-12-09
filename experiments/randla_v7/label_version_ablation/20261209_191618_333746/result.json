@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "best_epochs": {
+    "V7-A": 3,
+    "V7-B": 1,
+    "V7-C": 3
+  },
+  "stage": "compare",
+  "completed_versions": [
+    "V7-A",
+    "V7-B",
+    "V7-C"
+  ],
+  "optimizer_steps_per_version": 1260,
+  "train_points_per_version": 5160960,
+  "repeatability_status": "PASS",
+  "sampled_point_events_per_epoch": 1032192,
+  "test_data_used": false,
+  "elapsed_seconds": 1225.409165817,
+  "paired_seeds": [
+    42
+  ]
+}
