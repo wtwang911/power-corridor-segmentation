@@ -1,0 +1,11 @@
+﻿scope,line_source,region,points,truth_background,truth_tower,truth_line,truth_ignore
+1116,L0,neither,2221,277,1807,137,0
+1116,F4,neither,8108,314,3082,4701,11
+2428,L0,neither,81,0,44,36,1
+2428,F4,neither,163,0,40,116,7
+0923,L0,neither,277,245,0,0,32
+0923,F4,neither,501,440,0,0,61
+TOPOLOGY_DEV,L0,neither,2302,277,1851,173,1
+TOPOLOGY_DEV,F4,neither,8271,314,3122,4817,18
+ALL_VAL,L0,neither,2579,522,1851,173,33
+ALL_VAL,F4,neither,8772,754,3122,4817,79

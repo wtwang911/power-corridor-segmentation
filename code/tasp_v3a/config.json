@@ -1,0 +1,29 @@
+{
+  "data_version": "v1.0",
+  "scenes": ["1116", "2428", "0923"],
+  "scopes": {
+    "1116": ["1116"], "2428": ["2428"], "0923": ["0923"],
+    "TOPOLOGY_DEV": ["1116", "2428"], "ALL_VAL": ["1116", "2428", "0923"]
+  },
+  "raw_semantic": 200700,
+  "tower_run": "20261208_154338_552455",
+  "line_run": "20261209_130247_329097",
+  "sensitivity_fractions": [0.25, 0.50, 0.75, 1.0],
+  "theory_percent": {
+    "J3": {"tower_iou": 68.7405, "line_iou": 87.665, "foreground_miou": 78.203},
+    "J4": {"tower_iou": 66.520, "line_iou": 86.890, "foreground_miou": 76.705},
+    "J5": {"tower_iou": 66.520, "line_iou": 87.665, "foreground_miou": 77.093},
+    "J6": {"foreground_miou": 75.422}
+  },
+  "review": {
+    "radius_m": 2.5, "min_tower_height_m": 1.0,
+    "body_fraction": [0.2, 0.75], "upper_fraction_min": 0.75,
+    "upper_min_horizontal_m": 0.25, "endpoint_near_m": 3.0
+  },
+  "method": {
+    "scope": "1116、2428 为拓扑开发范围，0923 沿相同规则进行结构缺失与背景干扰诊断。",
+    "sensitivity": "由 TOPOLOGY_DEV 无精标 L0 排序确定，低于 100% 取不超过目标的最高完整同分组前缀。相同分界应用到全部场景。",
+    "review": "复用原 10 个连接样本。新冲突区以既有端点的近邻、较高塔分量中部及上部偏移等几何代理选出，保持待审。",
+    "confidence": "D、L0、F4 冻结分数直接单独保存。指标使用精标事后评价，不将分数或精确率解释为概率。"
+  }
+}

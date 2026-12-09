@@ -1,0 +1,153 @@
+{
+  "data_version": "v1.0",
+  "scenes": [
+    "1116",
+    "2428",
+    "0923"
+  ],
+  "scopes": {
+    "1116": [
+      "1116"
+    ],
+    "2428": [
+      "2428"
+    ],
+    "0923": [
+      "0923"
+    ],
+    "TOPOLOGY_DEV": [
+      "1116",
+      "2428"
+    ],
+    "ALL_VAL": [
+      "1116",
+      "2428",
+      "0923"
+    ]
+  },
+  "raw_semantic": 200700,
+  "tower_run": "20261208_154338_552455",
+  "line_run": "20261209_130247_329097",
+  "sensitivity_fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "theory_percent": {
+    "J3": {
+      "tower_iou": 68.7405,
+      "line_iou": 87.665,
+      "foreground_miou": 78.203
+    },
+    "J4": {
+      "tower_iou": 66.52,
+      "line_iou": 86.89,
+      "foreground_miou": 76.705
+    },
+    "J5": {
+      "tower_iou": 66.52,
+      "line_iou": 87.665,
+      "foreground_miou": 77.093
+    },
+    "J6": {
+      "foreground_miou": 75.422
+    }
+  },
+  "review": {
+    "radius_m": 2.5,
+    "min_tower_height_m": 1.0,
+    "body_fraction": [
+      0.2,
+      0.75
+    ],
+    "upper_fraction_min": 0.75,
+    "upper_min_horizontal_m": 0.25,
+    "endpoint_near_m": 3.0
+  },
+  "method": {
+    "scope": "1116、2428 为拓扑开发范围，0923 沿相同规则进行结构缺失与背景干扰诊断。",
+    "sensitivity": "由 TOPOLOGY_DEV 无精标 L0 排序确定，低于 100% 取不超过目标的最高完整同分组前缀。相同分界应用到全部场景。",
+    "review": "复用原 10 个连接样本。新冲突区以既有端点的近邻、较高塔分量中部及上部偏移等几何代理选出，保持待审。",
+    "confidence": "D、L0、F4 冻结分数直接单独保存。指标使用精标事后评价，不将分数或精确率解释为概率。"
+  },
+  "input_sha256": {
+    "experiments/tasp_v2c/line_propagation/20261209_130247_329097/prediction_freeze.json": "9958d1c0d96447a1be0c5c1e00653c56cf2a80481a6713dec97a1d2edd1da65c",
+    "experiments/tasp_v2c/line_propagation/20261209_130247_329097/config.json": "89f3b450580b91c2acd757851adfe5da13838ae48774cc8812248a16c67d1227",
+    "experiments/tasp_v2c/line_propagation/20261209_130247_329097/baseline_reproduction.json": "6738c92d224d195c495b34a961e6df3ca914a95ac2803916f1148dd9321e2532",
+    "experiments/tasp_v2c/line_propagation/20261209_130247_329097/connection_review_manifest.csv": "85d0a7c77220339c70246c82ec199fa7302733d5ad951148f8c3913416346063",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/config.json": "2cf274f3f43bc6b3064856db0b093443667dc2c39a9bfb7a12c0269b0c18739c",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/scene_execution.csv": "a9ef34b3cdfacd029cfc9968cde61f0b2a6ef89a56382f7954464d342156f376",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/baseline_reproduction.json": "5c5dee9c60d7532292e6a029e895955667d4fc2abb3badf1e44922daa79c14ae",
+    "data/processed/tasp_v2c/20261209_130247_329097/1116_line_predictions.npz": "3e3cacf8d0a45c517d76f03b2356f2652d70611148b2f708b8bb654d596ee5f8",
+    "data/processed/tasp_v1/20261208_154338_552455/1116_predictions.npz": "cf8ed56f6bff094fd4e0ed976d5cf789c216eccf136167f67535548f18b13d7e",
+    "data/processed/tasp_v0/20261208_150744_180927/1116_geometry.json": "b9bf7d8715a099dfdc8652074e5e0cdcdf1a4040ba195d6ade1e4f3a3d245551",
+    "data/processed/tasp_v0/20261208_150744_180927/1116_relations.npz": "341347391d5d75e6320ca99d745a5eac82f97aeb5ea6230bd47bf906b4289c20",
+    "data/processed/tasp_v2b/20261208_172019_934008/1116_fragments.json": "f9a04e326443733634660e8e60d871161b3f0fa1d02d4aca2a799f6ef6e77bc0",
+    "data/processed/tasp_v2b/20261208_172019_934008/1116_edges.json": "11f2307c2dee9694dcdd04c87e7854042fe48eb901e3df8fa63fb58fda2bfb02",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/1116_edge_0035.ply": "621c9b7f8e11324de51370359ee06a77c47438a96b6e68a8492a9769bf495c55",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/1116_edge_1059.ply": "ab10b4651a03ffa545da8f5d2598bcf30e2efebfe92d0f83f50f6d0c56f7cd56",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/1116_edge_0918.ply": "033d41b251f872a04cf63bb68c1eef8ec11ee321fd85649fc9649697390c263b",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/1116_edge_1096.ply": "ae9337dd9da559d09f499da4f88ea01f692f94931570866f29c44f7a750fde03",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/1116_edge_1357.ply": "7883b020e3eee902154d28ea191a844860a6de786997c4e0c8504929c41df743",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/1116_edge_1952.ply": "aa371142b24383751eb180ae407a5ca2578b014b8e6c1a4158641f4b02b789a3",
+    "data/processed/tasp_v2c/20261209_130247_329097/2428_line_predictions.npz": "cdfdf50c9a2d09e6c041fd9715ba6acb676b14b165ed62b524ac06f9548e25fb",
+    "data/processed/tasp_v1/20261208_154338_552455/2428_predictions.npz": "36796e2978abdeb90026feb2c6a5b440bb9c2c4aa00e647f5877167cf1776416",
+    "data/processed/tasp_v0/20261208_150744_180927/2428_geometry.json": "41e2b34213541734960e32f61e425b109855875e2a0e40688e1803132dd64721",
+    "data/processed/tasp_v0/20261208_150744_180927/2428_relations.npz": "43a8d689cee1f7b29a6c125420632b17dd76de04c0bf32cd3bfec40406469225",
+    "data/processed/tasp_v2b/20261208_172019_934008/2428_fragments.json": "11c9f12e66e99a63005139526dc2df3936309f9d16c374efc5bec28b8d64dfb1",
+    "data/processed/tasp_v2b/20261208_172019_934008/2428_edges.json": "5d3e285a2513cdaf5f673b20551caaee5b661a6e6096481de72924ecd89811c6",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/2428_edge_0001.ply": "ca674bb5b50e948565cf5eb571a9d65e7af52236ccac412d1ff85a11b9e46e6c",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/2428_edge_0029.ply": "deaf5b38ebc95bfd628f67f0def359fa2c9698e3a126f99d85e0f970a5628396",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/2428_edge_0009.ply": "d56d62c207ae4765949596b012b9d9c5aa25a382f6b8e41fa020b7632fd50dbb",
+    "data/processed/tasp_v2c/20261209_130247_329097/connection_review/2428_edge_0006.ply": "3df1d82071cd1b21b28ae96787756f529e641063f57288dcaa44ceb184236662",
+    "data/processed/tasp_v2c/20261209_130247_329097/0923_line_predictions.npz": "26bcebfbc8868fcc222bb3c7d2f314b4b64e0ff8720428ccc898b47833ac30cd",
+    "data/processed/tasp_v1/20261208_154338_552455/0923_predictions.npz": "bc22441dbaa14a6d2a70b15a797c88da6bbe4da6d79058884ddba6ac1fe0dd72",
+    "data/processed/tasp_v0/20261208_150744_180927/0923_geometry.json": "79118f90d0abf8835b6c991fad893460bc4ba558d79523b71dff236a7ccb439b",
+    "data/processed/tasp_v0/20261208_150744_180927/0923_relations.npz": "4997d886b0bbb98c461d90bd345121fcf17b6f790042f807c79d31f8cb32e71b",
+    "data/processed/splits_v1/split_manifest.json": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+    "scripts/pseudo_label/generate_pseudo_v5.py": "97faba91a4ecb6c8be569511df3b63ce75d52927ba98a4ce9f8f809a2450c08f",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/0923.h5": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+    "data/processed/geometry_pilot_v1/0923_features.npz": "88de39f53b27f6e49e85413c13c8922bc2b74eee79195786a7aabe66fff89e5a",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/1116.h5": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+    "data/processed/geometry_pilot_v1/1116_features.npz": "13fd36a6be3eec2c64d546fae2f144a9af474f99528dea2caf03b6ebc3ee2117",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/2428.h5": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+    "data/processed/geometry_pilot_v1/2428_features.npz": "ff60b84017143ba7c306c4406683647421740e72b56321b4a97559efa32e7566",
+    "code/tasp_v1/evaluate_propagation.py": "0897bfbce7cc6ee26f4b97d9b3277401ce012074a207e442519f39a60ac39653",
+    "code/tasp_v1/run_experiment.py": "0a004f6ed8623c93f0562cb681e20fb1b6cf15b5d5893bbf5ca6179abd762491",
+    "code/tasp_v1/tower_distance_propagation.py": "9b5d599c32251ccbec5e89cd09d21f1ce33d781bcd98e63f0c8fcb960a57d599",
+    "code/tasp_v1/tower_structure_propagation.py": "6e3b377c5f46520cc68437944e88dc2af5320b6df79a6ec325ed3e9ce8ae44d7",
+    "code/tasp_v2c/connection_review.py": "410fafd0f30c9e100cb606539f6a5ddad54f9c4e793ec0bba685c0b347f0ae03",
+    "code/tasp_v2c/evaluate.py": "43a26c75cbdcbf8d8ddc634ad4792b2a3750e1e567b04cff1fa3f19123f81978",
+    "code/tasp_v2c/propagate.py": "06185b246f721408d06472d231249452a68bae0e0469651587d6ec9478d1ddbc",
+    "code/tasp_v2c/run_experiment.py": "d4a6d58841b454ee8a9ad3c0f4720da3b4235987fd34e54385741c831de6dacd"
+  },
+  "preset_sha256": "d4857dea440a55c7e7dd283f4ad088f0a09f21966b7bafeb038001c9ebf31896",
+  "script_sha256": {
+    "build_joint_candidates.py": "29d6d5b4f624f857b8ac2aed1809df57abe10748e4db54eef69642a854de7197",
+    "evaluate_joint_propagation.py": "511afe547c4b9947665256d239e93810ece564e6958784aa12a5275efccf66bf",
+    "load_frozen_predictions.py": "0656d0285c0155dfa5fdf43314573d529129bdb8b4cb20816d17aa3ddb640f73",
+    "resolve_conflicts.py": "b7a84684f7ac897a0496715dbdbd46f5f46c3820e01e81a57f3d1f87d7f8f7a7",
+    "review.py": "406524e793192a96945d2c894cd3099b941ad9f7ed3fd8d3134c2519b7ed4673",
+    "run_experiment.py": "2b2aea62990a33ca3b67a87d2ae9218f709a7f271abb9fdadeb0e1ac28f80e3d"
+  },
+  "git_base": "64bbd78077f637784f56187098723646293d0d42",
+  "numpy_version": "1.26.4",
+  "python_version": "3.11.17",
+  "provenance_codes": {
+    "0": "Outside_candidate_background",
+    "1": "Geometry_background",
+    "2": "Tower_seed",
+    "3": "Line_seed",
+    "4": "Tower_expansion",
+    "255": "Uncertain",
+    "32": "new_tower",
+    "33": "new_line_l0",
+    "34": "new_line_f4",
+    "35": "conflict_to_tower",
+    "36": "conflict_to_line",
+    "37": "conflict_retained_ignore"
+  },
+  "experiment": "/home/wwt/projects/power-corridor/experiments/tasp_v3a/joint_propagation/20261209_132626_921689",
+  "local_data": "/home/wwt/projects/power-corridor/data/processed/tasp_v3a/20261209_132626_921689"
+}

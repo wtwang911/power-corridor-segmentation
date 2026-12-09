@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "experiment": "/home/wwt/projects/power-corridor/experiments/tasp_v3a/joint_propagation/20261209_132626_921689",
+  "local_data": "/home/wwt/projects/power-corridor/data/processed/tasp_v3a/20261209_132626_921689",
+  "frozen_data_and_code_verified": true,
+  "precise_labels_opened_after_freeze": true,
+  "old_predictions_preserved": true,
+  "test_data_used": false,
+  "training_labels_generated": false,
+  "trained": false,
+  "recomputed_geometry": false,
+  "exact_index_conflicts": 977,
+  "review_manifest_pending": 10,
+  "new_review_regions_pending": 3,
+  "theoretical_comparison_within_display_precision": true,
+  "wall_seconds": 6.255680306999693,
+  "peak_rss_mib": 467.546875
+}

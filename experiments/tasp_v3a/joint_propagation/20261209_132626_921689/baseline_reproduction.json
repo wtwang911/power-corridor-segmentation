@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "direct_full_and_transfer_confusions_exact": true,
+  "v5_tower_tp_fp_fn": [
+    17775,
+    4362,
+    6512
+  ],
+  "v5_line_tp_fp_fn": [
+    48058,
+    847,
+    10578
+  ],
+  "tower_d2_candidates": 2396,
+  "l0_conflict_candidates": 977,
+  "l0_conflict_true_classes": [
+    1,
+    776,
+    200,
+    0
+  ],
+  "l0_exclusive_true_tower": 1613,
+  "full_eligible": 12571,
+  "overlap_both_resolved_per_strategy_exact": true,
+  "theoretical_comparison": [
+    {
+      "group": "J3",
+      "metric": "tower_iou",
+      "theory_percent": 68.7405,
+      "actual_percent": 68.7404949536845,
+      "delta_percentage_points": -5.04631549347323e-06,
+      "within_0_02_percentage_points": true
+    },
+    {
+      "group": "J3",
+      "metric": "line_iou",
+      "theory_percent": 87.665,
+      "actual_percent": 87.66468823375946,
+      "delta_percentage_points": -0.00031176624054296553,
+      "within_0_02_percentage_points": true
+    },
+    {
+      "group": "J3",
+      "metric": "foreground_miou",
+      "theory_percent": 78.203,
+      "actual_percent": 78.20259159372198,
+      "delta_percentage_points": -0.0004084062780265185,
+      "within_0_02_percentage_points": true
+    },
+    {
+      "group": "J4",
+      "metric": "tower_iou",
+      "theory_percent": 66.52,
+      "actual_percent": 66.52048310187602,
+      "delta_percentage_points": 0.0004831018760285133,
+      "within_0_02_percentage_points": true
+    },
+    {
+      "group": "J4",
+      "metric": "line_iou",
+      "theory_percent": 86.89,
+      "actual_percent": 86.88994444891716,
+      "delta_percentage_points": -5.55510828377237e-05,
+      "within_0_02_percentage_points": true
+    },
+    {
+      "group": "J4",
+      "metric": "foreground_miou",
+      "theory_percent": 76.705,
+      "actual_percent": 76.70521377539659,
+      "delta_percentage_points": 0.00021377539658828937,
+      "within_0_02_percentage_points": true
+    },
+    {
+      "group": "J5",
+      "metric": "tower_iou",
+      "theory_percent": 66.52,
+      "actual_percent": 66.52048310187602,
+      "delta_percentage_points": 0.0004831018760285133,
+      "within_0_02_percentage_points": true
+    },
+    {
+      "group": "J5",
+      "metric": "line_iou",
+      "theory_percent": 87.665,
+      "actual_percent": 87.66468823375946,
+      "delta_percentage_points": -0.00031176624054296553,
+      "within_0_02_percentage_points": true
+    },
+    {
+      "group": "J5",
+      "metric": "foreground_miou",
+      "theory_percent": 77.093,
+      "actual_percent": 77.09258566781773,
+      "delta_percentage_points": -0.0004143321822738244,
+      "within_0_02_percentage_points": true
+    },
+    {
+      "group": "J6",
+      "metric": "foreground_miou",
+      "theory_percent": 75.422,
+      "actual_percent": 75.4224831642639,
+      "delta_percentage_points": 0.00048316426389760636,
+      "within_0_02_percentage_points": true
+    }
+  ]
+}

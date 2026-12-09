@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-09 · tasp-v3a-joint-propagation
+
+- 归档 J0–J6、两次逐字节一致的三景预测及完整同分组敏感性分析。ALL_VAL 的 J3-75 前景 mIoU 为 78.5204%，J3-50 的新增有效准确率为 89.5525%。
+- 记录 L0 独占区 1,613 个真塔误报及 13 个待审核查区域。正式训练标签和物理实例连接仍待验证。[TASP-3A 归档](experiments/tasp_v3a/joint_propagation/README.md)
+
 ## 2026-12-09 · tasp-v2c-line-propagation
 
 - 归档独立 Line seed、局部结构与既有片段的固定对照。L0 在 TOPOLOGY_DEV 新增 5,905 个真 Line，新增精确率 70.87%，Line IoU 88.20%。

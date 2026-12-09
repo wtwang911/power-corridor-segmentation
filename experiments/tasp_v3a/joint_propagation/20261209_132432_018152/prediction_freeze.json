@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "precise_labels_opened": false,
+  "scene_records": [
+    {
+      "scene": "1116",
+      "eligible": 11510,
+      "D": 2073,
+      "L0": 8094,
+      "F4": 1581,
+      "conflict_l0": 878,
+      "conflict_f4": 252,
+      "file": "/home/wwt/projects/power-corridor/data/processed/tasp_v3a/20261209_132432_018152/1116_joint_predictions.npz",
+      "sha256": "49b0d7e8f298e95ffe47bc77a2793946237375ddd263ac5bfd0a8c55a2592f7a"
+    },
+    {
+      "scene": "2428",
+      "eligible": 560,
+      "D": 323,
+      "L0": 255,
+      "F4": 134,
+      "conflict_l0": 99,
+      "conflict_f4": 60,
+      "file": "/home/wwt/projects/power-corridor/data/processed/tasp_v3a/20261209_132432_018152/2428_joint_predictions.npz",
+      "sha256": "9539ae1958c4f8ec0a9acc2040e0da94d4733fa3c443447e2f75c86c6f32f512"
+    },
+    {
+      "scene": "0923",
+      "eligible": 501,
+      "D": 0,
+      "L0": 224,
+      "F4": 0,
+      "conflict_l0": 0,
+      "conflict_f4": 0,
+      "file": "/home/wwt/projects/power-corridor/data/processed/tasp_v3a/20261209_132432_018152/0923_joint_predictions.npz",
+      "sha256": "9aa1a2069015e8571aae8264bef8956b831b6c0d8a27b717df825e331a6a8d90"
+    }
+  ],
+  "sensitivity_gates": [
+    {
+      "fraction": 0.25,
+      "topology_target_count": 2087,
+      "topology_cut_count": 2087,
+      "minimum_score": 2.2161887139081955
+    },
+    {
+      "fraction": 0.5,
+      "topology_target_count": 4174,
+      "topology_cut_count": 4174,
+      "minimum_score": 2.195963904261589
+    },
+    {
+      "fraction": 0.75,
+      "topology_target_count": 6261,
+      "topology_cut_count": 6261,
+      "minimum_score": 1.2233750820159912
+    },
+    {
+      "fraction": 1.0,
+      "topology_target_count": 8349,
+      "topology_cut_count": 8349,
+      "minimum_score": 1.0751170739531517
+    }
+  ],
+  "connection_samples": 10,
+  "conflict_region_samples": [
+    {
+      "scene": "1116",
+      "selection": "tower_body_linear_proxy",
+      "center_orig_idx": 53132,
+      "center_xyz": [
+        1538.375,
+        3108.0,
+        54.67244338989258
+      ],
+      "nearest_review_endpoint_orig_idx": null,
+      "tower_component": 432,
+      "relative_tower_height": 0.3738312711552781,
+      "component_center_xy_offset_m": 0.5183823529412166,
+      "selection_score": 0.5751582809213415,
+      "distance_to_endpoint_m": null,
+      "neighbor_conflict_candidates": 1,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "review_outcome": "",
+      "ply_path": "/home/wwt/projects/power-corridor/data/processed/tasp_v3a/20261209_132432_018152/conflict_review/1116_tower_body_linear_proxy.ply",
+      "ply_sha256": "fedf1c412feaae33a7a55e9799f95bc736fe1e2d6cb84cd521c4652ff94e8dad",
+      "file": "1116_tower_body_linear_proxy.ply",
+      "vertices": 310,
+      "offset_xyz": [
+        1538.90625,
+        3106.0,
+        53.91744613647461
+      ]
+    },
+    {
+      "scene": "1116",
+      "selection": "upper_transverse_crossarm_proxy",
+      "center_orig_idx": 70717,
+      "center_xyz": [
+        1573.90625,
+        3085.25,
+        59.938446044921875
+      ],
+      "nearest_review_endpoint_orig_idx": null,
+      "tower_component": 321,
+      "relative_tower_height": 1.0117170435206178,
+      "component_center_xy_offset_m": 1.6296913422466328,
+      "selection_score": 0.19791782666710775,
+      "distance_to_endpoint_m": null,
+      "neighbor_conflict_candidates": 3,
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "review_outcome": "",
+      "ply_path": "/home/wwt/projects/power-corridor/data/processed/tasp_v3a/20261209_132432_018152/conflict_review/1116_upper_transverse_crossarm_proxy.ply",
+      "ply_sha256": "10ef4757c3a5971d6448778c381bf7d36072e60d75f73b20b296de884e537339",
+      "file": "1116_upper_transverse_crossarm_proxy.ply",
+      "vertices": 123,
+      "offset_xyz": [
+        1574.65625,
+        3083.0,
+        60.066444396972656
+      ]
+    }
+  ]
+}
