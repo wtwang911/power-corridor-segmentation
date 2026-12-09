@@ -1,0 +1,6 @@
+﻿scope,candidates,original_line_seeds,query_overlap_with_seed,query_overlap_with_fit_members,queried_with_local_seed_members,enough_reference_points,parallel_risk_rejected,valid_reference_fit,candidate_direction_valid,selected_L2_D,selected_L2_DA
+1116,11510,46708,0,0,1873,1036,260,431,8288,239,218
+2428,560,2197,0,0,173,134,100,9,231,0,0
+0923,501,6,0,0,261,261,0,261,177,5,1
+TOPOLOGY_DEV,12070,48905,0,0,2046,1170,360,440,8519,239,218
+ALL_VAL,12571,48911,0,0,2307,1431,360,701,8696,244,219

@@ -1,0 +1,25 @@
+{
+  "dataset_version": "v1.0",
+  "scenes": ["1116", "2428", "0923"],
+  "scopes": {"1116": ["1116"], "2428": ["2428"], "0923": ["0923"], "TOPOLOGY_DEV": ["1116", "2428"], "ALL_VAL": ["1116", "2428", "0923"]},
+  "baseline_2a": "20261208_162856_599268",
+  "baseline_2b": "20261208_172019_934008",
+  "baseline_tower": "20261208_154338_552455",
+  "raw_semantic": 200700,
+  "multipliers": [0.5, 1.0, 1.5, 2.0],
+  "match_fractions": [0.25, 0.5, 0.75, 1.0],
+  "precision_targets": [0.9, 0.95],
+  "reference": {"neighbors": 24, "radius_sigma_factor": 3, "radius_bounds_m": [0.9, 1.8],
+                "min_points": 6, "min_horizontal_extent_m": 0.65, "min_linearity": 0.80,
+                "max_rms_m": 0.20, "max_width_m": 0.50, "max_orthogonal_m": 0.30,
+                "extension_m": 0.6, "min_direction_cos": 0.90,
+                "parallel_gap_m": 0.13, "parallel_min_side_points": 3, "parallel_min_overlap": 0.45},
+  "review": {"scenes": ["1116", "2428"], "context_radius_m": 1.25, "near_parallel_examples": 2},
+  "notes": {
+    "L0": "直接复用 TASP-2A 任一尺度通过的宽松候选，几何规则与缓存均核验。",
+    "L1": "距离使用 TASP-0 原 Line 连接半径及固定倍率，只使用原 V5 Line seed。",
+    "L2": "以最近旧种子为局部搜索中心。检验参考形态、宽度和横向双条带。角度仅由单独的全点云候选 PCA 提供。",
+    "L3": "复用 TASP-2B F1 与 F4 路径 A 留一建议，片段构建时可能使用候选点。",
+    "review": "按已接受 F4 连接的权重及跨度中位数分层，另按几何条件选择近平行例，不读精标。"
+  }
+}

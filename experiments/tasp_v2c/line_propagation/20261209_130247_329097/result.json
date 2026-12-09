@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "experiment": "/home/wwt/projects/power-corridor/experiments/tasp_v2c/line_propagation/20261209_130247_329097",
+  "local_data": "/home/wwt/projects/power-corridor/data/processed/tasp_v2c/20261209_130247_329097",
+  "fixed_candidate_total": 12571,
+  "topology_dev_candidates": 12070,
+  "eligible_true_line": 6153,
+  "original_v5_labels_protected": true,
+  "seed_query_overlap": 0,
+  "l0_and_l3_exact": true,
+  "precise_labels_opened_after_freeze": true,
+  "tower_d2_preserved": true,
+  "conflicts_resolved": false,
+  "test_data_used": false,
+  "trained": false,
+  "training_labels_generated": false,
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "connection_review_count": 10,
+  "elapsed_seconds": 7.59778452799992,
+  "peak_rss_mib": 393.12109375
+}

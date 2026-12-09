@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "precise_labels_opened": false,
+  "scenes": [
+    {
+      "scene": "1116",
+      "eligible": 11510,
+      "line_seed": 46708,
+      "sigma_line_m": 0.3910820459968748,
+      "seed_local_search_radius_m": 1.1732461379906245,
+      "distance_thresholds_m": [
+        0.1955410229984374,
+        0.3910820459968748,
+        0.5866230689953122,
+        0.7821640919937496
+      ],
+      "tower_d2_proposals": 2073,
+      "predictions": "/home/wwt/projects/power-corridor/data/processed/tasp_v2c/20261209_130247_329097/1116_line_predictions.npz",
+      "sha256": "3e3cacf8d0a45c517d76f03b2356f2652d70611148b2f708b8bb654d596ee5f8",
+      "ply_sha256": {
+        "connection_review/1116_edge_0035.ply": "621c9b7f8e11324de51370359ee06a77c47438a96b6e68a8492a9769bf495c55",
+        "connection_review/1116_edge_1059.ply": "ab10b4651a03ffa545da8f5d2598bcf30e2efebfe92d0f83f50f6d0c56f7cd56",
+        "connection_review/1116_edge_0918.ply": "033d41b251f872a04cf63bb68c1eef8ec11ee321fd85649fc9649697390c263b",
+        "connection_review/1116_edge_1096.ply": "ae9337dd9da559d09f499da4f88ea01f692f94931570866f29c44f7a750fde03",
+        "connection_review/1116_edge_1357.ply": "7883b020e3eee902154d28ea191a844860a6de786997c4e0c8504929c41df743",
+        "connection_review/1116_edge_1952.ply": "aa371142b24383751eb180ae407a5ca2578b014b8e6c1a4158641f4b02b789a3"
+      },
+      "precise_labels_opened": false,
+      "seconds": 2.4149802979998185
+    },
+    {
+      "scene": "2428",
+      "eligible": 560,
+      "line_seed": 2197,
+      "sigma_line_m": 0.4903701179110292,
+      "seed_local_search_radius_m": 1.4711103537330876,
+      "distance_thresholds_m": [
+        0.2451850589555146,
+        0.4903701179110292,
+        0.7355551768665438,
+        0.9807402358220584
+      ],
+      "tower_d2_proposals": 323,
+      "predictions": "/home/wwt/projects/power-corridor/data/processed/tasp_v2c/20261209_130247_329097/2428_line_predictions.npz",
+      "sha256": "cdfdf50c9a2d09e6c041fd9715ba6acb676b14b165ed62b524ac06f9548e25fb",
+      "ply_sha256": {
+        "connection_review/2428_edge_0001.ply": "ca674bb5b50e948565cf5eb571a9d65e7af52236ccac412d1ff85a11b9e46e6c",
+        "connection_review/2428_edge_0029.ply": "deaf5b38ebc95bfd628f67f0def359fa2c9698e3a126f99d85e0f970a5628396",
+        "connection_review/2428_edge_0009.ply": "d56d62c207ae4765949596b012b9d9c5aa25a382f6b8e41fa020b7632fd50dbb",
+        "connection_review/2428_edge_0006.ply": "3df1d82071cd1b21b28ae96787756f529e641063f57288dcaa44ceb184236662"
+      },
+      "precise_labels_opened": false,
+      "seconds": 1.372747505999996
+    },
+    {
+      "scene": "0923",
+      "eligible": 501,
+      "line_seed": 6,
+      "sigma_line_m": 0.95,
+      "seed_local_search_radius_m": 1.8,
+      "distance_thresholds_m": [
+        0.475,
+        0.95,
+        1.4249999999999998,
+        1.9
+      ],
+      "tower_d2_proposals": 0,
+      "predictions": "/home/wwt/projects/power-corridor/data/processed/tasp_v2c/20261209_130247_329097/0923_line_predictions.npz",
+      "sha256": "26bcebfbc8868fcc222bb3c7d2f314b4b64e0ff8720428ccc898b47833ac30cd",
+      "ply_sha256": {},
+      "precise_labels_opened": false,
+      "seconds": 0.8636329559999467
+    }
+  ]
+}

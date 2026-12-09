@@ -1,0 +1,6 @@
+﻿scope,eligible_candidates,eligible_true_line,eligible_true_tower,eligible_true_background,eligible_human_ignore,v5_line_misses,eligible_fraction_of_v5_misses
+1116,11510,5956,5221,322,11,9595,0.6207399687337155
+2428,560,197,356,0,7,264,0.7462121212121212
+0923,501,0,0,440,61,719,0.0
+TOPOLOGY_DEV,12070,6153,5577,322,18,9859,0.6240998072826859
+ALL_VAL,12571,6153,5577,762,79,10578,0.581678956324447

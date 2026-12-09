@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "candidate_counts": {
+    "TOPOLOGY_DEV": 12070,
+    "ALL_VAL": 12571
+  },
+  "eligible_true_line": 6153,
+  "v5_line_tp_fp_fn": [
+    48058,
+    847,
+    10578
+  ],
+  "loose_candidates_exact": true,
+  "tower_d2_frozen_proposals": 2396,
+  "l3_f1_line_tower": [
+    1168,
+    536
+  ],
+  "l3_f4_line_tower": [
+    1179,
+    536
+  ],
+  "l3_independent_reference": false,
+  "original_predictions_protected": true,
+  "reference_query_overlap": 0
+}

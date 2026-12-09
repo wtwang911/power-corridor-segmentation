@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-09 · tasp-v2c-line-propagation
+
+- 归档独立 Line seed、局部结构与既有片段的固定对照。L0 在 TOPOLOGY_DEV 新增 5,905 个真 Line，新增精确率 70.87%，Line IoU 88.20%。
+- 保存 977 个原索引塔线冲突的统计和 10 个待审物理连接清单。开发集高精确率工作点仅作诊断。联合传播留待后续。[TASP-2C 归档](experiments/tasp_v2c/line_propagation/README.md)
+
 ## 2026-12-09 · tasp-v2b-fragment-reconstruction
 
 - 归档 F0–F4、五个评价范围和首轮失败记录。TOPOLOGY_DEV 的 200700 中，F4 接受 413 对连接，片段由 1,928 降至 1,515，合格真 Line 及点级精确率与 F1 一致。

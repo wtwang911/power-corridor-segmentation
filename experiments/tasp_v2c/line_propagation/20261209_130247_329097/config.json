@@ -1,0 +1,152 @@
+{
+  "dataset_version": "v1.0",
+  "scenes": [
+    "1116",
+    "2428",
+    "0923"
+  ],
+  "scopes": {
+    "1116": [
+      "1116"
+    ],
+    "2428": [
+      "2428"
+    ],
+    "0923": [
+      "0923"
+    ],
+    "TOPOLOGY_DEV": [
+      "1116",
+      "2428"
+    ],
+    "ALL_VAL": [
+      "1116",
+      "2428",
+      "0923"
+    ]
+  },
+  "baseline_2a": "20261208_162856_599268",
+  "baseline_2b": "20261208_172019_934008",
+  "baseline_tower": "20261208_154338_552455",
+  "raw_semantic": 200700,
+  "multipliers": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "match_fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "precision_targets": [
+    0.9,
+    0.95
+  ],
+  "reference": {
+    "neighbors": 24,
+    "radius_sigma_factor": 3,
+    "radius_bounds_m": [
+      0.9,
+      1.8
+    ],
+    "min_points": 6,
+    "min_horizontal_extent_m": 0.65,
+    "min_linearity": 0.8,
+    "max_rms_m": 0.2,
+    "max_width_m": 0.5,
+    "max_orthogonal_m": 0.3,
+    "extension_m": 0.6,
+    "min_direction_cos": 0.9,
+    "parallel_gap_m": 0.13,
+    "parallel_min_side_points": 3,
+    "parallel_min_overlap": 0.45
+  },
+  "review": {
+    "scenes": [
+      "1116",
+      "2428"
+    ],
+    "context_radius_m": 1.25,
+    "near_parallel_examples": 2
+  },
+  "notes": {
+    "L0": "直接复用 TASP-2A 任一尺度通过的宽松候选，几何规则与缓存均核验。",
+    "L1": "距离使用 TASP-0 原 Line 连接半径及固定倍率，只使用原 V5 Line seed。",
+    "L2": "以最近旧种子为局部搜索中心。检验参考形态、宽度和横向双条带。角度仅由单独的全点云候选 PCA 提供。",
+    "L3": "复用 TASP-2B F1 与 F4 路径 A 留一建议，片段构建时可能使用候选点。",
+    "review": "按已接受 F4 连接的权重及跨度中位数分层，另按几何条件选择近平行例，不读精标。"
+  },
+  "run_id": "20261209_130247_329097",
+  "input_sha256": {
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/result.json": "bcde7103c7dc88c3cf2b8b1da1e7b68167a111e61479cca8039653bc675d4c53",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/config.json": "7f2671ccf2864880496270818793b9e256c7165e459124ff33d5486ae3b7e250",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/baseline_reproduction.json": "370d41472fd3f3d1618c538d14e230d6c2942a962e182cebe4e4f4e36b46a596",
+    "experiments/tasp_v2b/line_fragment_reconstruction/20261208_172019_934008/result.json": "4b93bc25a36b3e1a66967ccb7fdfc0c8501cdd31179f71a87bb30d1153d57a01",
+    "experiments/tasp_v2b/line_fragment_reconstruction/20261208_172019_934008/config.json": "56ca7039e4e93ceca8fe233a592605157911990ef8d24fb363ffb5728cca4972",
+    "experiments/tasp_v2b/line_fragment_reconstruction/20261208_172019_934008/baseline_reproduction.json": "f1561f440e5292491e72b940ba4167abd2f4ed7f9181e596bd85325667cc4e32",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/result.json": "7611f1c5e4962d3eb20743de0354196c99faca8f7b2e2205d269476288988c38",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/config.json": "2cf274f3f43bc6b3064856db0b093443667dc2c39a9bfb7a12c0269b0c18739c",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/baseline_reproduction.json": "5c5dee9c60d7532292e6a029e895955667d4fc2abb3badf1e44922daa79c14ae",
+    "data/processed/splits_v1/split_manifest.json": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+    "scripts/pseudo_label/generate_pseudo_v5.py": "97faba91a4ecb6c8be569511df3b63ce75d52927ba98a4ce9f8f809a2450c08f",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/config.json": "06a77fb5239823e6cc3f4a59c0c5bfc2f707a7bc7b8eaed155347f63736f5cd7",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/scene_statistics.csv": "8db508338c1af3050858e579264743e4dbdbcc3383eecac998608278825ba371",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/validation_metrics.csv": "d03c9123dece6c4341c33170dbc6f4fb1fce649c796a7d8afdcf86b2bbf0a93c",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/summary_metrics.csv": "0c8885b209f14b91af9cfe35aef22e9f1ffdca35f42d094ca5f59a3946fab09d",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/provenance_metrics.csv": "0a69f20e27124ea018836a900ff1a2dc8d59721a2b0a725adc6f9775e214fc7f",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/0923.h5": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+    "data/processed/geometry_pilot_v1/0923_features.npz": "88de39f53b27f6e49e85413c13c8922bc2b74eee79195786a7aabe66fff89e5a",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/1116.h5": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+    "data/processed/geometry_pilot_v1/1116_features.npz": "13fd36a6be3eec2c64d546fae2f144a9af474f99528dea2caf03b6ebc3ee2117",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/2428.h5": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+    "data/processed/geometry_pilot_v1/2428_features.npz": "ff60b84017143ba7c306c4406683647421740e72b56321b4a97559efa32e7566",
+    "data/processed/tasp_v1c/20261208_160612_663409/0923_competition.npz": "d3ea1496c3d2a4993a6b5a644a0a8e7bf1c0142b3450da53b2a796d0dd450384",
+    "data/processed/tasp_v1c/20261208_160612_663409/1116_competition.npz": "97b4bfaeb2a133d88786f43ef1d532272fc20c14ecc26383ea82caf17cf55e3a",
+    "data/processed/tasp_v1c/20261208_160612_663409/2428_competition.npz": "fc3969298f837742ec37f42db2b70a7ea0dcbb1ed94f7e16304bed07c7d88b54",
+    "data/processed/tasp_v0/20261208_150744_180927/0923_seed_components.npz": "5f7dcb0ea8926eff80ee5280488f3166aed0a6f8f10f5a25c219d0fbdcab0546",
+    "data/processed/tasp_v0/20261208_150744_180927/0923_geometry.json": "79118f90d0abf8835b6c991fad893460bc4ba558d79523b71dff236a7ccb439b",
+    "data/processed/tasp_v0/20261208_150744_180927/1116_seed_components.npz": "3b58e5e8c8e41480ea35b08056dd44db0e849c50a75f4aa3ed62b9284a3edfb9",
+    "data/processed/tasp_v0/20261208_150744_180927/1116_geometry.json": "b9bf7d8715a099dfdc8652074e5e0cdcdf1a4040ba195d6ade1e4f3a3d245551",
+    "data/processed/tasp_v0/20261208_150744_180927/2428_seed_components.npz": "5b42e78fd35deb01115df01c31fa8afd8bae8b6ffcacceaa6907e4e99ca04e89",
+    "data/processed/tasp_v0/20261208_150744_180927/2428_geometry.json": "41e2b34213541734960e32f61e425b109855875e2a0e40688e1803132dd64721",
+    "experiments/tasp_v0/diagnosis/20261208_150744_180927/config.json": "512e50aa97a0bf51538be8a06b8247fdd57db1b568fb472f0f94fde5442b98ed",
+    "experiments/tasp_v0/diagnosis/20261208_150744_180927/baseline_reproduction.json": "3d707bfa9c6922436c6b1e2738b365d41e8fa974e788e468462a553d86410a9e",
+    "experiments/tasp_v1c/tower_line_competition/20261208_160612_663409/config.json": "504620feab9ce3a44ffad1a5ddaf5716e8246fe8a8269da1a1012a798b28ff56",
+    "experiments/tasp_v1c/tower_line_competition/20261208_160612_663409/prediction_freeze.json": "5b57f2761d27c7bdd2459a8556ef4e09824715dd44e06eaac4d1850e761a6f34",
+    "experiments/tasp_v1c/tower_line_competition/20261208_160612_663409/competition_coverage.csv": "6066e017e21df3432b934633c82d3894229e7f9db9f499a186136f46053c094d",
+    "experiments/tasp_v1c/tower_line_competition/20261208_160612_663409/baseline_reproduction.json": "f7fc47e1a023964587b14ee2459ca0495bab2fea7e075b991280c38d00288936",
+    "data/processed/tasp_v2a/20261208_162856_599268/1116_candidates.npz": "8077759f4fc6d6c32956554574a650afa35a7bb0cbad9f809dea2fd8d2491b09",
+    "data/processed/tasp_v2b/20261208_172019_934008/1116_eligible_proposals.npz": "a16eba544edc5af5ab02e00d673037f78ecd7216ec1391a781478ad0448ea53b",
+    "data/processed/tasp_v2b/20261208_172019_934008/1116_fragments.json": "f9a04e326443733634660e8e60d871161b3f0fa1d02d4aca2a799f6ef6e77bc0",
+    "data/processed/tasp_v2b/20261208_172019_934008/1116_edges.json": "11f2307c2dee9694dcdd04c87e7854042fe48eb901e3df8fa63fb58fda2bfb02",
+    "data/processed/tasp_v1/20261208_154338_552455/1116_predictions.npz": "cf8ed56f6bff094fd4e0ed976d5cf789c216eccf136167f67535548f18b13d7e",
+    "data/processed/tasp_v2a/20261208_162856_599268/2428_candidates.npz": "162276dd23210d5672ebb03eaa3cbc63f1a19dc053f2b990122fa66456030d85",
+    "data/processed/tasp_v2b/20261208_172019_934008/2428_eligible_proposals.npz": "5d02000ccee0284167e39acc8deaacd66391327c753fbe6558beaa7f9ca44857",
+    "data/processed/tasp_v2b/20261208_172019_934008/2428_fragments.json": "11c9f12e66e99a63005139526dc2df3936309f9d16c374efc5bec28b8d64dfb1",
+    "data/processed/tasp_v2b/20261208_172019_934008/2428_edges.json": "5d3e285a2513cdaf5f673b20551caaee5b661a6e6096481de72924ecd89811c6",
+    "data/processed/tasp_v1/20261208_154338_552455/2428_predictions.npz": "36796e2978abdeb90026feb2c6a5b440bb9c2c4aa00e647f5877167cf1776416",
+    "data/processed/tasp_v2a/20261208_162856_599268/0923_candidates.npz": "1924c791f5612523ea0446b8f2dcc36c0ea6308dcc25ae18b1722d696875ddcc",
+    "data/processed/tasp_v2b/20261208_172019_934008/0923_eligible_proposals.npz": "e73b3adb00f27d6f076cc89954792766ad112d60b81b4b6f358b539123c49bfb",
+    "data/processed/tasp_v2b/20261208_172019_934008/0923_fragments.json": "6623accf35051c98c1b7b4d3177dcfa659616326463061c5fe46de5ef01184f2",
+    "data/processed/tasp_v2b/20261208_172019_934008/0923_edges.json": "aa8bc08af1846e0b00d75f972d823db9076e2e01123693d9dedf55ca2b94e5f4",
+    "data/processed/tasp_v1/20261208_154338_552455/0923_predictions.npz": "bc22441dbaa14a6d2a70b15a797c88da6bbe4da6d79058884ddba6ac1fe0dd72",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/prediction_freeze.json": "d2bf0aabeb4e89475135042aa72abe57e3bce669a785c602a4fcc8258f91738a",
+    "experiments/tasp_v2b/line_fragment_reconstruction/20261208_172019_934008/prediction_freeze.json": "eaa3ca3138a2b7bba4ae78fe1a6a12e13c60bef68c8ade629b6c876049be502b",
+    "experiments/tasp_v1/tower_propagation/20261208_154338_552455/scene_execution.csv": "a9ef34b3cdfacd029cfc9968cde61f0b2a6ef89a56382f7954464d342156f376"
+  },
+  "preset_sha256": "9fb6c32fc1faf47fe53ce223446060b8611ce0e54b997d539f69a01418f9549b",
+  "script_sha256": {
+    "connection_review.py": "410fafd0f30c9e100cb606539f6a5ddad54f9c4e793ec0bba685c0b347f0ae03",
+    "evaluate.py": "43a26c75cbdcbf8d8ddc634ad4792b2a3750e1e567b04cff1fa3f19123f81978",
+    "propagate.py": "06185b246f721408d06472d231249452a68bae0e0469651587d6ec9478d1ddbc",
+    "run_experiment.py": "d4a6d58841b454ee8a9ad3c0f4720da3b4235987fd34e54385741c831de6dacd"
+  },
+  "python": "/home/wwt/.venvs/whu-randla/bin/python",
+  "numpy_version": "1.26.4",
+  "python_version": "3.11.17",
+  "local_data": "/home/wwt/projects/power-corridor/data/processed/tasp_v2c/20261209_130247_329097",
+  "git_base": "e256efff0d354ed77ce11cdaad88dd816ba96118"
+}
