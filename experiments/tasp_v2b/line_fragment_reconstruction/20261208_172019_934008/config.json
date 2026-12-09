@@ -1,0 +1,155 @@
+{
+  "version": "v1.0",
+  "scenes": [
+    "1116",
+    "2428",
+    "0923"
+  ],
+  "roles": {
+    "1116": "primary_topology_development",
+    "2428": "sparse_topology_development",
+    "0923": "missing_structure_and_background_robustness_previously_used"
+  },
+  "scopes": {
+    "1116": [
+      "1116"
+    ],
+    "2428": [
+      "2428"
+    ],
+    "0923": [
+      "0923"
+    ],
+    "TOPOLOGY_DEV": [
+      "1116",
+      "2428"
+    ],
+    "ALL_VAL": [
+      "1116",
+      "2428",
+      "0923"
+    ]
+  },
+  "baseline_2a": "20261208_162856_599268",
+  "baseline_1c": "20261208_160612_663409",
+  "codes": [
+    200700,
+    200900,
+    200601
+  ],
+  "fit": {
+    "min_points": 6,
+    "min_length_m": 1.0,
+    "min_reliable_share": 0.35,
+    "min_occupancy": 0.55,
+    "fit_width_max_m": 0.85,
+    "fit_rms_max_m": 0.35,
+    "endpoint_points": 10,
+    "min_tangent_points": 4,
+    "quadratic_min_length_m": 6.0,
+    "quadratic_min_points": 18
+  },
+  "merge": {
+    "radius_factor": 2.0,
+    "radius_bounds_m": [
+      0.9,
+      1.6
+    ],
+    "min_direction": 0.9,
+    "min_alignment": 0.85,
+    "max_lateral_m": 0.48,
+    "max_elevation_residual_m": 0.38,
+    "max_width_m": 0.7,
+    "max_rms_m": 0.25,
+    "min_merged_direction": 0.84,
+    "branch_min_separation_cos": 0.9063,
+    "branch_relative_weight": 0.9
+  },
+  "query": {
+    "distance_sigma_factor": 2.0,
+    "orthogonal_sigma_factor": 1.0,
+    "extension_m": 2.0,
+    "point_neighbors": 12,
+    "local_search_m": 2.5,
+    "local_extent_m": 0.65,
+    "min_linearity": 0.8,
+    "max_local_rms_m": 0.3
+  },
+  "basis": {
+    "scenes": "1116与2428用于结构开发。0923缺少真实杆塔且导线支离，仅评价结构缺失及背景干扰。它曾参与方法开发。",
+    "fit": "延续TASP-2A米制片段门槛，端部短程拟合给出外向切线。二次拟合仅为满足长度和覆盖的额外残差记录。",
+    "merge": "端点搜索为TASP-2A场景图半径的两倍，并限制在0.9至1.6米。方向门槛沿用TASP-2A，F4检查宽度、残差和竞争性分叉；一轮互斥配对。",
+    "reference": "去除全部固定查询点，再重算参考点PCA和G3，再按类别和原种子路径构建片段和连接。宽松资格的历史几何缓存是共同输入，参考方向、图和拟合排除固定查询点。"
+  },
+  "input_sha256": {
+    "data/processed/splits_v1/split_manifest.json": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+    "scripts/pseudo_label/generate_pseudo_v5.py": "97faba91a4ecb6c8be569511df3b63ce75d52927ba98a4ce9f8f809a2450c08f",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/config.json": "06a77fb5239823e6cc3f4a59c0c5bfc2f707a7bc7b8eaed155347f63736f5cd7",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/scene_statistics.csv": "8db508338c1af3050858e579264743e4dbdbcc3383eecac998608278825ba371",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/validation_metrics.csv": "d03c9123dece6c4341c33170dbc6f4fb1fce649c796a7d8afdcf86b2bbf0a93c",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/summary_metrics.csv": "0c8885b209f14b91af9cfe35aef22e9f1ffdca35f42d094ca5f59a3946fab09d",
+    "experiments/pseudo_label_v5/val/20261205_201524_815250/provenance_metrics.csv": "0a69f20e27124ea018836a900ff1a2dc8d59721a2b0a725adc6f9775e214fc7f",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/0923.h5": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+    "data/processed/geometry_pilot_v1/0923_features.npz": "88de39f53b27f6e49e85413c13c8922bc2b74eee79195786a7aabe66fff89e5a",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/1116.h5": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+    "data/processed/geometry_pilot_v1/1116_features.npz": "13fd36a6be3eec2c64d546fae2f144a9af474f99528dea2caf03b6ebc3ee2117",
+    "data/raw/whu_als/whu3d-dataset-wo-test-label/als/h5/2428.h5": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+    "data/processed/geometry_pilot_v1/2428_features.npz": "ff60b84017143ba7c306c4406683647421740e72b56321b4a97559efa32e7566",
+    "data/processed/tasp_v1c/20261208_160612_663409/0923_competition.npz": "d3ea1496c3d2a4993a6b5a644a0a8e7bf1c0142b3450da53b2a796d0dd450384",
+    "data/processed/tasp_v1c/20261208_160612_663409/1116_competition.npz": "97b4bfaeb2a133d88786f43ef1d532272fc20c14ecc26383ea82caf17cf55e3a",
+    "data/processed/tasp_v1c/20261208_160612_663409/2428_competition.npz": "fc3969298f837742ec37f42db2b70a7ea0dcbb1ed94f7e16304bed07c7d88b54",
+    "data/processed/tasp_v0/20261208_150744_180927/0923_seed_components.npz": "5f7dcb0ea8926eff80ee5280488f3166aed0a6f8f10f5a25c219d0fbdcab0546",
+    "data/processed/tasp_v0/20261208_150744_180927/0923_geometry.json": "79118f90d0abf8835b6c991fad893460bc4ba558d79523b71dff236a7ccb439b",
+    "data/processed/tasp_v0/20261208_150744_180927/1116_seed_components.npz": "3b58e5e8c8e41480ea35b08056dd44db0e849c50a75f4aa3ed62b9284a3edfb9",
+    "data/processed/tasp_v0/20261208_150744_180927/1116_geometry.json": "b9bf7d8715a099dfdc8652074e5e0cdcdf1a4040ba195d6ade1e4f3a3d245551",
+    "data/processed/tasp_v0/20261208_150744_180927/2428_seed_components.npz": "5b42e78fd35deb01115df01c31fa8afd8bae8b6ffcacceaa6907e4e99ca04e89",
+    "data/processed/tasp_v0/20261208_150744_180927/2428_geometry.json": "41e2b34213541734960e32f61e425b109855875e2a0e40688e1803132dd64721",
+    "experiments/tasp_v0/diagnosis/20261208_150744_180927/config.json": "512e50aa97a0bf51538be8a06b8247fdd57db1b568fb472f0f94fde5442b98ed",
+    "experiments/tasp_v0/diagnosis/20261208_150744_180927/baseline_reproduction.json": "3d707bfa9c6922436c6b1e2738b365d41e8fa974e788e468462a553d86410a9e",
+    "experiments/tasp_v1c/tower_line_competition/20261208_160612_663409/config.json": "504620feab9ce3a44ffad1a5ddaf5716e8246fe8a8269da1a1012a798b28ff56",
+    "experiments/tasp_v1c/tower_line_competition/20261208_160612_663409/prediction_freeze.json": "5b57f2761d27c7bdd2459a8556ef4e09824715dd44e06eaac4d1850e761a6f34",
+    "experiments/tasp_v1c/tower_line_competition/20261208_160612_663409/competition_coverage.csv": "6066e017e21df3432b934633c82d3894229e7f9db9f499a186136f46053c094d",
+    "experiments/tasp_v1c/tower_line_competition/20261208_160612_663409/baseline_reproduction.json": "f7fc47e1a023964587b14ee2459ca0495bab2fea7e075b991280c38d00288936",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/config.json": "7f2671ccf2864880496270818793b9e256c7165e459124ff33d5486ae3b7e250",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/scene_summary.csv": "c6bfc7c3e359401d018d6ef261835a7449d572a5caf7fcfb024b3a91254d772b",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/baseline_reproduction.json": "370d41472fd3f3d1618c538d14e230d6c2942a962e182cebe4e4f4e36b46a596",
+    "experiments/tasp_v2a/line_seed_discovery/20261208_162856_599268/prediction_freeze.json": "d2bf0aabeb4e89475135042aa72abe57e3bce669a785c602a4fcc8258f91738a",
+    "data/processed/tasp_v2a/20261208_162856_599268/1116_candidates.npz": "8077759f4fc6d6c32956554574a650afa35a7bb0cbad9f809dea2fd8d2491b09",
+    "data/processed/tasp_v2a/20261208_162856_599268/1116_directions.npz": "64550c281f23b416127542b8ad188e28b37b6ed7057577a4d0539b12d0e87b1f",
+    "data/processed/tasp_v2a/20261208_162856_599268/1116_graphs.npz": "982d5d9f2ddc7059f538832b33a62b2a056452fbc1641039bf5eb1beb6f8b882",
+    "data/processed/tasp_v2a/20261208_162856_599268/1116_line_evidence.npz": "3b4b15dc2ce09c3fac38e798b98682c46b93c62812bab10ffd2444ac9301d18e",
+    "data/processed/tasp_v2a/20261208_162856_599268/1116_components.json": "a9e48ca391b5179602d93b3bfc28a06bf61532ff2643cf80cea9be6eaee4b828",
+    "data/processed/tasp_v2a/20261208_162856_599268/0923_candidates.npz": "1924c791f5612523ea0446b8f2dcc36c0ea6308dcc25ae18b1722d696875ddcc",
+    "data/processed/tasp_v2a/20261208_162856_599268/0923_directions.npz": "b7aceac586353541ff85ebff7bea45bed47eb19f1fa4d08d084dc935d1924542",
+    "data/processed/tasp_v2a/20261208_162856_599268/0923_graphs.npz": "ff3996d6a0d39b1511cf08b63b5bd04ab1b9a48647f61ceb524495072ecbac47",
+    "data/processed/tasp_v2a/20261208_162856_599268/0923_line_evidence.npz": "2b6afbb06a468e8d07a09342f85f70e2503ed66ed5f5354696e4cd42282a7b12",
+    "data/processed/tasp_v2a/20261208_162856_599268/0923_components.json": "664f799f12fa9bd007bf8176c17edb08968517a4e9adb61d16a8ecc3714f4a01",
+    "data/processed/tasp_v2a/20261208_162856_599268/2428_candidates.npz": "162276dd23210d5672ebb03eaa3cbc63f1a19dc053f2b990122fa66456030d85",
+    "data/processed/tasp_v2a/20261208_162856_599268/2428_directions.npz": "adf9b6d0eb75564860be35297a43e5f265d236e24cc30cdf722b59c155236049",
+    "data/processed/tasp_v2a/20261208_162856_599268/2428_graphs.npz": "1913951e865c91e722fb99acce4d29fc25c811529df36d69e1c6f3460c22abd5",
+    "data/processed/tasp_v2a/20261208_162856_599268/2428_line_evidence.npz": "a18c6a82306715462311e60538452bc83882f53e4a3883f562e549db62dcc88b",
+    "data/processed/tasp_v2a/20261208_162856_599268/2428_components.json": "295e6c36d9fd32e72257c278ea7f52b04d941e5faa9a75e04cf4717057cf5840",
+    "code/tasp_v2a/build_directional_graph.py": "9864aab87a8d099d66f4bbac4c9dea5a9129fb25e7d9860475f67c99099a58de",
+    "code/tasp_v2a/evaluate_line_evidence.py": "c55e321d11bc8cfe1a8be3a8f3cce44f45cea687435e9de7563dc784f825b18f",
+    "code/tasp_v2a/extract_line_candidates.py": "55bde326c3365314025dcab8b64173cc5d03d17f18465980eeeff641271a61cb",
+    "code/tasp_v2a/extract_local_directions.py": "2caa843c3973c5881e2a1bffaaa1e6435a82bb28d434eac44db6d07f4e31b474",
+    "code/tasp_v2a/inspect_line_components.py": "260170e355446026bf90e510bbead11863cee01e7a35be34b00909fb54f5c9fe",
+    "code/tasp_v2a/run_diagnosis.py": "b0b81943677ae588fa08b3b5bad88b489c3a89fdb15dc9dd3d7a1592bf3d8c16"
+  },
+  "preset_sha256": "43439497b024ea8cfb28466be5d4c14a2370e098263fa56d1d52a8173f98ace3",
+  "script_sha256": {
+    "build_fragment_graph.py": "1e4fb343a99ca2e7ef15fec78cd688531e9c09b52ef0e76c7a05c13ebf6673d5",
+    "build_line_fragments.py": "f9f2ca396a2337c24bdf2e82dacecd51817ad34bdcbe468591fcd0e7294c1b76",
+    "evaluate_fragment_evidence.py": "6e58e903d4c7b9882e396ade6d5cd450bb6dbbed382930a53164e3fde16d206e",
+    "fit_local_line_models.py": "0356a422e45ca9d2b481114d79f5b822206064e01c403a097ca6b4f6ca6dda37",
+    "merge_line_fragments.py": "d6da07fd4822c7f8e2a6d6477d9fb8ca87e8c9cdee96ef9d5aed0e18c1c1bc67",
+    "run_experiment.py": "1d592dfd9495feaf1b8d27db060930a9e631376bd877a3c6452d83e61f72ea8c"
+  },
+  "run_id": "20261208_172019_934008",
+  "python": "/home/wwt/.venvs/whu-randla/bin/python",
+  "python_version": "3.11.17",
+  "numpy_version": "1.26.4",
+  "git_base": "f80d44f028a659052f83446636ddbec795d3ca5d",
+  "results_local": "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_172019_934008",
+  "test_used": false
+}

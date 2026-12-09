@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "fixed_candidates": 7846,
+  "old_v1c_evidence": 309,
+  "g3_evidence": 2782,
+  "downward_v5_d_line_errors": 233,
+  "old_downward_evidence": 11,
+  "g3_downward_evidence": 104,
+  "g0_g3_reproduced_per_scene": {
+    "1116": {
+      "g0_components": 5603,
+      "g3_components": 10946,
+      "g3_qualified": 1901,
+      "g3_evidence": 2401
+    },
+    "2428": {
+      "g0_components": 111,
+      "g3_components": 2593,
+      "g3_qualified": 66,
+      "g3_evidence": 166
+    },
+    "0923": {
+      "g0_components": 1,
+      "g3_components": 11680,
+      "g3_qualified": 109,
+      "g3_evidence": 215
+    }
+  },
+  "allow_test_data": false
+}

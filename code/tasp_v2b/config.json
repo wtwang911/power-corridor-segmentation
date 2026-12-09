@@ -1,0 +1,23 @@
+{
+  "version": "v1.0",
+  "scenes": ["1116", "2428", "0923"],
+  "roles": {"1116": "primary_topology_development", "2428": "sparse_topology_development", "0923": "missing_structure_and_background_robustness_previously_used"},
+  "scopes": {"1116": ["1116"], "2428": ["2428"], "0923": ["0923"], "TOPOLOGY_DEV": ["1116", "2428"], "ALL_VAL": ["1116", "2428", "0923"]},
+  "baseline_2a": "20261208_162856_599268",
+  "baseline_1c": "20261208_160612_663409",
+  "codes": [200700, 200900, 200601],
+  "fit": {"min_points": 6, "min_length_m": 1.0, "min_reliable_share": 0.35, "min_occupancy": 0.55,
+          "fit_width_max_m": 0.85, "fit_rms_max_m": 0.35, "endpoint_points": 10, "min_tangent_points": 4,
+          "quadratic_min_length_m": 6.0, "quadratic_min_points": 18},
+  "merge": {"radius_factor": 2.0, "radius_bounds_m": [0.9, 1.6], "min_direction": 0.90, "min_alignment": 0.85,
+            "max_lateral_m": 0.48, "max_elevation_residual_m": 0.38, "max_width_m": 0.70, "max_rms_m": 0.25,
+            "min_merged_direction": 0.84, "branch_min_separation_cos": 0.9063, "branch_relative_weight": 0.9},
+  "query": {"distance_sigma_factor": 2.0, "orthogonal_sigma_factor": 1.0, "extension_m": 2.0,
+            "point_neighbors": 12, "local_search_m": 2.5, "local_extent_m": 0.65, "min_linearity": 0.8, "max_local_rms_m": 0.30},
+  "basis": {
+    "scenes": "1116与2428用于结构开发。0923缺少真实杆塔且导线支离，仅评价结构缺失及背景干扰。它曾参与方法开发。",
+    "fit": "延续TASP-2A米制片段门槛，端部短程拟合给出外向切线。二次拟合仅为满足长度和覆盖的额外残差记录。",
+    "merge": "端点搜索为TASP-2A场景图半径的两倍，并限制在0.9至1.6米。方向门槛沿用TASP-2A，F4检查宽度、残差和竞争性分叉；一轮互斥配对。",
+    "reference": "去除全部固定查询点，再重算参考点PCA和G3，再按类别和原种子路径构建片段和连接。宽松资格的历史几何缓存是共同输入，参考方向、图和拟合排除固定查询点。"
+  }
+}

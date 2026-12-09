@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "experiment": "/home/wwt/projects/power-corridor/experiments/tasp_v2b/line_fragment_reconstruction/20261208_172019_934008",
+  "local_data": "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_172019_934008",
+  "evaluation_scopes": {
+    "1116": [
+      "1116"
+    ],
+    "2428": [
+      "2428"
+    ],
+    "0923": [
+      "0923"
+    ],
+    "TOPOLOGY_DEV": [
+      "1116",
+      "2428"
+    ],
+    "ALL_VAL": [
+      "1116",
+      "2428",
+      "0923"
+    ]
+  },
+  "baseline_g0_g3_exact": true,
+  "fixed_query_count": 7846,
+  "precise_labels_opened_after_freeze": true,
+  "trained": false,
+  "test_data_used": false,
+  "tower_competition_run": false,
+  "training_pseudo_labels_created": false,
+  "seconds_finish": 11.804095404999316,
+  "peak_rss_mib": 438.04296875
+}

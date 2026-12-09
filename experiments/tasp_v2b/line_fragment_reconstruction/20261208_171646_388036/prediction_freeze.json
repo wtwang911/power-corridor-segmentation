@@ -1,0 +1,293 @@
+{
+  "status": "PASS",
+  "scenes": [
+    {
+      "status": "READY_FOR_GEOMETRIC_REVIEW",
+      "simulation_pass": true,
+      "scene": "1116",
+      "g0_components": 5603,
+      "g3_components": 10946,
+      "g3_qualified": 1901,
+      "g3_evidence": 2401,
+      "fixed_candidates": 6860,
+      "eligible_points": 12893,
+      "connection_radius_m": 1.1732461379906245,
+      "diagnostics": {
+        "full": {
+          "F0": {
+            "fragments": 5603,
+            "valid": 1195,
+            "maximum_valid_width_m": 0.8497725515147764,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F1": {
+            "fragments": 1901,
+            "valid": 1879,
+            "maximum_valid_width_m": 0.8270869501235207,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F2": {
+            "fragments": 1250,
+            "valid": 1112,
+            "maximum_valid_width_m": 0.8499706240765894,
+            "connections": 651,
+            "parallel_risk_selected": 420
+          },
+          "F3": {
+            "fragments": 1486,
+            "valid": 1464,
+            "maximum_valid_width_m": 0.8270869501235207,
+            "connections": 415,
+            "parallel_risk_selected": 0
+          },
+          "F4": {
+            "fragments": 1491,
+            "valid": 1469,
+            "maximum_valid_width_m": 0.8270869501235207,
+            "connections": 410,
+            "parallel_risk_selected": 0
+          }
+        },
+        "reference": {
+          "F0": {
+            "fragments": 5603,
+            "valid": 1195,
+            "maximum_valid_width_m": 0.8497725515147764,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F1": {
+            "fragments": 1775,
+            "valid": 1756,
+            "maximum_valid_width_m": 0.8270869501235207,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F2": {
+            "fragments": 1145,
+            "valid": 1017,
+            "maximum_valid_width_m": 0.8499706240765894,
+            "connections": 630,
+            "parallel_risk_selected": 412
+          },
+          "F3": {
+            "fragments": 1372,
+            "valid": 1353,
+            "maximum_valid_width_m": 0.8270869501235207,
+            "connections": 403,
+            "parallel_risk_selected": 0
+          },
+          "F4": {
+            "fragments": 1377,
+            "valid": 1358,
+            "maximum_valid_width_m": 0.8270869501235207,
+            "connections": 398,
+            "parallel_risk_selected": 0
+          }
+        }
+      },
+      "hashes": {
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/1116_fragments.json": "f9a04e326443733634660e8e60d871161b3f0fa1d02d4aca2a799f6ef6e77bc0",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/1116_edges.json": "11f2307c2dee9694dcdd04c87e7854042fe48eb901e3df8fa63fb58fda2bfb02",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/1116_fixed_evidence.npz": "0ddb7707830b9c64b361651e8321bd6fff38f87e903b4abae19aa5d1d586243d",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/1116_eligible_proposals.npz": "a16eba544edc5af5ab02e00d673037f78ecd7216ec1391a781478ad0448ea53b"
+      },
+      "precise_labels_opened": false,
+      "seconds": 10.296407309000642,
+      "peak_rss_mib": 420.55078125
+    },
+    {
+      "scene": "2428",
+      "g0_components": 111,
+      "g3_components": 2593,
+      "g3_qualified": 66,
+      "g3_evidence": 166,
+      "fixed_candidates": 546,
+      "eligible_points": 19557,
+      "connection_radius_m": 1.4711103537330876,
+      "diagnostics": {
+        "full": {
+          "F0": {
+            "fragments": 111,
+            "valid": 18,
+            "maximum_valid_width_m": 0.8337255028137988,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F1": {
+            "fragments": 66,
+            "valid": 62,
+            "maximum_valid_width_m": 0.7844314689991387,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F2": {
+            "fragments": 47,
+            "valid": 33,
+            "maximum_valid_width_m": 0.7894907261374345,
+            "connections": 19,
+            "parallel_risk_selected": 9
+          },
+          "F3": {
+            "fragments": 61,
+            "valid": 55,
+            "maximum_valid_width_m": 0.7645428277845269,
+            "connections": 5,
+            "parallel_risk_selected": 0
+          },
+          "F4": {
+            "fragments": 62,
+            "valid": 58,
+            "maximum_valid_width_m": 0.7844314689991387,
+            "connections": 4,
+            "parallel_risk_selected": 0
+          }
+        },
+        "reference": {
+          "F0": {
+            "fragments": 111,
+            "valid": 18,
+            "maximum_valid_width_m": 0.8337255028137988,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F1": {
+            "fragments": 60,
+            "valid": 58,
+            "maximum_valid_width_m": 0.7844314689991387,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F2": {
+            "fragments": 42,
+            "valid": 32,
+            "maximum_valid_width_m": 0.7894907261374345,
+            "connections": 18,
+            "parallel_risk_selected": 8
+          },
+          "F3": {
+            "fragments": 56,
+            "valid": 52,
+            "maximum_valid_width_m": 0.769057617137881,
+            "connections": 4,
+            "parallel_risk_selected": 0
+          },
+          "F4": {
+            "fragments": 57,
+            "valid": 55,
+            "maximum_valid_width_m": 0.7844314689991387,
+            "connections": 3,
+            "parallel_risk_selected": 0
+          }
+        }
+      },
+      "hashes": {
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/2428_fragments.json": "11c9f12e66e99a63005139526dc2df3936309f9d16c374efc5bec28b8d64dfb1",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/2428_edges.json": "5d3e285a2513cdaf5f673b20551caaee5b661a6e6096481de72924ecd89811c6",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/2428_fixed_evidence.npz": "8c590ced9fe1ed268a8707ece72281f9f776734a42307ee1954dea5ea159ee61",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/2428_eligible_proposals.npz": "5d02000ccee0284167e39acc8deaacd66391327c753fbe6558beaa7f9ca44857"
+      },
+      "precise_labels_opened": false,
+      "seconds": 1.7913623789991107,
+      "peak_rss_mib": 377.04296875
+    },
+    {
+      "scene": "0923",
+      "g0_components": 1,
+      "g3_components": 11680,
+      "g3_qualified": 109,
+      "g3_evidence": 215,
+      "fixed_candidates": 440,
+      "eligible_points": 50519,
+      "connection_radius_m": 1.6,
+      "diagnostics": {
+        "full": {
+          "F0": {
+            "fragments": 1,
+            "valid": 1,
+            "maximum_valid_width_m": 0.3620522967338905,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F1": {
+            "fragments": 109,
+            "valid": 108,
+            "maximum_valid_width_m": 0.7592542394429693,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F2": {
+            "fragments": 93,
+            "valid": 86,
+            "maximum_valid_width_m": 0.8182903828849007,
+            "connections": 16,
+            "parallel_risk_selected": 7
+          },
+          "F3": {
+            "fragments": 102,
+            "valid": 101,
+            "maximum_valid_width_m": 0.7592542394429693,
+            "connections": 7,
+            "parallel_risk_selected": 0
+          },
+          "F4": {
+            "fragments": 102,
+            "valid": 101,
+            "maximum_valid_width_m": 0.7592542394429693,
+            "connections": 7,
+            "parallel_risk_selected": 0
+          }
+        },
+        "reference": {
+          "F0": {
+            "fragments": 1,
+            "valid": 1,
+            "maximum_valid_width_m": 0.3620522967338905,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F1": {
+            "fragments": 107,
+            "valid": 107,
+            "maximum_valid_width_m": 0.7592542394429693,
+            "connections": 0,
+            "parallel_risk_selected": 0
+          },
+          "F2": {
+            "fragments": 91,
+            "valid": 85,
+            "maximum_valid_width_m": 0.8182903828849007,
+            "connections": 16,
+            "parallel_risk_selected": 7
+          },
+          "F3": {
+            "fragments": 100,
+            "valid": 100,
+            "maximum_valid_width_m": 0.7592542394429693,
+            "connections": 7,
+            "parallel_risk_selected": 0
+          },
+          "F4": {
+            "fragments": 100,
+            "valid": 100,
+            "maximum_valid_width_m": 0.7592542394429693,
+            "connections": 7,
+            "parallel_risk_selected": 0
+          }
+        }
+      },
+      "hashes": {
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/0923_fragments.json": "6623accf35051c98c1b7b4d3177dcfa659616326463061c5fe46de5ef01184f2",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/0923_edges.json": "aa8bc08af1846e0b00d75f972d823db9076e2e01123693d9dedf55ca2b94e5f4",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/0923_fixed_evidence.npz": "6777f29c3364a41ed21b6bb3334c147978c9c47322cfac90b70c0e74ab2e9e52",
+        "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/0923_eligible_proposals.npz": "e73b3adb00f27d6f076cc89954792766ad112d60b81b4b6f358b539123c49bfb"
+      },
+      "precise_labels_opened": false,
+      "seconds": 3.3130573769994953,
+      "peak_rss_mib": 397.23046875
+    }
+  ],
+  "precise_labels_opened": false
+}

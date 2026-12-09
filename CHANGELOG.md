@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-09 · tasp-v2b-fragment-reconstruction
+
+- 归档 F0–F4、五个评价范围和首轮失败记录。TOPOLOGY_DEV 的 200700 中，F4 接受 413 对连接，片段由 1,928 降至 1,515，合格真 Line 及点级精确率与 F1 一致。
+- 保存自证、留一和独立参考审计。F4 的真 Line 覆盖为 849、844、226 点，整体塔线 AUC 为 0.6541、0.6261、0.5489。[实验归档](experiments/tasp_v2b/line_fragment_reconstruction/README.md)
+
 ## 2026-12-08 · tasp-v2a-line-discovery
 
 - 归档完整场景三尺度 PCA、导线候选方向图和证据覆盖诊断。旧、新证据并集覆盖固定空间的 52.10% 真实 Line，同时也覆盖 31.82% 的真实 Tower。

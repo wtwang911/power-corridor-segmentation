@@ -1,0 +1,97 @@
+{
+  "status": "READY_FOR_GEOMETRIC_REVIEW",
+  "simulation_pass": true,
+  "scene": "1116",
+  "g0_components": 5603,
+  "g3_components": 10946,
+  "g3_qualified": 1901,
+  "g3_evidence": 2401,
+  "fixed_candidates": 6860,
+  "eligible_points": 12893,
+  "connection_radius_m": 1.1732461379906245,
+  "diagnostics": {
+    "full": {
+      "F0": {
+        "fragments": 5603,
+        "valid": 1195,
+        "maximum_valid_width_m": 0.8497725515147764,
+        "connections": 0,
+        "parallel_risk_selected": 0
+      },
+      "F1": {
+        "fragments": 1901,
+        "valid": 1879,
+        "maximum_valid_width_m": 0.8270869501235207,
+        "connections": 0,
+        "parallel_risk_selected": 0
+      },
+      "F2": {
+        "fragments": 1250,
+        "valid": 1112,
+        "maximum_valid_width_m": 0.8499706240765894,
+        "connections": 651,
+        "parallel_risk_selected": 420
+      },
+      "F3": {
+        "fragments": 1486,
+        "valid": 1464,
+        "maximum_valid_width_m": 0.8270869501235207,
+        "connections": 415,
+        "parallel_risk_selected": 0
+      },
+      "F4": {
+        "fragments": 1491,
+        "valid": 1469,
+        "maximum_valid_width_m": 0.8270869501235207,
+        "connections": 410,
+        "parallel_risk_selected": 0
+      }
+    },
+    "reference": {
+      "F0": {
+        "fragments": 5603,
+        "valid": 1195,
+        "maximum_valid_width_m": 0.8497725515147764,
+        "connections": 0,
+        "parallel_risk_selected": 0
+      },
+      "F1": {
+        "fragments": 1775,
+        "valid": 1756,
+        "maximum_valid_width_m": 0.8270869501235207,
+        "connections": 0,
+        "parallel_risk_selected": 0
+      },
+      "F2": {
+        "fragments": 1145,
+        "valid": 1017,
+        "maximum_valid_width_m": 0.8499706240765894,
+        "connections": 630,
+        "parallel_risk_selected": 412
+      },
+      "F3": {
+        "fragments": 1372,
+        "valid": 1353,
+        "maximum_valid_width_m": 0.8270869501235207,
+        "connections": 403,
+        "parallel_risk_selected": 0
+      },
+      "F4": {
+        "fragments": 1377,
+        "valid": 1358,
+        "maximum_valid_width_m": 0.8270869501235207,
+        "connections": 398,
+        "parallel_risk_selected": 0
+      }
+    }
+  },
+  "hashes": {
+    "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/1116_fragments.json": "f9a04e326443733634660e8e60d871161b3f0fa1d02d4aca2a799f6ef6e77bc0",
+    "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/1116_edges.json": "11f2307c2dee9694dcdd04c87e7854042fe48eb901e3df8fa63fb58fda2bfb02",
+    "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/1116_fixed_evidence.npz": "0ddb7707830b9c64b361651e8321bd6fff38f87e903b4abae19aa5d1d586243d",
+    "/home/wwt/projects/power-corridor/data/processed/tasp_v2b/20261208_171646_388036/1116_eligible_proposals.npz": "a16eba544edc5af5ab02e00d673037f78ecd7216ec1391a781478ad0448ea53b"
+  },
+  "precise_labels_opened": false,
+  "seconds": 10.296407309000642,
+  "peak_rss_mib": 420.55078125
+}
