@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-10 · randla-v7.4-stable-bn-label-ablation
+
+- 归档采用固定 BN momentum 0.01 的三种伪标签配对研究，核对 45 次 RAW、45 次 N2 及 108 份本地权重。
+- TASP-4A 的 RAW、N2 末轮前景 mIoU 分别比 V5.1 提高 3.9227 和 8.9757 个百分点，各胜出 3/3。继续采用 4A 作为开发主标签。[实验总结](experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/summary.md)
+
 ## 2026-12-10 · randla-v7.3-bn-momentum
 
 - 归档九次训练、15 次 N2 校准及 63 份本地训练检查点。三种 momentum 逐步参数与 Adam 轨迹一致。

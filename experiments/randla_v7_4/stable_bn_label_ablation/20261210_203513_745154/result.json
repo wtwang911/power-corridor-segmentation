@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "stage": "summary_complete",
+  "new_trainings": 6,
+  "reused_trainings": 3,
+  "calibrations": 30,
+  "elapsed_seconds": 2337.491594104,
+  "test_data_used": false,
+  "validated_raw_epochs": 45,
+  "validated_n2_epochs": 45,
+  "validated_weight_records": 108,
+  "optimizer_steps_per_training": 1260,
+  "summary_code_sha256": "8e165b53f4e8fe3f69aa26a1c32dac168bb20d2857bf43ab75c25d6a04c44de9"
+}

@@ -1,0 +1,44 @@
+{
+  "42": {
+    "P0": {
+      "steps": 1260,
+      "geometry_and_order_exact": true,
+      "differing_supervision_steps": 550,
+      "first_parameter_difference": 3
+    },
+    "P2": {
+      "steps": 1260,
+      "geometry_and_order_exact": true,
+      "differing_supervision_steps": 445,
+      "first_parameter_difference": 5
+    }
+  },
+  "43": {
+    "P0": {
+      "steps": 1260,
+      "geometry_and_order_exact": true,
+      "differing_supervision_steps": 550,
+      "first_parameter_difference": 1
+    },
+    "P2": {
+      "steps": 1260,
+      "geometry_and_order_exact": true,
+      "differing_supervision_steps": 445,
+      "first_parameter_difference": 4
+    }
+  },
+  "44": {
+    "P0": {
+      "steps": 1260,
+      "geometry_and_order_exact": true,
+      "differing_supervision_steps": 550,
+      "first_parameter_difference": 1
+    },
+    "P2": {
+      "steps": 1260,
+      "geometry_and_order_exact": true,
+      "differing_supervision_steps": 445,
+      "first_parameter_difference": 1
+    }
+  }
+}

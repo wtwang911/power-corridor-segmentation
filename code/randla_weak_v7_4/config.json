@@ -1,0 +1,10 @@
+{
+  "groups": {"P0": "V7-A", "P1": "V7-B", "P2": "V7-C"},
+  "label_names": {"P0": "V5.1", "P1": "TASP-4A", "P2": "TASP-4B"},
+  "seeds": [42, 43, 44],
+  "momentum": 0.01,
+  "calibration_reference": "V7.2 frozen train-only N2",
+  "baseline_tag": "randla-v7.3-bn-momentum",
+  "history_tag": "randla-v7.0r-multiseed",
+  "scopes": ["ALL_VAL", "TOPOLOGY_DEV", "0923", "1116", "2428"]
+}
