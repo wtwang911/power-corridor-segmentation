@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-B",
+    "code/randla_weak_v7_1/train_dynamic.py",
+    "experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400"
+  ],
+  "code_sha256": {
+    "dynamic_sampling.py": "4fe3ea4065c414402c382329a543b7bea624b73426bc5dbd349063b7cbaff5c2",
+    "audit_sampling_exposure.py": "ae6f7a340e3f5ac67a9ff754d90d15d0399139568a8b7e9307571371a25e821d",
+    "train_dynamic.py": "5f4d8d76980e18c67ae9fc063c4af406c272384838515eb7fa4a2b79f71431f3",
+    "build_sampling_plan.py": "9c09a2e35f62634aa2382906bb78a80ec95b5970bb8fc7cad86018455ea9e8ff"
+  },
+  "parent_commit": "7febf035325efb4c9d2c264680693c5b1405800e",
+  "torch": "2.10.0+cu126",
+  "cuda": "12.6",
+  "determinism": {
+    "deterministic_algorithms": true,
+    "warn_only": false
+  },
+  "test_data_used": false
+}

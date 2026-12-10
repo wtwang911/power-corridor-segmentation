@@ -1,0 +1,1246 @@
+{
+  "checks": {
+    "42/S1": {
+      "seed": 42,
+      "group": "S1",
+      "status": "PASS",
+      "evidence_level": "archived_full_state",
+      "inputs": {
+        "sample_index_sha256": "d3600a05afdfb8b50d4732bd62fe12fec1fe97cb32bdabceec16ee2be34d2102",
+        "supervision_sha256": "96833d5d6eb8f28dae726964774b0e53862e463b0680391d64ee0922296936cb",
+        "centered_xyz_sha256": "a348d84c5577cce438fd9f45df410bf861ecbe1e91c5b96887888f289136a448",
+        "historical_order_sha256": "18bfb97ad68eba0a9e79546e433d6fe8fc3891e25f5d35366ed3f38c21526400"
+      },
+      "current_loss": 0.5322638563220463,
+      "historical_loss": 0.5322638563220463,
+      "loss_delta": 0.0,
+      "historical_state": {
+        "filename": "best.pt",
+        "model_sha256": "f6d5ff6dcb39c0fb6fa260f4acb98f9519e7651421ca70668605e2cbf97e60fc"
+      },
+      "current_state_sha256": "f6d5ff6dcb39c0fb6fa260f4acb98f9519e7651421ca70668605e2cbf97e60fc",
+      "archived_bn_sha256": null,
+      "current_bn_sha256": "7a07a2808964b6d9b350e2780af81704bf7557e128d5640d5286ea0cf23f53df",
+      "dynamic_pair_state_and_inputs_exact": null,
+      "loss_exact": true,
+      "confusion_exact": {
+        "ALL_VAL": true,
+        "TOPOLOGY_DEV": true,
+        "0923": true,
+        "1116": true,
+        "2428": true
+      },
+      "full_state_exact": true,
+      "archived_bn_exact": null,
+      "block_loss_exact": null,
+      "current_matrices": {
+        "ALL_VAL": [
+          [
+            6422089,
+            2426,
+            3568
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            6121,
+            37899,
+            14616
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4338632,
+            1895,
+            2765
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            5599,
+            37702,
+            14616
+          ]
+        ],
+        "0923": [
+          [
+            2083457,
+            531,
+            803
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            522,
+            197,
+            0
+          ]
+        ],
+        "1116": [
+          [
+            2234073,
+            521,
+            841
+          ],
+          [
+            18127,
+            3084,
+            730
+          ],
+          [
+            3584,
+            37275,
+            14616
+          ]
+        ],
+        "2428": [
+          [
+            2104559,
+            1374,
+            1924
+          ],
+          [
+            1819,
+            527,
+            0
+          ],
+          [
+            2015,
+            427,
+            0
+          ]
+        ]
+      },
+      "historical_matrices": {
+        "ALL_VAL": [
+          [
+            6422089,
+            2426,
+            3568
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            6121,
+            37899,
+            14616
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4338632,
+            1895,
+            2765
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            5599,
+            37702,
+            14616
+          ]
+        ],
+        "0923": [
+          [
+            2083457,
+            531,
+            803
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            522,
+            197,
+            0
+          ]
+        ],
+        "1116": [
+          [
+            2234073,
+            521,
+            841
+          ],
+          [
+            18127,
+            3084,
+            730
+          ],
+          [
+            3584,
+            37275,
+            14616
+          ]
+        ],
+        "2428": [
+          [
+            2104559,
+            1374,
+            1924
+          ],
+          [
+            1819,
+            527,
+            0
+          ],
+          [
+            2015,
+            427,
+            0
+          ]
+        ]
+      }
+    },
+    "43/S1": {
+      "seed": 43,
+      "group": "S1",
+      "status": "PASS",
+      "evidence_level": "archived_bn_and_per_block_loss",
+      "inputs": {
+        "sample_index_sha256": "d3600a05afdfb8b50d4732bd62fe12fec1fe97cb32bdabceec16ee2be34d2102",
+        "supervision_sha256": "96833d5d6eb8f28dae726964774b0e53862e463b0680391d64ee0922296936cb",
+        "centered_xyz_sha256": "a348d84c5577cce438fd9f45df410bf861ecbe1e91c5b96887888f289136a448",
+        "historical_order_sha256": "3698a03509ebecb80fe3f3710fc29ad0e48770372b83cabb74e1fd0cae3d8805"
+      },
+      "current_loss": 0.6014107003926285,
+      "historical_loss": 0.6014107003926285,
+      "loss_delta": 0.0,
+      "historical_state": null,
+      "current_state_sha256": "99a8b3e0969e0d24d9ab2ca4efa560aaf046c57d6fb72c48c3d1bde60b7bd689",
+      "archived_bn_sha256": "4c666a01defbf06d6f3c844f3355159b78acec5e20172b83672d465d5e14f75d",
+      "current_bn_sha256": "4c666a01defbf06d6f3c844f3355159b78acec5e20172b83672d465d5e14f75d",
+      "dynamic_pair_state_and_inputs_exact": null,
+      "loss_exact": true,
+      "confusion_exact": {
+        "ALL_VAL": true,
+        "TOPOLOGY_DEV": true,
+        "0923": true,
+        "1116": true,
+        "2428": true
+      },
+      "full_state_exact": null,
+      "archived_bn_exact": true,
+      "block_loss_exact": true,
+      "current_matrices": {
+        "ALL_VAL": [
+          [
+            6119931,
+            4260,
+            303892
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4927,
+            23277,
+            30432
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4137911,
+            2970,
+            202411
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4208,
+            23277,
+            30432
+          ]
+        ],
+        "0923": [
+          [
+            1982020,
+            1290,
+            101481
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            719,
+            0,
+            0
+          ]
+        ],
+        "1116": [
+          [
+            2128780,
+            1635,
+            105020
+          ],
+          [
+            1761,
+            7717,
+            12463
+          ],
+          [
+            2511,
+            22851,
+            30113
+          ]
+        ],
+        "2428": [
+          [
+            2009131,
+            1335,
+            97391
+          ],
+          [
+            1226,
+            975,
+            145
+          ],
+          [
+            1697,
+            426,
+            319
+          ]
+        ]
+      },
+      "historical_matrices": {
+        "ALL_VAL": [
+          [
+            6119931,
+            4260,
+            303892
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4927,
+            23277,
+            30432
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4137911,
+            2970,
+            202411
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4208,
+            23277,
+            30432
+          ]
+        ],
+        "0923": [
+          [
+            1982020,
+            1290,
+            101481
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            719,
+            0,
+            0
+          ]
+        ],
+        "1116": [
+          [
+            2128780,
+            1635,
+            105020
+          ],
+          [
+            1761,
+            7717,
+            12463
+          ],
+          [
+            2511,
+            22851,
+            30113
+          ]
+        ],
+        "2428": [
+          [
+            2009131,
+            1335,
+            97391
+          ],
+          [
+            1226,
+            975,
+            145
+          ],
+          [
+            1697,
+            426,
+            319
+          ]
+        ]
+      }
+    },
+    "44/S1": {
+      "seed": 44,
+      "group": "S1",
+      "status": "PASS",
+      "evidence_level": "archived_full_state",
+      "inputs": {
+        "sample_index_sha256": "d3600a05afdfb8b50d4732bd62fe12fec1fe97cb32bdabceec16ee2be34d2102",
+        "supervision_sha256": "96833d5d6eb8f28dae726964774b0e53862e463b0680391d64ee0922296936cb",
+        "centered_xyz_sha256": "a348d84c5577cce438fd9f45df410bf861ecbe1e91c5b96887888f289136a448",
+        "historical_order_sha256": "685dfea11474815da3b9b66a85b71328534c7982f4c61e9cab891cecd7b3faed"
+      },
+      "current_loss": 0.5957204168514599,
+      "historical_loss": 0.5957204168514599,
+      "loss_delta": 0.0,
+      "historical_state": {
+        "filename": "best.pt",
+        "model_sha256": "07ed6705d65b8e82d845511a66a692661d43bb11166eae117a1a3edef9ca20b5"
+      },
+      "current_state_sha256": "07ed6705d65b8e82d845511a66a692661d43bb11166eae117a1a3edef9ca20b5",
+      "archived_bn_sha256": "fd80ee3dcfed54608d0165967bd606c2581f421e416b328f432c542a78c35caa",
+      "current_bn_sha256": "fd80ee3dcfed54608d0165967bd606c2581f421e416b328f432c542a78c35caa",
+      "dynamic_pair_state_and_inputs_exact": null,
+      "loss_exact": true,
+      "confusion_exact": {
+        "ALL_VAL": true,
+        "TOPOLOGY_DEV": true,
+        "0923": true,
+        "1116": true,
+        "2428": true
+      },
+      "full_state_exact": true,
+      "archived_bn_exact": true,
+      "block_loss_exact": true,
+      "current_matrices": {
+        "ALL_VAL": [
+          [
+            6377685,
+            13225,
+            37173
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            3179,
+            31665,
+            23792
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4311606,
+            11026,
+            20660
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            2657,
+            31665,
+            23595
+          ]
+        ],
+        "0923": [
+          [
+            2066079,
+            2199,
+            16513
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            522,
+            0,
+            197
+          ]
+        ],
+        "1116": [
+          [
+            2219579,
+            4893,
+            10963
+          ],
+          [
+            8473,
+            10505,
+            2963
+          ],
+          [
+            1141,
+            31508,
+            22826
+          ]
+        ],
+        "2428": [
+          [
+            2092027,
+            6133,
+            9697
+          ],
+          [
+            1436,
+            388,
+            522
+          ],
+          [
+            1516,
+            157,
+            769
+          ]
+        ]
+      },
+      "historical_matrices": {
+        "ALL_VAL": [
+          [
+            6377685,
+            13225,
+            37173
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            3179,
+            31665,
+            23792
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4311606,
+            11026,
+            20660
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            2657,
+            31665,
+            23595
+          ]
+        ],
+        "0923": [
+          [
+            2066079,
+            2199,
+            16513
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            522,
+            0,
+            197
+          ]
+        ],
+        "1116": [
+          [
+            2219579,
+            4893,
+            10963
+          ],
+          [
+            8473,
+            10505,
+            2963
+          ],
+          [
+            1141,
+            31508,
+            22826
+          ]
+        ],
+        "2428": [
+          [
+            2092027,
+            6133,
+            9697
+          ],
+          [
+            1436,
+            388,
+            522
+          ],
+          [
+            1516,
+            157,
+            769
+          ]
+        ]
+      }
+    },
+    "42/S2": {
+      "seed": 42,
+      "group": "S2",
+      "status": "PASS",
+      "evidence_level": "archived_full_state",
+      "inputs": {
+        "sample_index_sha256": "d3600a05afdfb8b50d4732bd62fe12fec1fe97cb32bdabceec16ee2be34d2102",
+        "supervision_sha256": "96833d5d6eb8f28dae726964774b0e53862e463b0680391d64ee0922296936cb",
+        "centered_xyz_sha256": "a348d84c5577cce438fd9f45df410bf861ecbe1e91c5b96887888f289136a448",
+        "historical_order_sha256": "18bfb97ad68eba0a9e79546e433d6fe8fc3891e25f5d35366ed3f38c21526400"
+      },
+      "current_loss": 0.5322638563220463,
+      "historical_loss": 0.5322638563220463,
+      "loss_delta": 0.0,
+      "historical_state": {
+        "filename": "best.pt",
+        "model_sha256": "f6d5ff6dcb39c0fb6fa260f4acb98f9519e7651421ca70668605e2cbf97e60fc"
+      },
+      "current_state_sha256": "f6d5ff6dcb39c0fb6fa260f4acb98f9519e7651421ca70668605e2cbf97e60fc",
+      "archived_bn_sha256": null,
+      "current_bn_sha256": "7a07a2808964b6d9b350e2780af81704bf7557e128d5640d5286ea0cf23f53df",
+      "dynamic_pair_state_and_inputs_exact": true,
+      "loss_exact": true,
+      "confusion_exact": {
+        "ALL_VAL": true,
+        "TOPOLOGY_DEV": true,
+        "0923": true,
+        "1116": true,
+        "2428": true
+      },
+      "full_state_exact": true,
+      "archived_bn_exact": null,
+      "block_loss_exact": null,
+      "current_matrices": {
+        "ALL_VAL": [
+          [
+            6422089,
+            2426,
+            3568
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            6121,
+            37899,
+            14616
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4338632,
+            1895,
+            2765
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            5599,
+            37702,
+            14616
+          ]
+        ],
+        "0923": [
+          [
+            2083457,
+            531,
+            803
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            522,
+            197,
+            0
+          ]
+        ],
+        "1116": [
+          [
+            2234073,
+            521,
+            841
+          ],
+          [
+            18127,
+            3084,
+            730
+          ],
+          [
+            3584,
+            37275,
+            14616
+          ]
+        ],
+        "2428": [
+          [
+            2104559,
+            1374,
+            1924
+          ],
+          [
+            1819,
+            527,
+            0
+          ],
+          [
+            2015,
+            427,
+            0
+          ]
+        ]
+      },
+      "historical_matrices": {
+        "ALL_VAL": [
+          [
+            6422089,
+            2426,
+            3568
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            6121,
+            37899,
+            14616
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4338632,
+            1895,
+            2765
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            5599,
+            37702,
+            14616
+          ]
+        ],
+        "0923": [
+          [
+            2083457,
+            531,
+            803
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            522,
+            197,
+            0
+          ]
+        ],
+        "1116": [
+          [
+            2234073,
+            521,
+            841
+          ],
+          [
+            18127,
+            3084,
+            730
+          ],
+          [
+            3584,
+            37275,
+            14616
+          ]
+        ],
+        "2428": [
+          [
+            2104559,
+            1374,
+            1924
+          ],
+          [
+            1819,
+            527,
+            0
+          ],
+          [
+            2015,
+            427,
+            0
+          ]
+        ]
+      }
+    },
+    "43/S2": {
+      "seed": 43,
+      "group": "S2",
+      "status": "PASS",
+      "evidence_level": "archived_bn_and_per_block_loss",
+      "inputs": {
+        "sample_index_sha256": "d3600a05afdfb8b50d4732bd62fe12fec1fe97cb32bdabceec16ee2be34d2102",
+        "supervision_sha256": "96833d5d6eb8f28dae726964774b0e53862e463b0680391d64ee0922296936cb",
+        "centered_xyz_sha256": "a348d84c5577cce438fd9f45df410bf861ecbe1e91c5b96887888f289136a448",
+        "historical_order_sha256": "3698a03509ebecb80fe3f3710fc29ad0e48770372b83cabb74e1fd0cae3d8805"
+      },
+      "current_loss": 0.6014107003926285,
+      "historical_loss": 0.6014107003926285,
+      "loss_delta": 0.0,
+      "historical_state": null,
+      "current_state_sha256": "99a8b3e0969e0d24d9ab2ca4efa560aaf046c57d6fb72c48c3d1bde60b7bd689",
+      "archived_bn_sha256": "4c666a01defbf06d6f3c844f3355159b78acec5e20172b83672d465d5e14f75d",
+      "current_bn_sha256": "4c666a01defbf06d6f3c844f3355159b78acec5e20172b83672d465d5e14f75d",
+      "dynamic_pair_state_and_inputs_exact": true,
+      "loss_exact": true,
+      "confusion_exact": {
+        "ALL_VAL": true,
+        "TOPOLOGY_DEV": true,
+        "0923": true,
+        "1116": true,
+        "2428": true
+      },
+      "full_state_exact": null,
+      "archived_bn_exact": true,
+      "block_loss_exact": true,
+      "current_matrices": {
+        "ALL_VAL": [
+          [
+            6119931,
+            4260,
+            303892
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4927,
+            23277,
+            30432
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4137911,
+            2970,
+            202411
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4208,
+            23277,
+            30432
+          ]
+        ],
+        "0923": [
+          [
+            1982020,
+            1290,
+            101481
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            719,
+            0,
+            0
+          ]
+        ],
+        "1116": [
+          [
+            2128780,
+            1635,
+            105020
+          ],
+          [
+            1761,
+            7717,
+            12463
+          ],
+          [
+            2511,
+            22851,
+            30113
+          ]
+        ],
+        "2428": [
+          [
+            2009131,
+            1335,
+            97391
+          ],
+          [
+            1226,
+            975,
+            145
+          ],
+          [
+            1697,
+            426,
+            319
+          ]
+        ]
+      },
+      "historical_matrices": {
+        "ALL_VAL": [
+          [
+            6119931,
+            4260,
+            303892
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4927,
+            23277,
+            30432
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4137911,
+            2970,
+            202411
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4208,
+            23277,
+            30432
+          ]
+        ],
+        "0923": [
+          [
+            1982020,
+            1290,
+            101481
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            719,
+            0,
+            0
+          ]
+        ],
+        "1116": [
+          [
+            2128780,
+            1635,
+            105020
+          ],
+          [
+            1761,
+            7717,
+            12463
+          ],
+          [
+            2511,
+            22851,
+            30113
+          ]
+        ],
+        "2428": [
+          [
+            2009131,
+            1335,
+            97391
+          ],
+          [
+            1226,
+            975,
+            145
+          ],
+          [
+            1697,
+            426,
+            319
+          ]
+        ]
+      }
+    },
+    "44/S2": {
+      "seed": 44,
+      "group": "S2",
+      "status": "PASS",
+      "evidence_level": "archived_full_state",
+      "inputs": {
+        "sample_index_sha256": "d3600a05afdfb8b50d4732bd62fe12fec1fe97cb32bdabceec16ee2be34d2102",
+        "supervision_sha256": "96833d5d6eb8f28dae726964774b0e53862e463b0680391d64ee0922296936cb",
+        "centered_xyz_sha256": "a348d84c5577cce438fd9f45df410bf861ecbe1e91c5b96887888f289136a448",
+        "historical_order_sha256": "685dfea11474815da3b9b66a85b71328534c7982f4c61e9cab891cecd7b3faed"
+      },
+      "current_loss": 0.5957204168514599,
+      "historical_loss": 0.5957204168514599,
+      "loss_delta": 0.0,
+      "historical_state": {
+        "filename": "best.pt",
+        "model_sha256": "07ed6705d65b8e82d845511a66a692661d43bb11166eae117a1a3edef9ca20b5"
+      },
+      "current_state_sha256": "07ed6705d65b8e82d845511a66a692661d43bb11166eae117a1a3edef9ca20b5",
+      "archived_bn_sha256": "fd80ee3dcfed54608d0165967bd606c2581f421e416b328f432c542a78c35caa",
+      "current_bn_sha256": "fd80ee3dcfed54608d0165967bd606c2581f421e416b328f432c542a78c35caa",
+      "dynamic_pair_state_and_inputs_exact": true,
+      "loss_exact": true,
+      "confusion_exact": {
+        "ALL_VAL": true,
+        "TOPOLOGY_DEV": true,
+        "0923": true,
+        "1116": true,
+        "2428": true
+      },
+      "full_state_exact": true,
+      "archived_bn_exact": true,
+      "block_loss_exact": true,
+      "current_matrices": {
+        "ALL_VAL": [
+          [
+            6377685,
+            13225,
+            37173
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            3179,
+            31665,
+            23792
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4311606,
+            11026,
+            20660
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            2657,
+            31665,
+            23595
+          ]
+        ],
+        "0923": [
+          [
+            2066079,
+            2199,
+            16513
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            522,
+            0,
+            197
+          ]
+        ],
+        "1116": [
+          [
+            2219579,
+            4893,
+            10963
+          ],
+          [
+            8473,
+            10505,
+            2963
+          ],
+          [
+            1141,
+            31508,
+            22826
+          ]
+        ],
+        "2428": [
+          [
+            2092027,
+            6133,
+            9697
+          ],
+          [
+            1436,
+            388,
+            522
+          ],
+          [
+            1516,
+            157,
+            769
+          ]
+        ]
+      },
+      "historical_matrices": {
+        "ALL_VAL": [
+          [
+            6377685,
+            13225,
+            37173
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            3179,
+            31665,
+            23792
+          ]
+        ],
+        "TOPOLOGY_DEV": [
+          [
+            4311606,
+            11026,
+            20660
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            2657,
+            31665,
+            23595
+          ]
+        ],
+        "0923": [
+          [
+            2066079,
+            2199,
+            16513
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            522,
+            0,
+            197
+          ]
+        ],
+        "1116": [
+          [
+            2219579,
+            4893,
+            10963
+          ],
+          [
+            8473,
+            10505,
+            2963
+          ],
+          [
+            1141,
+            31508,
+            22826
+          ]
+        ],
+        "2428": [
+          [
+            2092027,
+            6133,
+            9697
+          ],
+          [
+            1436,
+            388,
+            522
+          ],
+          [
+            1516,
+            157,
+            769
+          ]
+        ]
+      }
+    }
+  }
+}

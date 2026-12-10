@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "stage": "summary_complete",
+  "completed": [
+    {
+      "seed": 42,
+      "group": "S0",
+      "reused": true
+    },
+    {
+      "seed": 43,
+      "group": "S0",
+      "reused": true
+    },
+    {
+      "seed": 44,
+      "group": "S0",
+      "reused": true
+    },
+    {
+      "seed": 42,
+      "group": "S1",
+      "optimizer_steps": 1260,
+      "reused": false
+    },
+    {
+      "seed": 43,
+      "group": "S1",
+      "optimizer_steps": 1260,
+      "reused": false
+    },
+    {
+      "seed": 44,
+      "group": "S1",
+      "optimizer_steps": 1260,
+      "reused": false
+    },
+    {
+      "seed": 42,
+      "group": "S2",
+      "optimizer_steps": 1260,
+      "reused": false
+    },
+    {
+      "seed": 43,
+      "group": "S2",
+      "optimizer_steps": 1260,
+      "reused": false
+    },
+    {
+      "seed": 44,
+      "group": "S2",
+      "optimizer_steps": 1260,
+      "reused": false
+    }
+  ],
+  "new_trainings": 6,
+  "reused_trainings": 3,
+  "elapsed_seconds": 2534.3931450149976,
+  "test_data_used": false,
+  "verified_validation_epochs": 45,
+  "verified_checkpoints": 18,
+  "summary_code_sha256": "84eb2ee0c3fcc16089f43a878590cda2dfb5ea88e941753630a24ff557be3e00"
+}

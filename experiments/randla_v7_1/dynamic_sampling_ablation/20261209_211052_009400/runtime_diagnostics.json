@@ -1,0 +1,41 @@
+{
+  "memory_scope": "cumulative process high-water RSS",
+  "experiments": [
+    {
+      "seed": 42,
+      "group": "S1",
+      "wall_seconds": 433.8697211690014,
+      "process_peak_rss_mib": 2255.3828125
+    },
+    {
+      "seed": 43,
+      "group": "S1",
+      "wall_seconds": 417.8303250569952,
+      "process_peak_rss_mib": 2497.89453125
+    },
+    {
+      "seed": 44,
+      "group": "S1",
+      "wall_seconds": 421.6959453849995,
+      "process_peak_rss_mib": 2500.078125
+    },
+    {
+      "seed": 42,
+      "group": "S2",
+      "wall_seconds": 414.5155257660008,
+      "process_peak_rss_mib": 2500.078125
+    },
+    {
+      "seed": 43,
+      "group": "S2",
+      "wall_seconds": 422.1257388390004,
+      "process_peak_rss_mib": 2500.078125
+    },
+    {
+      "seed": 44,
+      "group": "S2",
+      "wall_seconds": 416.71809576800297,
+      "process_peak_rss_mib": 2500.078125
+    }
+  ]
+}

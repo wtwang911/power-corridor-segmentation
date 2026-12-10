@@ -1,0 +1,13 @@
+{
+  "seeds": [42, 43, 44],
+  "fixed_tag": "randla-v7.0r-multiseed",
+  "center_pool": {"S0": "archived_v6_blocks", "S1": "V7-A", "S2": "V7-B"},
+  "supervision": "V7-B",
+  "center_slots": {"Uniform": 4, "Tower": 4, "Line": 4},
+  "epoch_1": "V6 archived indices and order",
+  "epochs": 5,
+  "blocks_per_scene": 12,
+  "blocks_per_epoch": 252,
+  "last_blocks": 20,
+  "stream_lanes": {"schedule": 0, "uniform": 1, "tower": 2, "line": 3, "tower_fallback": 4, "line_fallback": 5, "point_order_base": 100, "empty_retry_base": 200}
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "plan_files": 147,
+  "audited_epochs": 45,
+  "blocks_audited": 11340,
+  "elapsed_seconds": 57.35822353099866,
+  "process_peak_rss_mib": 815.49609375
+}

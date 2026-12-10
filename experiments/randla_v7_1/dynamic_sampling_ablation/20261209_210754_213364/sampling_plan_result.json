@@ -1,0 +1,5 @@
+{
+  "status": "FAIL",
+  "error": "'scene'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7_1/build_sampling_plan.py\", line 111, in main\n    build(out,data)\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7_1/build_sampling_plan.py\", line 27, in build\n    ctx=check_fixed_baseline()\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7_1/dynamic_sampling.py\", line 57, in check_fixed_baseline\n    fixed_rows={(r[\"scene\"],int(r[\"block\"])):r for r in read_csv(stat.with_name(\"block_statistics.csv\"))}\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7_1/dynamic_sampling.py\", line 57, in <dictcomp>\n    fixed_rows={(r[\"scene\"],int(r[\"block\"])):r for r in read_csv(stat.with_name(\"block_statistics.csv\"))}\n                 ~^^^^^^^^^\nKeyError: 'scene'\n"
+}
