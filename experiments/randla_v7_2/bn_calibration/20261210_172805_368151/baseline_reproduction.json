@@ -1,0 +1,239 @@
+{
+  "status": "PASS",
+  "logical_checks": {
+    "42/S0/best": {
+      "logical_id": "42/S0/best",
+      "state_sha256": "f6d5ff6dcb39c0fb6fa260f4acb98f9519e7651421ca70668605e2cbf97e60fc",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_42/S0/validation_epoch_001.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "f2c1e6a4836673d164b22cb8cf8772e03056eea1e0b97a9f48c732dcf53450b8",
+        "bn_sha256_after": "f2c1e6a4836673d164b22cb8cf8772e03056eea1e0b97a9f48c732dcf53450b8"
+      }
+    },
+    "42/S1/best": {
+      "logical_id": "42/S1/best",
+      "state_sha256": "f6d5ff6dcb39c0fb6fa260f4acb98f9519e7651421ca70668605e2cbf97e60fc",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_42/S1/validation_epoch_001.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "f2c1e6a4836673d164b22cb8cf8772e03056eea1e0b97a9f48c732dcf53450b8",
+        "bn_sha256_after": "f2c1e6a4836673d164b22cb8cf8772e03056eea1e0b97a9f48c732dcf53450b8"
+      }
+    },
+    "42/S2/best": {
+      "logical_id": "42/S2/best",
+      "state_sha256": "f6d5ff6dcb39c0fb6fa260f4acb98f9519e7651421ca70668605e2cbf97e60fc",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_42/S2/validation_epoch_001.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "f2c1e6a4836673d164b22cb8cf8772e03056eea1e0b97a9f48c732dcf53450b8",
+        "bn_sha256_after": "f2c1e6a4836673d164b22cb8cf8772e03056eea1e0b97a9f48c732dcf53450b8"
+      }
+    },
+    "42/S0/last": {
+      "logical_id": "42/S0/last",
+      "state_sha256": "4c86b7a2cfa719f9ae4f611865196b99c54599a277ce40ea51f565506df3d3b7",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_42/S0/validation_epoch_005.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "d30a0350666f70b353451b2c0cd1f8b69854664d7c99eb7bff5aedb5309bc4ac",
+        "bn_sha256_after": "d30a0350666f70b353451b2c0cd1f8b69854664d7c99eb7bff5aedb5309bc4ac"
+      }
+    },
+    "42/S1/last": {
+      "logical_id": "42/S1/last",
+      "state_sha256": "625056369465ccce3b7c4301d66ff6ba9f726b1dfa5f6b6d412eaf0bfcba7993",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_42/S1/validation_epoch_005.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "d46b2cbf94dee5dc94614c0e0f88f295d526e9044c49f893f3772297e64a2946",
+        "bn_sha256_after": "d46b2cbf94dee5dc94614c0e0f88f295d526e9044c49f893f3772297e64a2946"
+      }
+    },
+    "42/S2/last": {
+      "logical_id": "42/S2/last",
+      "state_sha256": "99eb9d7851fdc175d8fa8eda146f45dd2a7b5a56ebe5f907239c916bfd9df5ff",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_42/S2/validation_epoch_005.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "12060d9ddc841edd07381e726867f5968b56f5a059ed4ea79f183a8dd549c57b",
+        "bn_sha256_after": "12060d9ddc841edd07381e726867f5968b56f5a059ed4ea79f183a8dd549c57b"
+      }
+    },
+    "43/S0/best": {
+      "logical_id": "43/S0/best",
+      "state_sha256": "bd44f41b1c88f5efb4ab356077d7552dd505d2a807b8db0bb0f59d904f47ee9e",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_43/S0/validation_epoch_002.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "665d598ac224a9fc8412eacea6b6c54d78cb46f1f7403391228415ab83a5e090",
+        "bn_sha256_after": "665d598ac224a9fc8412eacea6b6c54d78cb46f1f7403391228415ab83a5e090"
+      }
+    },
+    "43/S0/last": {
+      "logical_id": "43/S0/last",
+      "state_sha256": "593ac9e92e485f86c7e1368bca25f37161955ba48409a8824c2640c9fa968e76",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_43/S0/validation_epoch_005.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "ef0284b68ffc7d306da14d0f7df845795350d050086b6aaf0c06af2882bf0413",
+        "bn_sha256_after": "ef0284b68ffc7d306da14d0f7df845795350d050086b6aaf0c06af2882bf0413"
+      }
+    },
+    "43/S1/best": {
+      "logical_id": "43/S1/best",
+      "state_sha256": "99a8b3e0969e0d24d9ab2ca4efa560aaf046c57d6fb72c48c3d1bde60b7bd689",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_43/S1/validation_epoch_001.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "665548f68630f07316ae65a8e3e537e2a1dee82a67371603bb541f2e7188ee32",
+        "bn_sha256_after": "665548f68630f07316ae65a8e3e537e2a1dee82a67371603bb541f2e7188ee32"
+      }
+    },
+    "43/S2/best": {
+      "logical_id": "43/S2/best",
+      "state_sha256": "99a8b3e0969e0d24d9ab2ca4efa560aaf046c57d6fb72c48c3d1bde60b7bd689",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_43/S2/validation_epoch_001.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "665548f68630f07316ae65a8e3e537e2a1dee82a67371603bb541f2e7188ee32",
+        "bn_sha256_after": "665548f68630f07316ae65a8e3e537e2a1dee82a67371603bb541f2e7188ee32"
+      }
+    },
+    "43/S1/last": {
+      "logical_id": "43/S1/last",
+      "state_sha256": "fb03f4226fcfef23ac5ed865e59541f5437ea2fb311889129f7abb8db5b00f61",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_43/S1/validation_epoch_005.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "0d2378d83dd9618968262395fac974921d43d89787b2b94bba33be4f89d459cd",
+        "bn_sha256_after": "0d2378d83dd9618968262395fac974921d43d89787b2b94bba33be4f89d459cd"
+      }
+    },
+    "43/S2/last": {
+      "logical_id": "43/S2/last",
+      "state_sha256": "14f969fdd70d556475c8766fe98cc1817835f0b9159572879ed3ca4a1b122cf1",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_43/S2/validation_epoch_005.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "47418a12895c2aabc99f93d825e364fce54f8aa18aa5da9d6805bc01e5cd0199",
+        "bn_sha256_after": "47418a12895c2aabc99f93d825e364fce54f8aa18aa5da9d6805bc01e5cd0199"
+      }
+    },
+    "44/S0/best": {
+      "logical_id": "44/S0/best",
+      "state_sha256": "07ed6705d65b8e82d845511a66a692661d43bb11166eae117a1a3edef9ca20b5",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_44/S0/validation_epoch_001.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "2c2a70f6c4a71ba71c65bc3d6f2f2405fb9643c060bfbae2d1b539fecf075ac2",
+        "bn_sha256_after": "2c2a70f6c4a71ba71c65bc3d6f2f2405fb9643c060bfbae2d1b539fecf075ac2"
+      }
+    },
+    "44/S1/best": {
+      "logical_id": "44/S1/best",
+      "state_sha256": "07ed6705d65b8e82d845511a66a692661d43bb11166eae117a1a3edef9ca20b5",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_44/S1/validation_epoch_001.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "2c2a70f6c4a71ba71c65bc3d6f2f2405fb9643c060bfbae2d1b539fecf075ac2",
+        "bn_sha256_after": "2c2a70f6c4a71ba71c65bc3d6f2f2405fb9643c060bfbae2d1b539fecf075ac2"
+      }
+    },
+    "44/S2/best": {
+      "logical_id": "44/S2/best",
+      "state_sha256": "07ed6705d65b8e82d845511a66a692661d43bb11166eae117a1a3edef9ca20b5",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_44/S2/validation_epoch_001.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "2c2a70f6c4a71ba71c65bc3d6f2f2405fb9643c060bfbae2d1b539fecf075ac2",
+        "bn_sha256_after": "2c2a70f6c4a71ba71c65bc3d6f2f2405fb9643c060bfbae2d1b539fecf075ac2"
+      }
+    },
+    "44/S0/last": {
+      "logical_id": "44/S0/last",
+      "state_sha256": "df827be4e849b79f4b5c5e5285b0cc901355c44ab29fd21bf733de2f873930e0",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_44/S0/validation_epoch_005.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "8904c0dffbf8bd4d39027df380de42f788377bafa175dc931738571e0fa2a0fd",
+        "bn_sha256_after": "8904c0dffbf8bd4d39027df380de42f788377bafa175dc931738571e0fa2a0fd"
+      }
+    },
+    "44/S1/last": {
+      "logical_id": "44/S1/last",
+      "state_sha256": "05c18c95531756016f40478586f0108af60610b040bb1c1161d235a6838ecab6",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_44/S1/validation_epoch_005.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "4eb9ced0cee3a5067c9ed62b4c8d1c8e5230545a107524d86cb5c73fbadf0e6c",
+        "bn_sha256_after": "4eb9ced0cee3a5067c9ed62b4c8d1c8e5230545a107524d86cb5c73fbadf0e6c"
+      }
+    },
+    "44/S2/last": {
+      "logical_id": "44/S2/last",
+      "state_sha256": "7d26f70790b08be322cc06dc925b324894de6097c763d9c7ebbd84d316941299",
+      "exact": true,
+      "history": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400/seed_44/S2/validation_epoch_005.json",
+      "eval_audit": {
+        "status": "PASS",
+        "model_eval": true,
+        "forward_blocks": 1591,
+        "bn_sha256_before": "3b3e95c8f73f4b3ac00574bfc620cea18ac3903a82b6164dce3ea9aaf11e5b03",
+        "bn_sha256_after": "3b3e95c8f73f4b3ac00574bfc620cea18ac3903a82b6164dce3ea9aaf11e5b03"
+      }
+    }
+  }
+}

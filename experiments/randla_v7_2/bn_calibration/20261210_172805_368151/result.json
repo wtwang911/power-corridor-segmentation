@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "stage": "summary_complete",
+  "original_unique_evaluated": 13,
+  "calibrated_evaluations": 29,
+  "optimizer_steps": 0,
+  "source_checkpoint_files_unchanged": true,
+  "logical_checkpoints": 18,
+  "elapsed_seconds": 1021.0625109040001,
+  "test_data_used": false,
+  "summary_code_sha256": "d6a2fbca5da4ff7b6306204f76649369e42c8b0f2fd00f36f49b02a393833ed3",
+  "logical_parameter_audits": 39,
+  "paired_metric_rows": 3240
+}

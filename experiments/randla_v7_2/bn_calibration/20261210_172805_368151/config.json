@@ -1,0 +1,151 @@
+{
+  "experiment": {
+    "source_tag": "randla-v7.1-dynamic-sampling",
+    "groups": [
+      "S0",
+      "S1",
+      "S2"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "checkpoints": [
+      "best",
+      "last"
+    ],
+    "scopes": [
+      "ALL_VAL",
+      "TOPOLOGY_DEV",
+      "0923",
+      "1116",
+      "2428"
+    ],
+    "methods": [
+      "N0",
+      "N1",
+      "N2"
+    ],
+    "calibration_blocks_per_scene": 12,
+    "morton_selection": "midpoint of each of 12 equal spatial block intervals",
+    "order_test": {
+      "group": "S0",
+      "checkpoint": "last",
+      "method": "N1_reverse"
+    }
+  },
+  "origin": "/home/wwt/projects/power-corridor/experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400",
+  "source_commit": "0e9d3fea74d5ce485aa294ac37e71c4db5bba02e",
+  "calibration_indices": "/home/wwt/projects/power-corridor/data/processed/bn_calibration_v7_2/20261210_172805_368151",
+  "weights_directory": "/home/wwt/projects/power-corridor/experiments/randla_v7_2/bn_calibration/20261210_172805_368151/weights",
+  "source_protocol": {
+    "label_versions": {
+      "V7-A": "data/processed/pseudo_labels_v5_1/from_v5_20261205_201658_560350",
+      "V7-B": "data/processed/pseudo_labels_tasp_v4a/20261209_182616_714975",
+      "V7-C": "data/processed/pseudo_labels_tasp_v4b/20261209_182616_714975"
+    },
+    "tasp4_archive": "experiments/tasp_v4/label_generation/20261209_182616_714975",
+    "v6_reference": "experiments/randla_v6/short_train/E2_20261205_205617_903306/config.json",
+    "sampling_dir": "data/processed/sampling_v6/20261205_204923_312901",
+    "sampling_pilot_config": "experiments/randla_v6/sampling_pilot/20261205_204923_312901/config.json",
+    "split_version": "v1.0",
+    "model": {
+      "num_layers": 4,
+      "d_out": [
+        16,
+        64,
+        128,
+        256
+      ],
+      "num_classes": 3
+    },
+    "mode": "E2",
+    "ignore": 255,
+    "input": "centered XYZ",
+    "precision": "FP32",
+    "points_per_block": 4096,
+    "knn": 16,
+    "batch_size": 1,
+    "epochs": 5,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "class_weights": null,
+    "augmentation": false,
+    "scheduler": null,
+    "dynamic_sampling": false,
+    "seed": 42,
+    "repeatability_steps": 20,
+    "cublas_workspace_config": ":4096:8",
+    "exposure_floor": {
+      "minimum_distinct_fraction": 0.01,
+      "minimum_blocks": 5
+    },
+    "selection": "maximum ALL_VAL Foreground mIoU, earliest epoch on ties",
+    "git_head": "8439c28191266b1fa52d722aaedb8eb69cdae0f2",
+    "command": [
+      "/home/wwt/.venvs/whu-randla/bin/python",
+      "-B",
+      "code/randla_weak_v7/train.py"
+    ],
+    "source_config_sha256": "05e6d7cf17c16aec85acefd94b1bae5d3d4681bb29df2c90bde90e595355cc87",
+    "torch": "2.10.0+cu126",
+    "cuda": "12.6",
+    "upstream_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+    "upstream_remote": "https://github.com/tsunghan-wu/RandLA-Net-pytorch.git",
+    "source_sha256": {
+      "reproducibility_check.py": "10eae199346e1d74cb069165fb667ec8d73fa247e4fac1a730a89bd1d3b54048",
+      "evaluate.py": "acda43be2f997ee1fe6703d01427a80b5f128c1397f082d027a66a395cde6893",
+      "sampling.py": "5215e7f554a33c183293dedb9a052b30de177b73ea831b5461421c46d7912639",
+      "train.py": "a0ad16bb2841a351be13decbc4e671c338a26e67ccaf26ae898c54883bdcee87",
+      "dataset.py": "932f67e7214aa94d63357ff43e6e060692d00a51c43c26a5790879ac3a5db7a7",
+      "compare_results.py": "1cdf7017828525ef129642af7d1985acacecf75c47f2d3e4b52e26f9a85eb432"
+    },
+    "reused_v6_sha256": {
+      "train.py": "a998e0acc4641f673b9cb69761ce7fc77f061d9fc3856c32abb88dddec661f46",
+      "evaluate.py": "bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a",
+      "dataset.py": "03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f",
+      "losses.py": "6307faaba226cf484572217f6aaad8c8b3db016819662e44ded6ab194a361986"
+    },
+    "torch_num_threads": 4,
+    "validation_scenes": [
+      "0923",
+      "1116",
+      "2428"
+    ],
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "tf32": false,
+    "pythonhashseed": "42",
+    "test_data_used": false,
+    "new_provenance": {
+      "tower": 5,
+      "line": 6
+    },
+    "split_manifest_sha256": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+    "sampling_order_sha256": "18bfb97ad68eba0a9e79546e433d6fe8fc3891e25f5d35366ed3f38c21526400",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cudnn_version": 91002,
+    "determinism": {
+      "deterministic_algorithms": true,
+      "warn_only": false
+    }
+  },
+  "implementation_sha256": {
+    "load_checkpoints.py": "c176ea3e79f7320856d73b8d48afb039f40b22d067297565927b251b35d2f626",
+    "run_experiment.py": "2d454c40ab5f91c7eed484a6c93995165155eaaca04e0d36622b2836db691175",
+    "calibrate_batchnorm.py": "9f29d4a90d64f5368b06ccebac9fae44638aa8bc17dbeafab0607fc2aea2aac5",
+    "evaluate_calibration.py": "2d1a1ecefbe34ddcb2d813a704eadb49c6b29cd5eb401506c3d5e0040796b99f",
+    "build_calibration_plan.py": "684c5897571c5f9c5efbd5d67f2e6e67311ba8847d7415e6f763720421868b86"
+  },
+  "config_sha256": "6faecc039eb51d6b702c33436219ca6b9343b72a1ab7a7a549186bb08f63523e",
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-B",
+    "code/randla_weak_v7_2/run_experiment.py"
+  ],
+  "optimizer_steps": 0,
+  "test_data_used": false,
+  "n2_morton_seed_rule": "42 + scene ID",
+  "validation_input_cache": "V6 make_inputs CPU tensors by centered XYZ SHA256"
+}

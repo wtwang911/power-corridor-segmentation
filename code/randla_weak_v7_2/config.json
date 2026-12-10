@@ -1,0 +1,11 @@
+{
+  "source_tag": "randla-v7.1-dynamic-sampling",
+  "groups": ["S0", "S1", "S2"],
+  "seeds": [42, 43, 44],
+  "checkpoints": ["best", "last"],
+  "scopes": ["ALL_VAL", "TOPOLOGY_DEV", "0923", "1116", "2428"],
+  "methods": ["N0", "N1", "N2"],
+  "calibration_blocks_per_scene": 12,
+  "morton_selection": "midpoint of each of 12 equal spatial block intervals",
+  "order_test": {"group": "S0", "checkpoint": "last", "method": "N1_reverse"}
+}
