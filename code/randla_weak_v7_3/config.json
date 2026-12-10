@@ -1,0 +1,12 @@
+{
+  "history": "experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400",
+  "calibration": "experiments/randla_v7_2/bn_calibration/20261210_172805_368151",
+  "history_tag": "randla-v7.1-dynamic-sampling",
+  "calibration_tag": "randla-v7.2-bn-calibration",
+  "groups": {"M0": 0.99, "M1": 0.1, "M2": 0.01},
+  "seeds": [42, 43, 44],
+  "epochs": 5,
+  "blocks_per_epoch": 252,
+  "supervision": "V7-B",
+  "validation_scopes": ["ALL_VAL", "TOPOLOGY_DEV", "0923", "1116", "2428"]
+}

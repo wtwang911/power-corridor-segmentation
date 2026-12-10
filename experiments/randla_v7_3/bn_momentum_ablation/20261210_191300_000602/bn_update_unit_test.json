@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "momentum": 0.99,
+      "step": 1,
+      "batch_mean": 4.0,
+      "batch_unbiased_variance": 6.666666666666667,
+      "mean": 3.96,
+      "variance": 6.61,
+      "expected_mean": 3.96,
+      "expected_variance": 6.61
+    },
+    {
+      "momentum": 0.99,
+      "step": 2,
+      "batch_mean": 7.0,
+      "batch_unbiased_variance": 26.666666666666668,
+      "mean": 6.9696,
+      "variance": 26.4661,
+      "expected_mean": 6.9696,
+      "expected_variance": 26.4661
+    },
+    {
+      "momentum": 0.1,
+      "step": 1,
+      "batch_mean": 4.0,
+      "batch_unbiased_variance": 6.666666666666667,
+      "mean": 0.4,
+      "variance": 1.5666666666666669,
+      "expected_mean": 0.4,
+      "expected_variance": 1.5666666666666669
+    },
+    {
+      "momentum": 0.1,
+      "step": 2,
+      "batch_mean": 7.0,
+      "batch_unbiased_variance": 26.666666666666668,
+      "mean": 1.06,
+      "variance": 4.076666666666667,
+      "expected_mean": 1.06,
+      "expected_variance": 4.076666666666667
+    },
+    {
+      "momentum": 0.01,
+      "step": 1,
+      "batch_mean": 4.0,
+      "batch_unbiased_variance": 6.666666666666667,
+      "mean": 0.04,
+      "variance": 1.0566666666666666,
+      "expected_mean": 0.04,
+      "expected_variance": 1.0566666666666666
+    },
+    {
+      "momentum": 0.01,
+      "step": 2,
+      "batch_mean": 7.0,
+      "batch_unbiased_variance": 26.666666666666668,
+      "mean": 0.1096,
+      "variance": 1.3127666666666666,
+      "expected_mean": 0.1096,
+      "expected_variance": 1.3127666666666666
+    }
+  ],
+  "training_outputs_bitwise_equal": true,
+  "dtype": "float64",
+  "old_initial_mean": 0,
+  "old_initial_variance": 1,
+  "torch": "2.10.0+cu126"
+}

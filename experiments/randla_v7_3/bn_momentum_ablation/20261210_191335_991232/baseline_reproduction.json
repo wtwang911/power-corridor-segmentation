@@ -1,0 +1,644 @@
+{
+  "42": {
+    "status": "PASS",
+    "epochs": [
+      {
+        "epoch": 1,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.5322638563220463,
+        "current_loss": 0.5322638563220463,
+        "historical_confusion": [
+          [
+            6422089,
+            2426,
+            3568
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            6121,
+            37899,
+            14616
+          ]
+        ],
+        "current_confusion": [
+          [
+            6422089,
+            2426,
+            3568
+          ],
+          [
+            19946,
+            3611,
+            730
+          ],
+          [
+            6121,
+            37899,
+            14616
+          ]
+        ]
+      },
+      {
+        "epoch": 2,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.3429793655458424,
+        "current_loss": 0.3429793655458424,
+        "historical_confusion": [
+          [
+            5944179,
+            149931,
+            333973
+          ],
+          [
+            4743,
+            12833,
+            6711
+          ],
+          [
+            1112,
+            40567,
+            16957
+          ]
+        ],
+        "current_confusion": [
+          [
+            5944179,
+            149931,
+            333973
+          ],
+          [
+            4743,
+            12833,
+            6711
+          ],
+          [
+            1112,
+            40567,
+            16957
+          ]
+        ]
+      },
+      {
+        "epoch": 3,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.30873610593733336,
+        "current_loss": 0.30873610593733336,
+        "historical_confusion": [
+          [
+            6297275,
+            30954,
+            99854
+          ],
+          [
+            5471,
+            16371,
+            2445
+          ],
+          [
+            1484,
+            41512,
+            15640
+          ]
+        ],
+        "current_confusion": [
+          [
+            6297275,
+            30954,
+            99854
+          ],
+          [
+            5471,
+            16371,
+            2445
+          ],
+          [
+            1484,
+            41512,
+            15640
+          ]
+        ]
+      },
+      {
+        "epoch": 4,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.28474933923118645,
+        "current_loss": 0.28474933923118645,
+        "historical_confusion": [
+          [
+            6228179,
+            16548,
+            183356
+          ],
+          [
+            3749,
+            17644,
+            2894
+          ],
+          [
+            1681,
+            55896,
+            1059
+          ]
+        ],
+        "current_confusion": [
+          [
+            6228179,
+            16548,
+            183356
+          ],
+          [
+            3749,
+            17644,
+            2894
+          ],
+          [
+            1681,
+            55896,
+            1059
+          ]
+        ]
+      },
+      {
+        "epoch": 5,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.25949963695177486,
+        "current_loss": 0.25949963695177486,
+        "historical_confusion": [
+          [
+            5874027,
+            97727,
+            456329
+          ],
+          [
+            3456,
+            19717,
+            1114
+          ],
+          [
+            540,
+            57518,
+            578
+          ]
+        ],
+        "current_confusion": [
+          [
+            5874027,
+            97727,
+            456329
+          ],
+          [
+            3456,
+            19717,
+            1114
+          ],
+          [
+            540,
+            57518,
+            578
+          ]
+        ]
+      }
+    ],
+    "saved_states_exact": {
+      "best": true,
+      "last": true
+    }
+  },
+  "43": {
+    "status": "PASS",
+    "epochs": [
+      {
+        "epoch": 1,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.6014107003926285,
+        "current_loss": 0.6014107003926285,
+        "historical_confusion": [
+          [
+            6119931,
+            4260,
+            303892
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4927,
+            23277,
+            30432
+          ]
+        ],
+        "current_confusion": [
+          [
+            6119931,
+            4260,
+            303892
+          ],
+          [
+            2987,
+            8692,
+            12608
+          ],
+          [
+            4927,
+            23277,
+            30432
+          ]
+        ]
+      },
+      {
+        "epoch": 2,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.3636710239308221,
+        "current_loss": 0.3636710239308221,
+        "historical_confusion": [
+          [
+            6326358,
+            6363,
+            95362
+          ],
+          [
+            7980,
+            14050,
+            2257
+          ],
+          [
+            2821,
+            35771,
+            20044
+          ]
+        ],
+        "current_confusion": [
+          [
+            6326358,
+            6363,
+            95362
+          ],
+          [
+            7980,
+            14050,
+            2257
+          ],
+          [
+            2821,
+            35771,
+            20044
+          ]
+        ]
+      },
+      {
+        "epoch": 3,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.32748036260997493,
+        "current_loss": 0.32748036260997493,
+        "historical_confusion": [
+          [
+            5668923,
+            23704,
+            735456
+          ],
+          [
+            1888,
+            12663,
+            9736
+          ],
+          [
+            2890,
+            44800,
+            10946
+          ]
+        ],
+        "current_confusion": [
+          [
+            5668923,
+            23704,
+            735456
+          ],
+          [
+            1888,
+            12663,
+            9736
+          ],
+          [
+            2890,
+            44800,
+            10946
+          ]
+        ]
+      },
+      {
+        "epoch": 4,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.29763497169765213,
+        "current_loss": 0.29763497169765213,
+        "historical_confusion": [
+          [
+            4979669,
+            279050,
+            1169364
+          ],
+          [
+            430,
+            7213,
+            16644
+          ],
+          [
+            34,
+            20116,
+            38486
+          ]
+        ],
+        "current_confusion": [
+          [
+            4979669,
+            279050,
+            1169364
+          ],
+          [
+            430,
+            7213,
+            16644
+          ],
+          [
+            34,
+            20116,
+            38486
+          ]
+        ]
+      },
+      {
+        "epoch": 5,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.28221775381456293,
+        "current_loss": 0.28221775381456293,
+        "historical_confusion": [
+          [
+            4042314,
+            406950,
+            1978819
+          ],
+          [
+            286,
+            17652,
+            6349
+          ],
+          [
+            7,
+            55213,
+            3416
+          ]
+        ],
+        "current_confusion": [
+          [
+            4042314,
+            406950,
+            1978819
+          ],
+          [
+            286,
+            17652,
+            6349
+          ],
+          [
+            7,
+            55213,
+            3416
+          ]
+        ]
+      }
+    ],
+    "saved_states_exact": {
+      "best": true,
+      "last": true
+    }
+  },
+  "44": {
+    "status": "PASS",
+    "epochs": [
+      {
+        "epoch": 1,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.5957204168514599,
+        "current_loss": 0.5957204168514599,
+        "historical_confusion": [
+          [
+            6377685,
+            13225,
+            37173
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            3179,
+            31665,
+            23792
+          ]
+        ],
+        "current_confusion": [
+          [
+            6377685,
+            13225,
+            37173
+          ],
+          [
+            9909,
+            10893,
+            3485
+          ],
+          [
+            3179,
+            31665,
+            23792
+          ]
+        ]
+      },
+      {
+        "epoch": 2,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.34730174702902633,
+        "current_loss": 0.34730174702902633,
+        "historical_confusion": [
+          [
+            2794363,
+            998835,
+            2634885
+          ],
+          [
+            75,
+            593,
+            23619
+          ],
+          [
+            3,
+            6793,
+            51840
+          ]
+        ],
+        "current_confusion": [
+          [
+            2794363,
+            998835,
+            2634885
+          ],
+          [
+            75,
+            593,
+            23619
+          ],
+          [
+            3,
+            6793,
+            51840
+          ]
+        ]
+      },
+      {
+        "epoch": 3,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.3086461222301873,
+        "current_loss": 0.3086461222301873,
+        "historical_confusion": [
+          [
+            5122810,
+            503070,
+            802203
+          ],
+          [
+            436,
+            20246,
+            3605
+          ],
+          [
+            805,
+            48805,
+            9026
+          ]
+        ],
+        "current_confusion": [
+          [
+            5122810,
+            503070,
+            802203
+          ],
+          [
+            436,
+            20246,
+            3605
+          ],
+          [
+            805,
+            48805,
+            9026
+          ]
+        ]
+      },
+      {
+        "epoch": 4,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.28428397865759003,
+        "current_loss": 0.28428397865759003,
+        "historical_confusion": [
+          [
+            4966654,
+            49134,
+            1412295
+          ],
+          [
+            254,
+            17257,
+            6776
+          ],
+          [
+            831,
+            27874,
+            29931
+          ]
+        ],
+        "current_confusion": [
+          [
+            4966654,
+            49134,
+            1412295
+          ],
+          [
+            254,
+            17257,
+            6776
+          ],
+          [
+            831,
+            27874,
+            29931
+          ]
+        ]
+      },
+      {
+        "epoch": 5,
+        "loss_exact": true,
+        "whole_metrics_exact": true,
+        "history_loss": 0.27452018360296887,
+        "current_loss": 0.27452018360296887,
+        "historical_confusion": [
+          [
+            5838624,
+            80115,
+            509344
+          ],
+          [
+            703,
+            16602,
+            6982
+          ],
+          [
+            814,
+            48501,
+            9321
+          ]
+        ],
+        "current_confusion": [
+          [
+            5838624,
+            80115,
+            509344
+          ],
+          [
+            703,
+            16602,
+            6982
+          ],
+          [
+            814,
+            48501,
+            9321
+          ]
+        ]
+      }
+    ],
+    "saved_states_exact": {
+      "best": true,
+      "last": true
+    }
+  }
+}

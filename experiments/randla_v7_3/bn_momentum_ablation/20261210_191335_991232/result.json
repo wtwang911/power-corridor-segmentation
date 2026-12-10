@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "stage": "summary_complete",
+  "trainings": 9,
+  "calibrations": 15,
+  "elapsed_seconds": 2755.904772998,
+  "test_data_used": false,
+  "checkpoints_verified": 63,
+  "optimizer_updates_per_run": 1260,
+  "training_steps_total": 11340,
+  "summary_code_sha256": "d8c7d8da91eaf5e1f610305f25cb2c6afb78c7efacede91f308b45e6cb19e40d"
+}

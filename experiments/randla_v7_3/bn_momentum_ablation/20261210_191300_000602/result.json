@@ -1,0 +1,8 @@
+{
+  "status": "FAIL",
+  "stage": "42/M0",
+  "trainings": 0,
+  "calibrations": 0,
+  "error": "'M0'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7_3/train_momentum_ablation.py\", line 273, in main\n    run(out,progress)\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7_3/train_momentum_ablation.py\", line 245, in run\n    traces[group]=train_group(out,Network,c,seed,group,blocks,orders,validation,exposure[CFG[\"supervision\"]],\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7_3/train_momentum_ablation.py\", line 171, in train_group\n    original.train_one(folder.parent,group,cfg,model,opt,blocks,orders,None,exposure)\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7/train.py\", line 120, in train_one\n    losses.append(training_step(model, optimizer, blocks[j], version)[\"loss\"])\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7_3/train_momentum_ablation.py\", line 132, in step\n    rec=raw_step(net,opt,block,version)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v7/train.py\", line 56, in training_step\n    data = block[\"labels_by_version\"][version]\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^\nKeyError: 'M0'\n"
+}

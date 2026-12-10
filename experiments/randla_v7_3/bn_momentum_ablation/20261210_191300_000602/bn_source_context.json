@@ -1,0 +1,27 @@
+{
+  "torch_version": "2.10.0+cu126",
+  "pytorch_forward_file": "/home/wwt/.venvs/whu-randla/lib/python3.11/site-packages/torch/nn/modules/batchnorm.py",
+  "pytorch_forward_line": 160,
+  "pytorch_formula": "new = (1 - momentum) * old + momentum * batch",
+  "tf_reference_file": "experiments/repository_replacement_2026-10-17/reference_sources/helper_tf_util.py",
+  "tf_reference_sha256": "7775cf212c4fc853bfd4cd9292962530342e567ed79158d2f428475d5e1aa620",
+  "tf_literal_lines": [
+    167,
+    246
+  ],
+  "tf_v1_15_formula": "new = momentum * old + (1 - momentum) * batch",
+  "interpretation": "framework coefficients differ; the repository evidence does not establish migration intent",
+  "upstream_scheduler_line": 247,
+  "upstream_setter_line": 238,
+  "trainer_path": [
+    "/home/wwt/projects/power-corridor/code/randla_weak_v7/train.py",
+    "/home/wwt/projects/power-corridor/code/randla_weak_v7_1/train_dynamic.py",
+    "/home/wwt/projects/power-corridor/code/randla_weak_v7_multiseed/run.py",
+    "/home/wwt/projects/power-corridor/code/randla_weak_v6/evaluate.py"
+  ],
+  "external_sources": [
+    "https://docs.pytorch.org/docs/2.10/generated/torch.nn.BatchNorm1d.html",
+    "https://github.com/tensorflow/tensorflow/blob/v1.15.0/tensorflow/python/layers/normalization.py#L28",
+    "https://github.com/tensorflow/tensorflow/blob/v1.15.0/tensorflow/python/keras/layers/normalization.py#L438"
+  ]
+}

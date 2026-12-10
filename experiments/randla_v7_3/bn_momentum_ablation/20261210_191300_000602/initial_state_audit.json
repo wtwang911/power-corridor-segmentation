@@ -1,0 +1,14 @@
+{
+  "42": {
+    "model_sha256": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+    "order_sha256": [
+      "dd6cc55ca9250fdaeb1b557fc94ee972903fc2ea5a72cc40f96db17aa494d095",
+      "6947767f5f8559a4354a2fc7ba9b884f8731bab7bfb5c1515e1e242f7be6e83b",
+      "b3aaf99dae99cae50b722b8c81387f952d20daa86290feb1eef0f874450f4100",
+      "1b3c5bd8ef47bc7764cdbb3d165eaf469abbfca813700546756cdd6b0c5885b2",
+      "cc985754a96acb045d8427a34b4fc21dfc89c4b48661b65f41530dabdf16b112"
+    ],
+    "sample_sha256": "d3600a05afdfb8b50d4732bd62fe12fec1fe97cb32bdabceec16ee2be34d2102",
+    "checked_groups": []
+  }
+}
