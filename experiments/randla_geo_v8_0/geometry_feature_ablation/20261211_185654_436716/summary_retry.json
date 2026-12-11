@@ -1,0 +1,10 @@
+{
+  "failure": {
+    "status": "FAIL",
+    "new_trainings": 6,
+    "reused_trainings": 3,
+    "phase": "G2",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/wwt/projects/power-corridor/code/randla_geo_v8_0/run_v8.py\", line 255, in main\n    summarize(out)\n  File \"/home/wwt/projects/power-corridor/code/randla_geo_v8_0/compare_results_v8.py\", line 76, in summarize\n    assert len(old_g0)==75 and len(old_g2)==len(historical)==15\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "action": "Read all archived RAW scopes from V7.4 per_scene_comparison.csv; retain all completed training and G2 evaluations."
+}

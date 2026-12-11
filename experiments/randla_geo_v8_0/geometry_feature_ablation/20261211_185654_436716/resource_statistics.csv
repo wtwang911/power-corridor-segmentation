@@ -1,0 +1,125 @@
+stage,group,seed,epoch,scene,seconds,allocated_mib,cache_bytes,notes
+train,F0,42,1,ALL,31.727776035000034,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,42,1,ALL,20.525840437000056,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,42,2,ALL,32.232022056000005,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,42,2,ALL,21.12441076899995,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,42,3,ALL,31.45148508200009,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,42,3,ALL,20.43203366399996,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,42,4,ALL,32.78047509700002,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,42,4,ALL,20.46796641500009,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,42,5,ALL,32.57221364199995,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,42,5,ALL,20.119984543999976,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,42,1,ALL,31.54448804200001,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,42,1,ALL,50.179505451999944,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,42,2,ALL,31.08123156299996,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,42,2,ALL,20.84255259100007,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,42,3,ALL,30.23414396299995,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,42,3,ALL,20.64707754599999,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,42,4,ALL,32.007579158,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,42,4,ALL,20.679362017000017,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,42,5,ALL,31.59322033000001,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,42,5,ALL,20.93316715100002,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,42,1,ALL,31.64232584599995,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,42,1,ALL,21.312686713999938,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,42,2,ALL,32.13264644500009,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,42,2,ALL,21.22910488499997,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,42,3,ALL,32.17439880899997,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,42,3,ALL,21.11633774200004,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,42,4,ALL,32.94476930299993,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,42,4,ALL,21.057567914999936,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,42,5,ALL,31.95250549499997,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,42,5,ALL,21.021342330999914,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,43,1,ALL,31.599029659000053,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,43,1,ALL,20.119824677999986,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,43,2,ALL,31.79311175099997,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,43,2,ALL,20.39280345200018,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,43,3,ALL,31.57574071299996,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,43,3,ALL,20.63677933599979,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,43,4,ALL,31.03787884999997,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,43,4,ALL,19.789377579000075,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,43,5,ALL,31.06798766199995,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,43,5,ALL,20.857289590000164,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,43,1,ALL,32.68072670499987,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,43,1,ALL,21.556459558999904,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,43,2,ALL,32.883029865000026,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,43,2,ALL,20.988308318999998,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,43,3,ALL,32.561982962,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,43,3,ALL,21.574717424000028,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,43,4,ALL,31.9683665309999,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,43,4,ALL,21.09492636799996,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,43,5,ALL,31.882861542,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,43,5,ALL,20.913110094999865,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,43,1,ALL,33.01621038999997,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,43,1,ALL,21.328642830999797,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,43,2,ALL,33.18237919099988,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,43,2,ALL,21.7334256260001,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,43,3,ALL,33.169599283000025,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,43,3,ALL,21.59777797300012,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,43,4,ALL,32.35688929999992,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,43,4,ALL,22.160274940000136,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,43,5,ALL,33.62838187500006,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,43,5,ALL,21.817694139999958,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,44,1,ALL,28.914545178000026,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,44,1,ALL,18.992730248000044,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,44,2,ALL,29.072473372999866,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,44,2,ALL,18.534793837000052,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,44,3,ALL,31.78455178100012,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,44,3,ALL,20.209055929999977,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,44,4,ALL,30.71147732999998,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,44,4,ALL,20.186043034999784,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F0,44,5,ALL,31.256656058000317,398.4169921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F0,44,5,ALL,19.383623559999705,300.16748046875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,44,1,ALL,33.537854785000036,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,44,1,ALL,21.859262171999944,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,44,2,ALL,32.99718059199995,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,44,2,ALL,21.565466199000184,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,44,3,ALL,32.60343167399992,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,44,3,ALL,20.747057065000035,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,44,4,ALL,32.906663880999986,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,44,4,ALL,21.07856598499984,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F1,44,5,ALL,33.26628603200015,516.5419921875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F1,44,5,ALL,20.820783922000146,418.43310546875,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,44,1,ALL,33.47168813300004,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,44,1,ALL,23.220006490000287,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,44,2,ALL,33.822459812000034,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,44,2,ALL,21.812218400999882,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,44,3,ALL,35.091682739000134,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,44,3,ALL,20.926651859999765,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,44,4,ALL,31.673231408999982,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,44,4,ALL,20.028000493000036,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+train,F2,44,5,ALL,32.573650455000006,516.54345703125,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+G0,F2,44,5,ALL,20.52142759399976,418.62255859375,,reported by V7 train_one; G0 caches XYZ graphs on CPU
+geometry,shared,,,0040,1.4262803940000026,,3168082,full-scene KDTree and 41629 geometry queries
+geometry,shared,,,0050,1.3699474740000142,,2936434,full-scene KDTree and 38581 geometry queries
+geometry,shared,,,0070,1.5555799989999741,,2877458,full-scene KDTree and 37805 geometry queries
+geometry,shared,,,1109,1.3482724049999888,,3399426,full-scene KDTree and 44673 geometry queries
+geometry,shared,,,1209,1.346028524000019,,3319474,full-scene KDTree and 43621 geometry queries
+geometry,shared,,,1318,1.2034315340000035,,3441986,full-scene KDTree and 45233 geometry queries
+geometry,shared,,,1615,0.818103012999984,,3245602,full-scene KDTree and 42649 geometry queries
+geometry,shared,,,1622,1.5825185950000105,,3178342,full-scene KDTree and 41764 geometry queries
+geometry,shared,,,1917,1.5706828009999754,,2810122,full-scene KDTree and 36919 geometry queries
+geometry,shared,,,2408,1.0583869399999912,,2898130,full-scene KDTree and 38077 geometry queries
+geometry,shared,,,2525,1.2377227559999824,,3357474,full-scene KDTree and 44121 geometry queries
+geometry,shared,,,3024,1.7148482620000323,,3128106,full-scene KDTree and 41103 geometry queries
+geometry,shared,,,3322,1.4184037870000452,,3441758,full-scene KDTree and 45230 geometry queries
+geometry,shared,,,3722,1.513909668999986,,3250922,full-scene KDTree and 42719 geometry queries
+geometry,shared,,,3940,1.0312895369999637,,3446546,full-scene KDTree and 45293 geometry queries
+geometry,shared,,,4032,1.2660050889999752,,3482646,full-scene KDTree and 45768 geometry queries
+geometry,shared,,,4315,0.8744915309999897,,2280326,full-scene KDTree and 29948 geometry queries
+geometry,shared,,,4324,1.6084130460000097,,3612454,full-scene KDTree and 47476 geometry queries
+geometry,shared,,,4933,1.5725386920000233,,3443658,full-scene KDTree and 45255 geometry queries
+geometry,shared,,,5033,1.2677393450000523,,3119290,full-scene KDTree and 40987 geometry queries
+geometry,shared,,,5536,0.9485289230000262,,2154242,full-scene KDTree and 28289 geometry queries
+geometry,shared,,,0923,29.69399151500005,,158516338,full-scene KDTree and 2085685 geometry queries
+geometry,shared,,,1116,33.784852024999964,,175782018,full-scene KDTree and 2312865 geometry queries
+geometry,shared,,,2428,28.598481847000016,,160569402,full-scene KDTree and 2112699 geometry queries
+G2,F1+F2,,5,ALL,334.8749596929997,51.4189453125,,wall time for six models sharing each graph
+G2,F1,42,5,ALL,44.65716766600872,,,"forward and readback, shared graph creation excluded"
+G2,F2,42,5,ALL,39.9018513529918,,,"forward and readback, shared graph creation excluded"
+G2,F1,43,5,ALL,39.377317303010386,,,"forward and readback, shared graph creation excluded"
+G2,F2,43,5,ALL,39.418655798992404,,,"forward and readback, shared graph creation excluded"
+G2,F1,44,5,ALL,39.28618346399844,,,"forward and readback, shared graph creation excluded"
+G2,F2,44,5,ALL,39.64643645898104,,,"forward and readback, shared graph creation excluded"
+G2,F0,42,5,ALL,40.31926748600449,36.50390625,,V7.5 forward and readback; G0/G2 timing modes differ
+G2,F0,43,5,ALL,36.69663696999885,36.50390625,,V7.5 forward and readback; G0/G2 timing modes differ
+G2,F0,44,5,ALL,36.367508656005384,36.50390625,,V7.5 forward and readback; G0/G2 timing modes differ

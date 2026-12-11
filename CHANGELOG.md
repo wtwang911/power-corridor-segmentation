@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-11 · randla-v8.0-geometry-input
+
+- 核验 45 份逐轮权重、24 份几何缓存、45 次 G0 与 9 次 G2 评价。
+- 多尺度在 G2 的 Line IoU 优于单尺度，但相对 XYZ 的末轮整体收益不稳定。[实验报告](experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/summary.md)
+
 ## 2026-12-11 · randla-v7.5-neighborhood-consistency
 
 - 复现三个 E5 RAW 模型的 15 份历史混淆矩阵。G2 使用 3,860 块覆盖整景，Line IoU 提升 61.4678 个百分点。

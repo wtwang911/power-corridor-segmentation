@@ -1,0 +1,42 @@
+{
+  "mean": [
+    [
+      0.27490993458146756,
+      0.3435059338053936
+    ],
+    [
+      0.386505380991444,
+      0.46125950522082637
+    ],
+    [
+      0.519239676332165,
+      0.5980656021972915
+    ]
+  ],
+  "std": [
+    [
+      0.2331463377072193,
+      0.14302033680888143
+    ],
+    [
+      0.31163206710092595,
+      0.183332049763173
+    ],
+    [
+      0.40029034506273076,
+      0.22337985219640485
+    ]
+  ],
+  "fitted_points": 867140,
+  "scales": [
+    16,
+    32,
+    64
+  ],
+  "channels": [
+    "height_range",
+    "neighbor_radius"
+  ],
+  "fitted_split": "train only; unique orig_idx within each S0 scene",
+  "standardization": "log1p(H,R), population training mean/std; L/P/S/V unchanged"
+}

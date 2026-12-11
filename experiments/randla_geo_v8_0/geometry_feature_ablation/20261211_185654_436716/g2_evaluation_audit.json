@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "forward_blocks": 3860,
+  "seconds": 334.8749596929997,
+  "peak_allocated_mib": 51.4189453125,
+  "models": [
+    {
+      "seed": 42,
+      "group": "F1",
+      "state": {
+        "state_sha256": "9346ccb8a350a59b4113ef7c5041f9739630a003fb30e579e6764ae3944a0c84",
+        "params_sha256": "64ffd4ff379ee0235350195d7194ab887d9d66838a33020b46d05953682ecd4f",
+        "bn_sha256": "31a874b7087011c5e9d2ff560b2facc424e48bf62721e69a5c31cc35a3fe52db"
+      },
+      "forward_seconds": 44.65716766600872
+    },
+    {
+      "seed": 42,
+      "group": "F2",
+      "state": {
+        "state_sha256": "9b5f635fb815dedbd7066c253f7616ae5c32eb5c1cf54cf4c45eac348008d006",
+        "params_sha256": "d449897fc2426c15eeecce7a5b75480e026bf5440cffc0f00a6e413764fa1c8f",
+        "bn_sha256": "fb08c4a1f40d068d891b8817e20c10c31ba41c1517e8c9441d1e582bc855c25e"
+      },
+      "forward_seconds": 39.9018513529918
+    },
+    {
+      "seed": 43,
+      "group": "F1",
+      "state": {
+        "state_sha256": "d52b21071c057ce9459b9300b0849a26202f6653742981d9e70eb414b8f114e6",
+        "params_sha256": "40167d3e0f4ceec8939f9b549f5a332e1d694160f42587822dc5123e8e0d3d5a",
+        "bn_sha256": "eb9bd351b5d399610f2e6c25b4d7970a58ea5cc6c7be285315c0f26e4e5e8a79"
+      },
+      "forward_seconds": 39.377317303010386
+    },
+    {
+      "seed": 43,
+      "group": "F2",
+      "state": {
+        "state_sha256": "5e6657d564ce64b38b12046068ee5cfaa6b7615760ef7fb16cf93bca3c09a0e7",
+        "params_sha256": "6defebfe61dbd780b0d5e8790502eaf4cb829423b2919d470234356a14595490",
+        "bn_sha256": "7456f0de4ee1d34b20f6571dd794a3a367ee8ef70e2704489da8b84c12e7f12b"
+      },
+      "forward_seconds": 39.418655798992404
+    },
+    {
+      "seed": 44,
+      "group": "F1",
+      "state": {
+        "state_sha256": "f0be3661c4a36506c2ddcb6e51ffd319cd6f728942504e6fe21606d8719ca0f4",
+        "params_sha256": "3f3279d1e560d34742ddf00778374e07b271437e38e93174d00c3b6b4159875f",
+        "bn_sha256": "a9e99acf55744ecb672eeeb52b841d3152e9fe47b72bb9a383406fb37149e467"
+      },
+      "forward_seconds": 39.28618346399844
+    },
+    {
+      "seed": 44,
+      "group": "F2",
+      "state": {
+        "state_sha256": "68f8434cf2a10895e075be2d1ee219e4f72c065dcbcaef45af3c69580431e769",
+        "params_sha256": "c7154f05a9666cadf060b77ac376917206d4c08bca2dd4a8604fe44a33a0777c",
+        "bn_sha256": "a1ad66d01d60b08ee7765d71219172943f924e90e9f862624f76825fd8d98ba4"
+      },
+      "forward_seconds": 39.64643645898104
+    }
+  ]
+}

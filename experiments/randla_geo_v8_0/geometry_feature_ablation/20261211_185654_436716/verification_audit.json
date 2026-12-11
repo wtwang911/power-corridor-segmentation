@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checkpoints_sha_verified": 45,
+  "geometry_cache_sha_verified": 24,
+  "compared_scoped_confusions": 270,
+  "verified_pair_deltas": 4801,
+  "validation_protocol_runs": 54
+}

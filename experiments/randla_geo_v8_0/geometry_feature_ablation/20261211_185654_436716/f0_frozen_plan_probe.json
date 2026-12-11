@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "seed": 42,
+  "records": [
+    {
+      "method": "G0",
+      "scene": "0923",
+      "three_blocks": true,
+      "compared_points": 9013,
+      "exact": true
+    },
+    {
+      "method": "G0",
+      "scene": "1116",
+      "three_blocks": true,
+      "compared_points": 10913,
+      "exact": true
+    },
+    {
+      "method": "G0",
+      "scene": "2428",
+      "three_blocks": true,
+      "compared_points": 11451,
+      "exact": true
+    },
+    {
+      "method": "G2",
+      "scene": "0923",
+      "three_blocks": true,
+      "compared_points": 5732,
+      "exact": true
+    },
+    {
+      "method": "G2",
+      "scene": "1116",
+      "three_blocks": true,
+      "compared_points": 3724,
+      "exact": true
+    },
+    {
+      "method": "G2",
+      "scene": "2428",
+      "three_blocks": true,
+      "compared_points": 6256,
+      "exact": true
+    }
+  ],
+  "model_sha256": "a59d4bc8a7977396dcebcfecd28cdf1c0a9e9a9e16b5c0f77fdc6bda2fa3cd2a"
+}

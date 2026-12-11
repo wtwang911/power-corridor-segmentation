@@ -1,0 +1,12 @@
+{
+  "diagnosis": "experiments/randla_v7_5/neighborhood_consistency/20261210_214837_973136",
+  "diagnosis_tag": "randla-v7.5-neighborhood-consistency",
+  "baseline_tag": "randla-v7.4-stable-bn-label-ablation",
+  "seeds": [42, 43, 44],
+  "scales": [16, 32, 64],
+  "query_batch_size": 4096,
+  "knn_workers": 8,
+  "channels": {"F0": 3, "F1": 9, "F2": 21},
+  "supervision": "V7-B",
+  "bn_momentum": 0.01
+}

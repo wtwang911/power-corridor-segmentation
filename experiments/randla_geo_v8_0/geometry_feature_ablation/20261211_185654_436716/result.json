@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "run_id": "20261211_185654_436716",
+  "new_trainings": 6,
+  "reused_trainings": 3,
+  "optimizer_steps_per_training": 1260,
+  "g0_epoch_evaluations": 45,
+  "g2_epoch5_evaluations": 9,
+  "weight_records": 45,
+  "normalization_sha256": "2e87f5c22393f2da4fbe65b305eac524ff784b53659a9a98c3a223176a133384",
+  "test_data_used": false,
+  "code_sha256": {
+    "README.md": "6d32ead1a52e7cb3479025c5d47ba0aadccfd269ca21850098c9d8b4c0795d41",
+    "compare_results_v8.py": "86346002cdba34706fb8b1c3af8f271731846cf85fd3f7b831f0fb5cb923f292",
+    "config.json": "e77cee15b930aee7b576504577dace309323b975db72145c6802d833fbc25e5e",
+    "evaluate_v8.py": "f9d1ef218d9cbcabd1eefa33bf41f4e391ca941f27d8cd7914cdc7806bfa64f0",
+    "extract_full_context_geometry.py": "207eca2732d39aae5f4f8a8b38fdc5ad06b25091684356b8bc208532a988eeaa",
+    "feature_cache.py": "01f1fe472b9f5c6ddc962466d10b771285f406d43ea277b5d33955eb03035956",
+    "model_adapter.py": "76f5a175177cc7524cb958643218d43a3484abfeed1551154d11893fa79f2e28",
+    "run_v8.py": "0bcf9485d7c704aca68a1c745f315c4b157398dd946d804b9bac22109534ff2e",
+    "runtime.py": "88b58caeb144416190a09c5761d384b3bd68d25dfb8c0bc853cc975e983b6bac"
+  },
+  "report": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/summary.md"
+}
