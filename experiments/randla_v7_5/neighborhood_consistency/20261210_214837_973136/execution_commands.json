@@ -1,0 +1,21 @@
+{
+  "cwd": "/home/wwt/projects/power-corridor",
+  "environment": {
+    "PYTHONHASHSEED": "42"
+  },
+  "commands": [
+    [
+      "/home/wwt/.venvs/whu-randla/bin/python",
+      "-Bu",
+      "code/randla_weak_v7_5/run_experiment.py",
+      "--g0-only"
+    ],
+    [
+      "/home/wwt/.venvs/whu-randla/bin/python",
+      "-Bu",
+      "code/randla_weak_v7_5/run_experiment.py",
+      "--resume",
+      "20261210_214837_973136"
+    ]
+  ]
+}

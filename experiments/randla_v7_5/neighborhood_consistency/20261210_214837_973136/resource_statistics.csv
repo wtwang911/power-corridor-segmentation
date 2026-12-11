@@ -1,0 +1,56 @@
+scope,method,scene,seed,blocks,seconds,forward_seconds,cuda_peak_allocated_mib,cuda_peak_reserved_mib,host_rss_mib,process_peak_rss_mib,timing_note
+full_scene,G0,0923,42,510,14.696661675999962,14.696661675999962,36.55078125,64.0,1805.99609375,1868.47265625,legacy full pipeline; CPU graph cache shared by seeds
+full_scene,G0,0923,43,510,6.089879500000052,6.089879500000052,36.55078125,64.0,1869.6484375,1869.6484375,legacy full pipeline; CPU graph cache shared by seeds
+full_scene,G0,0923,44,510,6.34945226100001,6.34945226100001,36.55078125,64.0,1806.05078125,1868.4921875,legacy full pipeline; CPU graph cache shared by seeds
+full_scene,G0,1116,42,565,16.119441752000057,16.119441752000057,36.55078125,64.0,1917.0703125,1917.0703125,legacy full pipeline; CPU graph cache shared by seeds
+full_scene,G0,1116,43,565,6.974069955999994,6.974069955999994,36.55078125,64.0,1917.09375,1917.09375,legacy full pipeline; CPU graph cache shared by seeds
+full_scene,G0,1116,44,565,6.818081229000086,6.818081229000086,36.55078125,64.0,1917.10546875,1917.10546875,legacy full pipeline; CPU graph cache shared by seeds
+full_scene,G0,2428,42,516,13.830278280000016,13.830278280000016,36.55078125,64.0,1916.30859375,1916.30859375,legacy full pipeline; CPU graph cache shared by seeds
+full_scene,G0,2428,43,516,6.109522123000033,6.109522123000033,36.55078125,64.0,1916.33203125,1916.33203125,legacy full pipeline; CPU graph cache shared by seeds
+full_scene,G0,2428,44,516,6.291813137999952,6.291813137999952,36.55078125,64.0,1916.33203125,1916.33203125,legacy full pipeline; CPU graph cache shared by seeds
+full_scene,G1,0923,42,510,23.155514729999936,5.730527895000591,36.50390625,64.0,1360.2890625,1409.43359375,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G1,0923,43,510,23.155514729999936,4.688058653999519,36.50390625,64.0,1360.2890625,1425.30859375,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G1,0923,44,510,23.155514729999936,4.899474366999357,36.50390625,64.0,1360.2890625,1425.30859375,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G2,0923,42,96,4.395748301000026,0.9657119329993975,36.50390625,64.0,1343.97265625,1425.30859375,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G2,0923,43,96,4.395748301000026,0.9310818060000656,36.50390625,64.0,1343.97265625,1425.30859375,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G2,0923,44,96,4.395748301000026,0.9820791199996393,36.50390625,64.0,1343.97265625,1425.30859375,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G3,0923,42,96,4.285084553000047,0.9252232230004438,36.50390625,64.0,1407.48828125,1425.30859375,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G3,0923,43,96,4.285084553000047,0.8634041549994436,36.50390625,64.0,1407.48828125,1425.30859375,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G3,0923,44,96,4.285084553000047,0.976813269999866,36.50390625,64.0,1407.48828125,1425.30859375,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G1,1116,42,565,25.892550981,5.694693536999239,36.50390625,64.0,1386.9765625,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G1,1116,43,565,25.892550981,5.291423936000683,36.50390625,64.0,1386.9765625,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G1,1116,44,565,25.892550981,5.211176204001504,36.50390625,64.0,1386.9765625,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G2,1116,42,96,4.317791567999961,0.9815183850000722,36.50390625,64.0,1364.890625,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G2,1116,43,96,4.317791567999961,0.8824982740007954,36.50390625,64.0,1364.890625,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G2,1116,44,96,4.317791567999961,0.8418307719994118,36.50390625,64.0,1364.890625,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G3,1116,42,96,4.420175997000001,0.9315508819997831,36.50390625,64.0,1439.32421875,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G3,1116,43,96,4.420175997000001,0.921838550999496,36.50390625,64.0,1439.32421875,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G3,1116,44,96,4.420175997000001,0.92146851000075,36.50390625,64.0,1439.32421875,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G1,2428,42,516,23.275712512999917,5.42372368899953,36.50390625,64.0,1423.9609375,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G1,2428,43,516,23.275712512999917,4.961918786999149,36.50390625,64.0,1423.9609375,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G1,2428,44,516,23.275712512999917,4.968248191000157,36.50390625,64.0,1423.9609375,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G2,2428,42,96,4.2581771730000355,0.9592436750006073,36.50390625,64.0,1350.46875,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G2,2428,43,96,4.2581771730000355,0.8472238499999776,36.50390625,64.0,1350.46875,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G2,2428,44,96,4.2581771730000355,0.9070755010002358,36.50390625,64.0,1350.46875,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G3,2428,42,96,4.4176911260000225,1.0058553209994443,36.50390625,64.0,1418.125,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G3,2428,43,96,4.4176911260000225,0.9829591480006457,36.50390625,64.0,1418.125,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+matched_subset,G3,2428,44,96,4.4176911260000225,0.9260048919996962,36.50390625,64.0,1418.125,1441.4140625,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G2,0923,42,1193,54.38421082399998,12.426254779002647,36.50390625,64.0,1419.71484375,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G2,0923,43,1193,54.38421082399998,11.382764236999606,36.50390625,64.0,1419.71484375,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G2,0923,44,1193,54.38421082399998,11.40652057600505,36.50390625,64.0,1419.71484375,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G3,0923,42,1193,53.30991272999995,12.046565549002253,36.50390625,64.0,1491.1953125,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G3,0923,43,1193,53.30991272999995,11.186951529999305,36.50390625,64.0,1491.1953125,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G3,0923,44,1193,53.30991272999995,11.069994246995066,36.50390625,64.0,1491.1953125,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G2,1116,42,1441,66.63026405400001,14.757968641999014,36.50390625,64.0,1447.04296875,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G2,1116,43,1441,66.63026405400001,13.620522363999271,36.50390625,64.0,1447.04296875,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G2,1116,44,1441,66.63026405400001,13.589188015004083,36.50390625,64.0,1447.04296875,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G3,1116,42,1441,67.35767829299994,15.161457449994941,36.50390625,64.0,1528.53125,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G3,1116,43,1441,67.35767829299994,13.845820188998687,36.50390625,64.0,1528.53125,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G3,1116,44,1441,67.35767829299994,13.448903980006662,36.50390625,64.0,1528.53125,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G2,2428,42,1226,56.05741613800001,13.13504406500283,36.50390625,64.0,1470.41796875,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G2,2428,43,1226,56.05741613800001,11.693350368999972,36.50390625,64.0,1470.41796875,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G2,2428,44,1226,56.05741613800001,11.37180006499625,36.50390625,64.0,1470.41796875,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G3,2428,42,1226,56.25956354799996,12.93605385999399,36.50390625,64.0,1494.59765625,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G3,2428,43,1226,56.25956354799996,11.687191464002353,36.50390625,64.0,1494.59765625,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+full_scene,G3,2428,44,1226,56.25956354799996,11.686436651998292,36.50390625,64.0,1494.59765625,1760.3046875,seconds is shared across three seeds; forward_seconds is per seed
+analysis,neighborhood_stats,ALL,,1843,93.05392612600008,,,,1653.91015625,2122.98828125,CPU geometry and stratification wall clock; process peak includes earlier inference

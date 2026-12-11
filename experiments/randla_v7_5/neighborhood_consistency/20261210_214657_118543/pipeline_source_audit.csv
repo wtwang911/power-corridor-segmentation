@@ -1,0 +1,26 @@
+item,file,line,fragment,behavior,sha256
+训练坐标,code/randla_weak_v7/dataset.py,47,"xyz = f[""coords""][:]",原始 H5 坐标从冻结训练文件读取,932f67e7214aa94d63357ff43e6e060692d00a51c43c26a5790879ac3a5db7a7
+训练旧采样,code/randla_weak_v6/dataset.py,154,rows = tree.query(,每个中心从完整场景 cKDTree 查询 4096 个近邻,03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f
+训练场景树,code/randla_weak_v6/sampling.py,294,"tree = cKDTree(scene[""xyz""])",每个训练场景建立一棵完整空间索引,6a0b68441b0788f7aca62d128e333207b165255a3d4b812cb6ba94ec1b73764f
+训练旧点序,code/randla_weak_v6/dataset.py,159,rows = rows[rng.permutation(N_POINTS)],近邻列表以采样 RNG 置换，S0 保存置换后的原始点索引,03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f
+训练 S0 块,code/randla_weak_v7/sampling.py,71,"rows = f[""orig_idx""]",逐块使用冻结索引，训练时不重新筛点,5215e7f554a33c183293dedb9a052b30de177b73ea831b5461421c46d7912639
+训练中心化,code/randla_weak_v7/sampling.py,109,xyz=np.ascontiguousarray((coords - coords.mean(0)).astype(np.float32))),保留块内原序，以块的 XYZ 均值中心化后转 float32,5215e7f554a33c183293dedb9a052b30de177b73ea831b5461421c46d7912639
+验证 Morton,code/randla_weak_v6/evaluate.py,21,"q = np.clip((xy - lo) / span * 65535, 0, 65535).astype(np.uint64)",场景 XY 归一化到 16 位后按 Morton 位交织，不使用 Z,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+验证稳定 Morton 顺序,code/randla_weak_v6/evaluate.py,26,"order = np.argsort(keys, kind='stable')",Morton 同键继续保持原始行顺序,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+验证原始坐标,code/randla_weak_v6/evaluate.py,52,xyz = raw['coords'][:],原接口读取原始 H5 并检查精标坐标和顺序,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+验证不相交评分集合,code/randla_weak_v6/evaluate.py,30,target = order[start:start + N_POINTS],Morton 连续 4096 行作为输入，边界由分块产生,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+验证尾块补点,code/randla_weak_v6/evaluate.py,33,"[target, order[start - (N_POINTS - count):start]])",从紧邻前序 Morton 段补点，仅为输入上下文,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+验证置换与掩膜,code/randla_weak_v6/evaluate.py,35,perm = rng.permutation(N_POINTS),场景种子 42+场景号，输入与有效掩膜同步随机置换,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+验证中心化,code/randla_weak_v6/evaluate.py,96,centered = np.ascontiguousarray((points - points.mean(0)).astype(np.float32)),含尾块补点，按实际 XYZ 均值中心化后转 float32,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+训练模型输入,code/randla_weak_v7/train.py,57,"inputs = make_inputs(block[""xyz""], ""cuda"")",训练和验证共用四层输入构造,a0ad16bb2841a351be13decbc4e671c338a26e67ccaf26ae898c54883bdcee87
+块内 KNN,code/randla_weak_v6/dataset.py,221,tree = cKDTree(current),每层只在当前块的剩余点中查询 K16,03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f
+前缀下采样,code/randla_weak_v6/dataset.py,229,sub_points = current[:next_n],按输入前缀 4096→1024→256→64→16，顺序决定保留点,03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f
+池化邻域,code/randla_weak_v6/dataset.py,231,pool = neighbors[:next_n],池化索引由保留前缀对应的邻域产生,03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f
+上采样最近邻,code/randla_weak_v6/dataset.py,235,interp = sub_tree.query(,每个当前层点对下采样点查询最近邻,03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f
+编码器池化,code/randla_net_baseline/upstream/network/RandLANet.py,93,"pool_features = pool_features.max(dim=3, keepdim=True)[0]  # batch*channel*npoints*1",按既定索引 gather 后逐邻域最大池化，前向不再次抽样,3599819fff631aa85967f9a24699ef3a3e354aa3d03a21fd7381ab2005dee114
+解码器索引,code/randla_net_baseline/upstream/network/RandLANet.py,107,"interpolated_features = torch.gather(feature, 2, interp_idx.unsqueeze(1).repeat(1, feature.shape[1], 1))",解码器使用预建最近邻索引逐点 gather,3599819fff631aa85967f9a24699ef3a3e354aa3d03a21fd7381ab2005dee114
+Dropout,code/randla_net_baseline/upstream/network/RandLANet.py,37,self.dropout = nn.Dropout(0.5),模型含 Dropout；推理模式关闭,3599819fff631aa85967f9a24699ef3a3e354aa3d03a21fd7381ab2005dee114
+原始 eval,code/randla_weak_v6/evaluate.py,87,model.eval(),BN 使用保存统计且 Dropout 关闭，同阶段进入 inference_mode,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+验证回写,code/randla_weak_v6/evaluate.py,100,idx = rows[mask],按原始行号和有效掩膜计分，每个原始点一次,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+验证 Ignore,code/randla_weak_v6/evaluate.py,64,valid = truth != 255,评分前排除 Ignore，候选推理集仍保留原点,bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a
+历史外层验证保护,code/randla_weak_v7_2/evaluate_calibration.py,44,assert before==after and count==self.expected,V7.3与V7.4外层缓存实际构造的CPU邻域并校验推理前后BN哈希,2d1a1ecefbe34ddcb2d813a704eadb49c6b29cd5eb401506c3d5e0040796b99f

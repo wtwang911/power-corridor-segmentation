@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "run": "20261210_214837_973136",
+  "g0_exact_scopes": 15,
+  "epoch": 5,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "matched_gate": {
+    "passed": true,
+    "support": {
+      "tower": 3123,
+      "line": 10340
+    },
+    "support_pass": true,
+    "effects": {
+      "G2": [
+        0.20327541584023512,
+        0.32139344913295476,
+        0.17656741747476407
+      ],
+      "G3": [
+        0.2090466839466772,
+        0.30904905103247604,
+        0.17870482535512205
+      ]
+    },
+    "effect_pass": true,
+    "minimum_abs_delta": 0.01,
+    "minimum_agreeing_seeds": 2
+  },
+  "full_knn": {
+    "status": "PASS",
+    "all_original_points_covered": true,
+    "actual_proposed_blocks": 3860,
+    "max_blocks": 4800,
+    "planning_seconds": 9.369826355999976
+  },
+  "predictions": 54,
+  "data_directory": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136",
+  "optimizer_updates": 0,
+  "test_data_used": false,
+  "code_sha256": {
+    "README.md": "78fdcedcffafb10ebdfa2658179240ae1a8559b2ae2f2e8c35dc6a805d64f538",
+    "analyze_neighborhood_distribution.py": "0aa26a6186b531cdf97aaab1b3479b37ffba344dd8f5b3b9b3664c61288dd983",
+    "audit_train_eval_pipeline.py": "07fb2b2d9cab72fc3d5326ec459279d375533d1b8ec87077ac2293d2e473b746",
+    "build_inference_plan.py": "bc33b1641e7b095b893a9d7c7e70809a443d512f5a70f84eb8e299e45bb5121e",
+    "common.py": "014fffdf885454b59e530a97e71813335cffb4234adcab9c253e448abcea3269",
+    "compare_point_predictions.py": "22c82bab5cf03ef48de14d137f1c3f2f1b90c4a8bf46b11111bcc070926e1cc2",
+    "config.json": "dcd533b848468f19af0ae1b0b094996413fc83e7fbaa6529aa129d90fb265a96",
+    "evaluate_context_ablation.py": "00a1c2354ad3277007393e57c64db8529888bc9ca8374ec2007ef0b4d52b250c",
+    "finish_experiment.py": "5bdc0eaf310548c15abc991717c16a2435e76f878f1af56da9943e427854c5e3",
+    "report_results.py": "cf411e4baaa31bcdef57fb0e8dea08ed3c9af766245308b7de92ff7406a8561b",
+    "run_experiment.py": "c90808ba44ae478a9416bfa32847774500d3d065fe438ffccf9dc29f62596eb3"
+  },
+  "report_path": "/home/wwt/projects/power-corridor/experiments/randla_v7_5/neighborhood_consistency/20261210_214837_973136/summary.md",
+  "resource_records": 55
+}

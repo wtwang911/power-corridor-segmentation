@@ -24,6 +24,7 @@
 | [V7.2 BN 统计校准](experiments/randla_v7_2/bn_calibration/20261210_172805_368151/summary.md) | 原始检查点复现、训练集校准与参数保护 |
 | [V7.3 BN momentum 对照](experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/summary.md) | 三种子逐步参数轨迹、末轮稳定性及固定 N2 |
 | [V7.4 稳定 BN 标签对照](experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/summary.md) | 三种子固定 0.01、N2 诊断与 TASP-4A 基线 |
+| [V7.5 训练与推理邻域一致性](experiments/randla_v7_5/neighborhood_consistency/20261210_214837_973136/summary.md) | 冻结场景 KNN、点序与整景逐点评价 |
 | [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
 
 自 TASP-2B 起，1116 用于主要拓扑结构开发，2428 用于稀疏设施辅助开发。实际点云观察显示 0923 无真实杆塔，只有少量路灯和高度碎片化的导线，适合评价结构缺失及背景干扰。0923 曾参与方法开发，继续按冻结参数评估。报告同时列出三个场景、`TOPOLOGY_DEV`（1116+2428）和 `ALL_VAL`（三个原验证场景）。原冻结数据划分继续沿用。

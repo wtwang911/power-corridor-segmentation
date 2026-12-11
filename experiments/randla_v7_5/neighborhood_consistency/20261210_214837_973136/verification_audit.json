@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "frozen_model_files_verified": 3,
+  "g0_scope_matrices_exact": 15,
+  "plan_and_region_hashes_verified": 12,
+  "point_prediction_hashes_verified": 54,
+  "metric_rows": 120,
+  "regional_comparison_rows": 1320,
+  "unique_point_ownership_verified": true,
+  "transition_net_corrections_match_confusion_diagonals": true
+}

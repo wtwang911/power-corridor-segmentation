@@ -1,0 +1,18 @@
+{
+  "archive_tag": "randla-v7.4-stable-bn-label-ablation",
+  "seeds": [42, 43, 44],
+  "scenes": ["0923", "1116", "2428"],
+  "epoch": 5,
+  "momentum": 0.01,
+  "local_anchors_per_scene": 96,
+  "full_scene_block_cap": 4800,
+  "full_scene_max_multiplier": 3,
+  "local_gate_min_points_per_foreground_class": 100,
+  "local_gate_min_absolute_foreground_miou_change": 0.01,
+  "local_gate_min_agreeing_seeds": 2,
+  "morton_boundary_rows_per_side": 256,
+  "sparse_tower_k16_m": 0.8,
+  "dense_tower_k16_m": 0.35,
+  "knn_workers": 4
+}
+

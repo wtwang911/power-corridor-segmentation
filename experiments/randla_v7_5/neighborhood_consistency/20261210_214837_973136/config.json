@@ -1,0 +1,209 @@
+{
+  "frozen": {
+    "archive_tag": "randla-v7.4-stable-bn-label-ablation",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "scenes": [
+      "0923",
+      "1116",
+      "2428"
+    ],
+    "epoch": 5,
+    "momentum": 0.01,
+    "local_anchors_per_scene": 96,
+    "full_scene_block_cap": 4800,
+    "full_scene_max_multiplier": 3,
+    "local_gate_min_points_per_foreground_class": 100,
+    "local_gate_min_absolute_foreground_miou_change": 0.01,
+    "local_gate_min_agreeing_seeds": 2,
+    "morton_boundary_rows_per_side": 256,
+    "sparse_tower_k16_m": 0.8,
+    "dense_tower_k16_m": 0.35,
+    "knn_workers": 4
+  },
+  "reference": {
+    "archive": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154",
+    "commit": "a02dc849780623ac10c2c85b7ea438a9798ecca4",
+    "protocol": {
+      "label_versions": {
+        "V7-A": "data/processed/pseudo_labels_v5_1/from_v5_20261205_201658_560350",
+        "V7-B": "data/processed/pseudo_labels_tasp_v4a/20261209_182616_714975",
+        "V7-C": "data/processed/pseudo_labels_tasp_v4b/20261209_182616_714975"
+      },
+      "tasp4_archive": "experiments/tasp_v4/label_generation/20261209_182616_714975",
+      "v6_reference": "experiments/randla_v6/short_train/E2_20261205_205617_903306/config.json",
+      "sampling_dir": "data/processed/sampling_v6/20261205_204923_312901",
+      "sampling_pilot_config": "experiments/randla_v6/sampling_pilot/20261205_204923_312901/config.json",
+      "split_version": "v1.0",
+      "model": {
+        "num_layers": 4,
+        "d_out": [
+          16,
+          64,
+          128,
+          256
+        ],
+        "num_classes": 3
+      },
+      "mode": "E2",
+      "ignore": 255,
+      "input": "centered XYZ",
+      "precision": "FP32",
+      "points_per_block": 4096,
+      "knn": 16,
+      "batch_size": 1,
+      "epochs": 5,
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "class_weights": null,
+      "augmentation": false,
+      "scheduler": null,
+      "dynamic_sampling": false,
+      "seed": 42,
+      "repeatability_steps": 20,
+      "cublas_workspace_config": ":4096:8",
+      "exposure_floor": {
+        "minimum_distinct_fraction": 0.01,
+        "minimum_blocks": 5
+      },
+      "selection": "maximum ALL_VAL Foreground mIoU, earliest epoch on ties",
+      "git_head": "8439c28191266b1fa52d722aaedb8eb69cdae0f2",
+      "command": [
+        "/home/wwt/.venvs/whu-randla/bin/python",
+        "-B",
+        "code/randla_weak_v7/train.py"
+      ],
+      "source_config_sha256": "05e6d7cf17c16aec85acefd94b1bae5d3d4681bb29df2c90bde90e595355cc87",
+      "torch": "2.10.0+cu126",
+      "cuda": "12.6",
+      "upstream_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+      "upstream_remote": "https://github.com/tsunghan-wu/RandLA-Net-pytorch.git",
+      "source_sha256": {
+        "reproducibility_check.py": "10eae199346e1d74cb069165fb667ec8d73fa247e4fac1a730a89bd1d3b54048",
+        "evaluate.py": "acda43be2f997ee1fe6703d01427a80b5f128c1397f082d027a66a395cde6893",
+        "sampling.py": "5215e7f554a33c183293dedb9a052b30de177b73ea831b5461421c46d7912639",
+        "train.py": "a0ad16bb2841a351be13decbc4e671c338a26e67ccaf26ae898c54883bdcee87",
+        "dataset.py": "932f67e7214aa94d63357ff43e6e060692d00a51c43c26a5790879ac3a5db7a7",
+        "compare_results.py": "1cdf7017828525ef129642af7d1985acacecf75c47f2d3e4b52e26f9a85eb432"
+      },
+      "reused_v6_sha256": {
+        "train.py": "a998e0acc4641f673b9cb69761ce7fc77f061d9fc3856c32abb88dddec661f46",
+        "evaluate.py": "bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a",
+        "dataset.py": "03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f",
+        "losses.py": "6307faaba226cf484572217f6aaad8c8b3db016819662e44ded6ab194a361986"
+      },
+      "torch_num_threads": 4,
+      "validation_scenes": [
+        "0923",
+        "1116",
+        "2428"
+      ],
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "tf32": false,
+      "pythonhashseed": "42",
+      "test_data_used": false,
+      "new_provenance": {
+        "tower": 5,
+        "line": 6
+      },
+      "split_manifest_sha256": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+      "sampling_order_sha256": "18bfb97ad68eba0a9e79546e433d6fe8fc3891e25f5d35366ed3f38c21526400",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "cudnn_version": 91002,
+      "determinism": {
+        "deterministic_algorithms": true,
+        "warn_only": false
+      }
+    },
+    "weights": {
+      "42": {
+        "seed": "42",
+        "group": "P1",
+        "stage": "RAW",
+        "epoch": "5",
+        "kind": "epoch",
+        "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_005.pt",
+        "sha256": "a59d4bc8a7977396dcebcfecd28cdf1c0a9e9a9e16b5c0f77fdc6bda2fa3cd2a",
+        "reused": "True"
+      },
+      "43": {
+        "seed": "43",
+        "group": "P1",
+        "stage": "RAW",
+        "epoch": "5",
+        "kind": "epoch",
+        "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_005.pt",
+        "sha256": "30b2f803fc2a305b5fc999725c3eac874e2d92ab58c0b951d164af28c42d9523",
+        "reused": "True"
+      },
+      "44": {
+        "seed": "44",
+        "group": "P1",
+        "stage": "RAW",
+        "epoch": "5",
+        "kind": "epoch",
+        "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_005.pt",
+        "sha256": "9ce38d53df521a41013279d6d9fca8250b9a7a8732d952a95007e7be1b974d19",
+        "reused": "True"
+      }
+    },
+    "validation_history": {
+      "42": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/validation_epoch_005.json",
+      "43": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/validation_epoch_005.json",
+      "44": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/validation_epoch_005.json"
+    },
+    "validation_inputs": {
+      "0923": {
+        "raw": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+        "fine": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d"
+      },
+      "1116": {
+        "raw": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+        "fine": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22"
+      },
+      "2428": {
+        "raw": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+        "fine": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74"
+      }
+    }
+  },
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-B",
+    "code/randla_weak_v7_5/run_experiment.py",
+    "--g0-only"
+  ],
+  "git_head": "a02dc849780623ac10c2c85b7ea438a9798ecca4",
+  "indices_and_predictions": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136",
+  "source_sha256": {
+    "analyze_neighborhood_distribution.py": "0aa26a6186b531cdf97aaab1b3479b37ffba344dd8f5b3b9b3664c61288dd983",
+    "audit_train_eval_pipeline.py": "07fb2b2d9cab72fc3d5326ec459279d375533d1b8ec87077ac2293d2e473b746",
+    "build_inference_plan.py": "bc33b1641e7b095b893a9d7c7e70809a443d512f5a70f84eb8e299e45bb5121e",
+    "common.py": "014fffdf885454b59e530a97e71813335cffb4234adcab9c253e448abcea3269",
+    "config.json": "dcd533b848468f19af0ae1b0b094996413fc83e7fbaa6529aa129d90fb265a96",
+    "evaluate_context_ablation.py": "00a1c2354ad3277007393e57c64db8529888bc9ca8374ec2007ef0b4d52b250c",
+    "run_experiment.py": "c90808ba44ae478a9416bfa32847774500d3d065fe438ffccf9dc29f62596eb3"
+  },
+  "g1": "fixed first eligible Morton point as anchor; float64 center in G0 order",
+  "g2": "complete scene KNN input ordered by Morton rank before shared deterministic permutation",
+  "g3": "complete scene KNN input in query order before the same deterministic permutation",
+  "g2_g3_center": "same float64 mean in canonical query order; G0 uses its own input set",
+  "owner": "nearest among containing KNN contexts; lower frozen anchor ordinal on exact ties",
+  "eval_fine_policy": "First score frozen G0 for exact legacy gate. Freeze the entire stage's predictions before its comparisons.",
+  "val_scene_roles": {
+    "ALL_VAL": [
+      "0923",
+      "1116",
+      "2428"
+    ],
+    "TOPOLOGY_DEV": [
+      "1116",
+      "2428"
+    ]
+  },
+  "test_data_used": false
+}

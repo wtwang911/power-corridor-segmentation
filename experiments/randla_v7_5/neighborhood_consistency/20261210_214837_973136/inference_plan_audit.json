@@ -1,0 +1,119 @@
+{
+  "status": "FROZEN",
+  "scenes": {
+    "0923": {
+      "files": {
+        "G0_G1": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_0923_G0_G1.npz",
+          "indices_sha256": "5cf6a2c0c0ff578c66c176e6f015102d9463012e338fd1031f0085ec8f096b3b",
+          "sha256": "f2fa4d7a87f54983410f9d5fa264e4771e7a196d2968c47447a7635a595de226"
+        },
+        "matched_subset": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_0923_matched_subset.npz",
+          "indices_sha256": "2fbbee9d33a9128a80af2a3d05dec2dc8a1e1e43fbf5a792a93b3e5a096468d3",
+          "sha256": "4e050a9a64211b5820d6f8f361f9d5561a91dfc73ed6c9ec7135066db6045c3e"
+        },
+        "full_scene": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_0923_full_scene.npz",
+          "indices_sha256": "170b8ad27dc9bf7b7923438897f3477cb02797388f89d4c417b11d8df71dfa1b",
+          "sha256": "59b472793e2c4e122783920f264007cd4da4a71d8a86ec3e6524d260a628dfd0"
+        }
+      },
+      "raw_points": 2085685,
+      "g0_blocks": 510,
+      "tail_valid": 821,
+      "matched_anchors": 96,
+      "covered": 384958,
+      "planning_seconds": 0.7824499480000213,
+      "full_knn_blocks": 1193,
+      "full_knn_uncovered": 0,
+      "full_knn_plan_seconds": 2.7395152320000307
+    },
+    "1116": {
+      "files": {
+        "G0_G1": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_1116_G0_G1.npz",
+          "indices_sha256": "ac106632ee136120324088a87f1dddb9bc951e07224ae480bc905835a42bfe5f",
+          "sha256": "39830b1a3e7166615bfff6f9412ce324ff8e4f8a72ae3f28c0adebae14e3b95c"
+        },
+        "matched_subset": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_1116_matched_subset.npz",
+          "indices_sha256": "6f1963ede57cda62a0d259c5012e4fa19c7052c6495a908be4a9e34eab52067d",
+          "sha256": "8c90ee52d45f07228b539ce216d28210c3524e81771c7320db60c3407634317b"
+        },
+        "full_scene": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_1116_full_scene.npz",
+          "indices_sha256": "fd01e8ffbe5b5b100858583ffcc716dfe34b3a3552f05c9a6eb6743fec3d6564",
+          "sha256": "b7cc6fbe16b23f4cd86dcc27e22c70b8cc14ef36eebe6f251569f7b0f8d149ff"
+        }
+      },
+      "raw_points": 2312865,
+      "g0_blocks": 565,
+      "tail_valid": 2721,
+      "matched_anchors": 96,
+      "covered": 385920,
+      "planning_seconds": 0.8631041979999736,
+      "full_knn_blocks": 1441,
+      "full_knn_uncovered": 0,
+      "full_knn_plan_seconds": 3.298347057000001
+    },
+    "2428": {
+      "files": {
+        "G0_G1": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_2428_G0_G1.npz",
+          "indices_sha256": "2dd2a26f9d121a5d57a1572fbd0c2e4503426d3f0213ba1071d6cffb156df342",
+          "sha256": "bc2425ff2a8a478625f32a775869e1e8bc4b4b8cb7f1be46d510b6bee9edcfbb"
+        },
+        "matched_subset": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_2428_matched_subset.npz",
+          "indices_sha256": "43fbaf3c4faf245b134728183b7a42cfb47c89eec5f22d274b0192a50648aae6",
+          "sha256": "9e496cb410e2d1a286300cf53f6f4b8405957791db1c942aed1cf7f126cea46a"
+        },
+        "full_scene": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_2428_full_scene.npz",
+          "indices_sha256": "e69ea8d43b88eec1a5dad55ca78a77a8d6e6647cdffb9bf8a7fec46b95cbf376",
+          "sha256": "88091a384eb9ccd7640524fddbdcf6e5125b038e52037b99eac6a14573b93e1c"
+        }
+      },
+      "raw_points": 2112699,
+      "g0_blocks": 516,
+      "tail_valid": 3259,
+      "matched_anchors": 96,
+      "covered": 382869,
+      "planning_seconds": 0.7819790659999626,
+      "full_knn_blocks": 1226,
+      "full_knn_uncovered": 0,
+      "full_knn_plan_seconds": 2.7952953019999995
+    }
+  },
+  "matched_gate": {
+    "passed": true,
+    "support": {
+      "tower": 3123,
+      "line": 10340
+    },
+    "support_pass": true,
+    "effects": {
+      "G2": [
+        0.20327541584023512,
+        0.32139344913295476,
+        0.17656741747476407
+      ],
+      "G3": [
+        0.2090466839466772,
+        0.30904905103247604,
+        0.17870482535512205
+      ]
+    },
+    "effect_pass": true,
+    "minimum_abs_delta": 0.01,
+    "minimum_agreeing_seeds": 2
+  },
+  "full_scene": {
+    "status": "PASS",
+    "all_original_points_covered": true,
+    "actual_proposed_blocks": 3860,
+    "max_blocks": 4800,
+    "planning_seconds": 9.369826355999976
+  }
+}

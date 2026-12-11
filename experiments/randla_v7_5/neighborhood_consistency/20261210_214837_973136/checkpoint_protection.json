@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "models": {
+    "42": {
+      "state_sha256": "a19c3504f803ebe2f6f1f2c78caf8f91618ec429a0232e1cc3ac3daac190c058",
+      "params_sha256": "f2e1e4f5b518b6b4664800a488b77ae752f8f5842de2b640030438d96ff9b774",
+      "bn_sha256": "a444ef03587018956acc9834b5a74ab8ea02c96339f7a034cf14d1185cbd2d2a"
+    },
+    "43": {
+      "state_sha256": "966dd7c3f7d284f7eb586d63c907711654d0352d19f0b00bf1c713c9e11572ee",
+      "params_sha256": "b6bb5894a6ab70f85b1d304d5e6bf4adf8e6a381a3c56acd6b0b0ff268083997",
+      "bn_sha256": "78b94e6242a8cdfdb2ac7133307562213bbe870ffd0701d8c0a9f49a2708f4dc"
+    },
+    "44": {
+      "state_sha256": "24771249b417792a23c05fb65dba621993ad79a3026df1a82bb8b04352a270bc",
+      "params_sha256": "bb1a757bc4602208fee2b32666e8c4e37c2f1ac6e6f92289e7a251345a18cadc",
+      "bn_sha256": "de7ffa224193423e943b0507b882ff4be655200aaf01f93db43c3d07a394bfc9"
+    }
+  },
+  "eval": true,
+  "final_states": {
+    "42": {
+      "state_sha256": "a19c3504f803ebe2f6f1f2c78caf8f91618ec429a0232e1cc3ac3daac190c058",
+      "params_sha256": "f2e1e4f5b518b6b4664800a488b77ae752f8f5842de2b640030438d96ff9b774",
+      "bn_sha256": "a444ef03587018956acc9834b5a74ab8ea02c96339f7a034cf14d1185cbd2d2a"
+    },
+    "43": {
+      "state_sha256": "966dd7c3f7d284f7eb586d63c907711654d0352d19f0b00bf1c713c9e11572ee",
+      "params_sha256": "b6bb5894a6ab70f85b1d304d5e6bf4adf8e6a381a3c56acd6b0b0ff268083997",
+      "bn_sha256": "78b94e6242a8cdfdb2ac7133307562213bbe870ffd0701d8c0a9f49a2708f4dc"
+    },
+    "44": {
+      "state_sha256": "24771249b417792a23c05fb65dba621993ad79a3026df1a82bb8b04352a270bc",
+      "params_sha256": "bb1a757bc4602208fee2b32666e8c4e37c2f1ac6e6f92289e7a251345a18cadc",
+      "bn_sha256": "de7ffa224193423e943b0507b882ff4be655200aaf01f93db43c3d07a394bfc9"
+    }
+  },
+  "model_files": {
+    "42": {
+      "seed": "42",
+      "group": "P1",
+      "stage": "RAW",
+      "epoch": "5",
+      "kind": "epoch",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_005.pt",
+      "sha256": "a59d4bc8a7977396dcebcfecd28cdf1c0a9e9a9e16b5c0f77fdc6bda2fa3cd2a",
+      "reused": "True"
+    },
+    "43": {
+      "seed": "43",
+      "group": "P1",
+      "stage": "RAW",
+      "epoch": "5",
+      "kind": "epoch",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_005.pt",
+      "sha256": "30b2f803fc2a305b5fc999725c3eac874e2d92ab58c0b951d164af28c42d9523",
+      "reused": "True"
+    },
+    "44": {
+      "seed": "44",
+      "group": "P1",
+      "stage": "RAW",
+      "epoch": "5",
+      "kind": "epoch",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_005.pt",
+      "sha256": "9ce38d53df521a41013279d6d9fca8250b9a7a8732d952a95007e7be1b974d19",
+      "reused": "True"
+    }
+  },
+  "optimizer_updates": 0,
+  "bn_recalibrations": 0
+}

@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-11 · randla-v7.5-neighborhood-consistency
+
+- 复现三个 E5 RAW 模型的 15 份历史混淆矩阵。G2 使用 3,860 块覆盖整景，Line IoU 提升 61.4678 个百分点。
+- G2 同时降低杆塔召回率。保留 G0 作为历史评估协议和 G2 作为冻结推理消融。[实验总结](experiments/randla_v7_5/neighborhood_consistency/20261210_214837_973136/summary.md)
+
 ## 2026-12-10 · randla-v7.4-stable-bn-label-ablation
 
 - 归档采用固定 BN momentum 0.01 的三种伪标签配对研究，核对 45 次 RAW、45 次 N2 及 108 份本地权重。

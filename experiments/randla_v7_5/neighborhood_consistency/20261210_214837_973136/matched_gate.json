@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "support": {
+    "tower": 3123,
+    "line": 10340
+  },
+  "support_pass": true,
+  "effects": {
+    "G2": [
+      0.20327541584023512,
+      0.32139344913295476,
+      0.17656741747476407
+    ],
+    "G3": [
+      0.2090466839466772,
+      0.30904905103247604,
+      0.17870482535512205
+    ]
+  },
+  "effect_pass": true,
+  "minimum_abs_delta": 0.01,
+  "minimum_agreeing_seeds": 2
+}

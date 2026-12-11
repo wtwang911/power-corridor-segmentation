@@ -1,0 +1,65 @@
+{
+  "status": "FROZEN",
+  "scenes": {
+    "0923": {
+      "files": {
+        "G0_G1": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214657_118543/plan_0923_G0_G1.npz",
+          "indices_sha256": "5cf6a2c0c0ff578c66c176e6f015102d9463012e338fd1031f0085ec8f096b3b",
+          "sha256": "f2fa4d7a87f54983410f9d5fa264e4771e7a196d2968c47447a7635a595de226"
+        },
+        "matched_subset": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214657_118543/plan_0923_matched_subset.npz",
+          "indices_sha256": "2fbbee9d33a9128a80af2a3d05dec2dc8a1e1e43fbf5a792a93b3e5a096468d3",
+          "sha256": "4e050a9a64211b5820d6f8f361f9d5561a91dfc73ed6c9ec7135066db6045c3e"
+        }
+      },
+      "raw_points": 2085685,
+      "g0_blocks": 510,
+      "tail_valid": 821,
+      "matched_anchors": 96,
+      "covered": 384958,
+      "planning_seconds": 0.7840813530000332
+    },
+    "1116": {
+      "files": {
+        "G0_G1": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214657_118543/plan_1116_G0_G1.npz",
+          "indices_sha256": "ac106632ee136120324088a87f1dddb9bc951e07224ae480bc905835a42bfe5f",
+          "sha256": "39830b1a3e7166615bfff6f9412ce324ff8e4f8a72ae3f28c0adebae14e3b95c"
+        },
+        "matched_subset": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214657_118543/plan_1116_matched_subset.npz",
+          "indices_sha256": "6f1963ede57cda62a0d259c5012e4fa19c7052c6495a908be4a9e34eab52067d",
+          "sha256": "8c90ee52d45f07228b539ce216d28210c3524e81771c7320db60c3407634317b"
+        }
+      },
+      "raw_points": 2312865,
+      "g0_blocks": 565,
+      "tail_valid": 2721,
+      "matched_anchors": 96,
+      "covered": 385920,
+      "planning_seconds": 0.8700736999999208
+    },
+    "2428": {
+      "files": {
+        "G0_G1": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214657_118543/plan_2428_G0_G1.npz",
+          "indices_sha256": "2dd2a26f9d121a5d57a1572fbd0c2e4503426d3f0213ba1071d6cffb156df342",
+          "sha256": "bc2425ff2a8a478625f32a775869e1e8bc4b4b8cb7f1be46d510b6bee9edcfbb"
+        },
+        "matched_subset": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214657_118543/plan_2428_matched_subset.npz",
+          "indices_sha256": "43fbaf3c4faf245b134728183b7a42cfb47c89eec5f22d274b0192a50648aae6",
+          "sha256": "9e496cb410e2d1a286300cf53f6f4b8405957791db1c942aed1cf7f126cea46a"
+        }
+      },
+      "raw_points": 2112699,
+      "g0_blocks": 516,
+      "tail_valid": 3259,
+      "matched_anchors": 96,
+      "covered": 382869,
+      "planning_seconds": 0.8463123789999827
+    }
+  }
+}
