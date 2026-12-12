@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "new_models_verified": 36,
+  "saved_checkpoint_hashes_verified": 45,
+  "new_scoped_confusions_verified": 180,
+  "reused_e5_scoped_confusions_exact": 45,
+  "gpu_eager_checks": 324,
+  "frozen_point_ownership": true
+}

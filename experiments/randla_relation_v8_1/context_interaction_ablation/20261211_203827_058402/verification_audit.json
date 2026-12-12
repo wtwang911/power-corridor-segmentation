@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "new_checkpoints": 30,
+  "reused_checkpoints": 15,
+  "scoped_confusions": 450,
+  "hands_off_model_prediction_cache_files": 18,
+  "identical_R1_R2_initial_states": 3,
+  "paired_index_and_residual_flip_verified": true
+}

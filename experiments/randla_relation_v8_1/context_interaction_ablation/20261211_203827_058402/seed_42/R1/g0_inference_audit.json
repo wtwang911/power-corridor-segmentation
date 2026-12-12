@@ -1,0 +1,77 @@
+[
+  {
+    "epoch": 1,
+    "status": "PASS",
+    "model_eval": true,
+    "forward_blocks": 1591,
+    "graph_replay_vs_eager_probes": 9,
+    "cuda_graph": true,
+    "seconds": 27.59502433199998,
+    "peak_allocated_mib": 401.431640625,
+    "model": {
+      "state_sha256": "cc508062c996fe2fdcac7ed2caeaf8588be5ac3c06e1ac8e4a8a2c170772ee4e",
+      "params_sha256": "39a04e69629a2f049dcf9b20956ab780d52f745cfb3c6c791784358117699b1e",
+      "bn_sha256": "ec341e53f005ba6cfe17cfb72008b0610cc3e879b56617285e14f5f72df4553c"
+    }
+  },
+  {
+    "epoch": 2,
+    "status": "PASS",
+    "model_eval": true,
+    "forward_blocks": 1591,
+    "graph_replay_vs_eager_probes": 9,
+    "cuda_graph": true,
+    "seconds": 9.701797756000019,
+    "peak_allocated_mib": 434.431640625,
+    "model": {
+      "state_sha256": "189588680d1612ce56ba47900ebc74c10e228f3a22440bd6e2cf22c188406348",
+      "params_sha256": "3491f49a38e18d2640545940281aa8eba0305efe3c995ddbbea101819d9ee19b",
+      "bn_sha256": "30b8a0fdfb1867342740337d81e7ad62e487cd5a3ca35d7512eda73d271e9b49"
+    }
+  },
+  {
+    "epoch": 3,
+    "status": "PASS",
+    "model_eval": true,
+    "forward_blocks": 1591,
+    "graph_replay_vs_eager_probes": 9,
+    "cuda_graph": true,
+    "seconds": 9.66149193199999,
+    "peak_allocated_mib": 467.431640625,
+    "model": {
+      "state_sha256": "dd16588e4b5a637030c2e23aebc1c809c50635af9a7066e2911a068765715c4b",
+      "params_sha256": "8b2d55e9fdf628cd2b03d7c378ce27f363bd3d6c6b0e83233313cdc221169c20",
+      "bn_sha256": "3941e87244fec63494598f9541f031b6554c90c28202411b5dcdfb387d68dcd9"
+    }
+  },
+  {
+    "epoch": 4,
+    "status": "PASS",
+    "model_eval": true,
+    "forward_blocks": 1591,
+    "graph_replay_vs_eager_probes": 9,
+    "cuda_graph": true,
+    "seconds": 9.721334386999956,
+    "peak_allocated_mib": 500.431640625,
+    "model": {
+      "state_sha256": "62834f6c9bd715dd0f0dcda2fcbfe5677fbd0119d9848bbc4697181ae92aa7f9",
+      "params_sha256": "2f71b9ce93bf4265e2a16027da7d67a98c4021756f080aa50b301865f3b41a30",
+      "bn_sha256": "c77c8d4689640fc970ee2d53f945738d7321d3045bfc7a480671faf95fa2da4d"
+    }
+  },
+  {
+    "epoch": 5,
+    "status": "PASS",
+    "model_eval": true,
+    "forward_blocks": 1591,
+    "graph_replay_vs_eager_probes": 9,
+    "cuda_graph": true,
+    "seconds": 9.820109056000092,
+    "peak_allocated_mib": 533.431640625,
+    "model": {
+      "state_sha256": "ae1394992b2bf936fc64bde82fc7a7b3f5d3d78d960e881dce427f2082868974",
+      "params_sha256": "fda6749d5054c92c66439f9e22a3d9068f1ef5a97e3869984354bf6b90bec693",
+      "bn_sha256": "ce0f83c471965af042f246dba51415d5add1cf6a18054d88f9977535efbcf0f9"
+    }
+  }
+]

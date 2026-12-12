@@ -1,0 +1,561 @@
+{
+  "protocol": {
+    "label_versions": {
+      "V7-A": "data/processed/pseudo_labels_v5_1/from_v5_20261205_201658_560350",
+      "V7-B": "data/processed/pseudo_labels_tasp_v4a/20261209_182616_714975",
+      "V7-C": "data/processed/pseudo_labels_tasp_v4b/20261209_182616_714975"
+    },
+    "tasp4_archive": "experiments/tasp_v4/label_generation/20261209_182616_714975",
+    "v6_reference": "experiments/randla_v6/short_train/E2_20261205_205617_903306/config.json",
+    "sampling_dir": "data/processed/sampling_v6/20261205_204923_312901",
+    "sampling_pilot_config": "experiments/randla_v6/sampling_pilot/20261205_204923_312901/config.json",
+    "split_version": "v1.0",
+    "model": {
+      "num_layers": 4,
+      "d_out": [
+        16,
+        64,
+        128,
+        256
+      ],
+      "num_classes": 3
+    },
+    "mode": "E2",
+    "ignore": 255,
+    "input": "centered XYZ",
+    "precision": "FP32",
+    "points_per_block": 4096,
+    "knn": 16,
+    "batch_size": 1,
+    "epochs": 5,
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "class_weights": null,
+    "augmentation": false,
+    "scheduler": null,
+    "dynamic_sampling": false,
+    "seed": 42,
+    "repeatability_steps": 20,
+    "cublas_workspace_config": ":4096:8",
+    "exposure_floor": {
+      "minimum_distinct_fraction": 0.01,
+      "minimum_blocks": 5
+    },
+    "selection": "maximum ALL_VAL Foreground mIoU, earliest epoch on ties",
+    "git_head": "8439c28191266b1fa52d722aaedb8eb69cdae0f2",
+    "command": [
+      "/home/wwt/.venvs/whu-randla/bin/python",
+      "-B",
+      "code/randla_weak_v7/train.py"
+    ],
+    "source_config_sha256": "05e6d7cf17c16aec85acefd94b1bae5d3d4681bb29df2c90bde90e595355cc87",
+    "torch": "2.10.0+cu126",
+    "cuda": "12.6",
+    "upstream_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+    "upstream_remote": "https://github.com/tsunghan-wu/RandLA-Net-pytorch.git",
+    "source_sha256": {
+      "reproducibility_check.py": "10eae199346e1d74cb069165fb667ec8d73fa247e4fac1a730a89bd1d3b54048",
+      "evaluate.py": "acda43be2f997ee1fe6703d01427a80b5f128c1397f082d027a66a395cde6893",
+      "sampling.py": "5215e7f554a33c183293dedb9a052b30de177b73ea831b5461421c46d7912639",
+      "train.py": "a0ad16bb2841a351be13decbc4e671c338a26e67ccaf26ae898c54883bdcee87",
+      "dataset.py": "932f67e7214aa94d63357ff43e6e060692d00a51c43c26a5790879ac3a5db7a7",
+      "compare_results.py": "1cdf7017828525ef129642af7d1985acacecf75c47f2d3e4b52e26f9a85eb432"
+    },
+    "reused_v6_sha256": {
+      "train.py": "a998e0acc4641f673b9cb69761ce7fc77f061d9fc3856c32abb88dddec661f46",
+      "evaluate.py": "bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a",
+      "dataset.py": "03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f",
+      "losses.py": "6307faaba226cf484572217f6aaad8c8b3db016819662e44ded6ab194a361986"
+    },
+    "torch_num_threads": 4,
+    "validation_scenes": [
+      "0923",
+      "1116",
+      "2428"
+    ],
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "tf32": false,
+    "pythonhashseed": "42",
+    "test_data_used": false,
+    "new_provenance": {
+      "tower": 5,
+      "line": 6
+    },
+    "split_manifest_sha256": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+    "sampling_order_sha256": "18bfb97ad68eba0a9e79546e433d6fe8fc3891e25f5d35366ed3f38c21526400",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cudnn_version": 91002,
+    "determinism": {
+      "deterministic_algorithms": true,
+      "warn_only": false
+    }
+  },
+  "baseline": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716",
+  "actual_command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-B",
+    "code/randla_relation_v8_1/reassess_v80.py"
+  ],
+  "plan": [
+    {
+      "scene": "0923",
+      "method": "G2",
+      "blocks": 1193,
+      "points": 2085685,
+      "scored_once": true,
+      "raw_sha256": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+      "fine_sha256": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+      "plan_sha256": "59b472793e2c4e122783920f264007cd4da4a71d8a86ec3e6524d260a628dfd0",
+      "indices_sha256": "170b8ad27dc9bf7b7923438897f3477cb02797388f89d4c417b11d8df71dfa1b"
+    },
+    {
+      "scene": "1116",
+      "method": "G2",
+      "blocks": 1441,
+      "points": 2312865,
+      "scored_once": true,
+      "raw_sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+      "fine_sha256": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+      "plan_sha256": "b7cc6fbe16b23f4cd86dcc27e22c70b8cc14ef36eebe6f251569f7b0f8d149ff",
+      "indices_sha256": "fd01e8ffbe5b5b100858583ffcc716dfe34b3a3552f05c9a6eb6743fec3d6564"
+    },
+    {
+      "scene": "2428",
+      "method": "G2",
+      "blocks": 1226,
+      "points": 2112699,
+      "scored_once": true,
+      "raw_sha256": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+      "fine_sha256": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74",
+      "plan_sha256": "88091a384eb9ccd7640524fddbdcf6e5125b038e52037b99eac6a14573b93e1c",
+      "indices_sha256": "e69ea8d43b88eec1a5dad55ca78a77a8d6e6647cdffb9bf8a7fec46b95cbf376"
+    }
+  ],
+  "checkpoints": [
+    {
+      "group": "F0",
+      "seed": "42",
+      "epoch": "1",
+      "optimizer_steps": "252",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_001.pt",
+      "sha256": "f9ec531f7c8b4723697ad547efbe6643d5e142cd37259089a8691f812d7a1eaf",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "42",
+      "epoch": "2",
+      "optimizer_steps": "504",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_002.pt",
+      "sha256": "eeab16a3282b278d86adda1afafc297505d694a35427d651426c269baed21b6a",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "42",
+      "epoch": "3",
+      "optimizer_steps": "756",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_003.pt",
+      "sha256": "2723b7f89a19d635a677546d46d538a68bc94ebabeca1e7d5e8af45774a5c898",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "42",
+      "epoch": "4",
+      "optimizer_steps": "1008",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_004.pt",
+      "sha256": "c5bdd2bfe8b453c3aac014d7bf70e3b367947744858d70b7d9515b8af8c1b63a",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "42",
+      "epoch": "5",
+      "optimizer_steps": "1260",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_005.pt",
+      "sha256": "a59d4bc8a7977396dcebcfecd28cdf1c0a9e9a9e16b5c0f77fdc6bda2fa3cd2a",
+      "reused": "True"
+    },
+    {
+      "group": "F1",
+      "seed": "42",
+      "epoch": "1",
+      "optimizer_steps": "252",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F1/epoch_001.pt",
+      "sha256": "74a9a33a4f158d07fcf88ae25e5634b7847a7cb2cbec62093f425de395af6e61",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "42",
+      "epoch": "2",
+      "optimizer_steps": "504",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F1/epoch_002.pt",
+      "sha256": "0b3d7a78f0166b55beeb0cd41e6e888ddb9ec7687c8a7e017f5e6658ed12ee9a",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "42",
+      "epoch": "3",
+      "optimizer_steps": "756",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F1/epoch_003.pt",
+      "sha256": "97a5b3e5b56937419c19bb415c115bd296c4485881909638aa43ac0b4659efb7",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "42",
+      "epoch": "4",
+      "optimizer_steps": "1008",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F1/epoch_004.pt",
+      "sha256": "8add76e73dd37c2654faae76a5de266fd6a8716dee16276a6e181c4f4df79384",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "42",
+      "epoch": "5",
+      "optimizer_steps": "1260",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F1/epoch_005.pt",
+      "sha256": "4fe390124986d1eb42b6c9b58933cc8254075fb9e819dc5c7075b97846f2bd57",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "42",
+      "epoch": "1",
+      "optimizer_steps": "252",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_001.pt",
+      "sha256": "26a6736c30d877034278c260bff3fde5ae190492c95f1893ce2be1f88ea77146",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "42",
+      "epoch": "2",
+      "optimizer_steps": "504",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_002.pt",
+      "sha256": "8681509b8ed02ed4d61f00f6ab46d0a02146cc525fc635c8bdb32184d395acf2",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "42",
+      "epoch": "3",
+      "optimizer_steps": "756",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_003.pt",
+      "sha256": "8ab878a70dbebadb074cecf4d056f49ccf5ea440e9cf5fbbe97ff17cf014421d",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "42",
+      "epoch": "4",
+      "optimizer_steps": "1008",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_004.pt",
+      "sha256": "56aa48d90d17335d192b457e31d0f07e1b7f6a86afdf972faf7e07cfaa150c56",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "42",
+      "epoch": "5",
+      "optimizer_steps": "1260",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_005.pt",
+      "sha256": "c309e7392544c45819ed751323881c65bd07666c9a56954d3a800d5f28d1044b",
+      "reused": "False"
+    },
+    {
+      "group": "F0",
+      "seed": "43",
+      "epoch": "1",
+      "optimizer_steps": "252",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_001.pt",
+      "sha256": "a0d3650fef24005fbb008d17c18b15a4d1f59cc0ed1daa84c3f0f6c1378e28f6",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "43",
+      "epoch": "2",
+      "optimizer_steps": "504",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_002.pt",
+      "sha256": "8d6a6dfbc23fae6c479bfdc9891b77309f7c43c5b7f19f3badd88963aa0fb1b5",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "43",
+      "epoch": "3",
+      "optimizer_steps": "756",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_003.pt",
+      "sha256": "6d90a4df48a59809b2834b34dfc4b001ed9dc22120ea65c5389fbe6926e450db",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "43",
+      "epoch": "4",
+      "optimizer_steps": "1008",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_004.pt",
+      "sha256": "38bce6516e93d336535d48c6d5a3297872fa73c601173e5196e6e4bd6cb8d097",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "43",
+      "epoch": "5",
+      "optimizer_steps": "1260",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_005.pt",
+      "sha256": "30b2f803fc2a305b5fc999725c3eac874e2d92ab58c0b951d164af28c42d9523",
+      "reused": "True"
+    },
+    {
+      "group": "F1",
+      "seed": "43",
+      "epoch": "1",
+      "optimizer_steps": "252",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F1/epoch_001.pt",
+      "sha256": "b38bb00c579a432ecb1a2841b3f1357adf95a4eba8651927a74949ade0a62945",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "43",
+      "epoch": "2",
+      "optimizer_steps": "504",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F1/epoch_002.pt",
+      "sha256": "008215fdef13ebef137915be8c7b969e3c74b25415b417e636c343081cb6ed73",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "43",
+      "epoch": "3",
+      "optimizer_steps": "756",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F1/epoch_003.pt",
+      "sha256": "06cc77f32cd4ecd213f77230b11fc6c343356bc6a918d98bc7708bd79a8b0803",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "43",
+      "epoch": "4",
+      "optimizer_steps": "1008",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F1/epoch_004.pt",
+      "sha256": "0125dd2772253ef35274392e2bcf624709f645862d08afc0ab0ef1019d8e66ff",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "43",
+      "epoch": "5",
+      "optimizer_steps": "1260",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F1/epoch_005.pt",
+      "sha256": "8e751d1216bf841ddd2b4f47dfacc64bb5a492e47b794cc9430d3a1f419eaa89",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "43",
+      "epoch": "1",
+      "optimizer_steps": "252",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_001.pt",
+      "sha256": "5bd9226694bb48a3d4a5777a4f50313ec46df1a5477dfa00932a554dc95aa4ff",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "43",
+      "epoch": "2",
+      "optimizer_steps": "504",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_002.pt",
+      "sha256": "87cc135f403927706a72b719d49c55bd936a7a134ab8f037e953689b606aebf7",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "43",
+      "epoch": "3",
+      "optimizer_steps": "756",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_003.pt",
+      "sha256": "e748f4dfb259f9c4461269bd7f74ef35eeadb88e6fc2b511014c92dfd5b80a85",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "43",
+      "epoch": "4",
+      "optimizer_steps": "1008",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_004.pt",
+      "sha256": "f983f4bd903d2666ddf6c184cad9cea195e303f03d554dcdc69e83c1897d6905",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "43",
+      "epoch": "5",
+      "optimizer_steps": "1260",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_005.pt",
+      "sha256": "fae338307894feda77dbfa2424f217d6164530fc6fc8a43b45dc646890acea4e",
+      "reused": "False"
+    },
+    {
+      "group": "F0",
+      "seed": "44",
+      "epoch": "1",
+      "optimizer_steps": "252",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_001.pt",
+      "sha256": "54cecb43e5f2d2dc329cb4c4e285b83628553b612a6b25bf42cbeeced90120aa",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "44",
+      "epoch": "2",
+      "optimizer_steps": "504",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_002.pt",
+      "sha256": "bafcbbe333b79b96fa3393bcfa19fcd1e7c77ffb389dd48285edf6dd55c83057",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "44",
+      "epoch": "3",
+      "optimizer_steps": "756",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_003.pt",
+      "sha256": "3a6721add17f74a8fa181a8c16ee3b1d7995b6e53c0bfea70e7bc760c23bc2fb",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "44",
+      "epoch": "4",
+      "optimizer_steps": "1008",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_004.pt",
+      "sha256": "2e42e7fc23f798c64861fe655a621562779205805afbf80079f29c3df17e2d81",
+      "reused": "True"
+    },
+    {
+      "group": "F0",
+      "seed": "44",
+      "epoch": "5",
+      "optimizer_steps": "1260",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_005.pt",
+      "sha256": "9ce38d53df521a41013279d6d9fca8250b9a7a8732d952a95007e7be1b974d19",
+      "reused": "True"
+    },
+    {
+      "group": "F1",
+      "seed": "44",
+      "epoch": "1",
+      "optimizer_steps": "252",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F1/epoch_001.pt",
+      "sha256": "c7f2b8e2f87cfad8a88c2bbe60d0f3a6d53b57f970489963853116a86d3169a4",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "44",
+      "epoch": "2",
+      "optimizer_steps": "504",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F1/epoch_002.pt",
+      "sha256": "bd4137916a90f7d2d648da708089f01076fd55af56ce249f643c7cad99717163",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "44",
+      "epoch": "3",
+      "optimizer_steps": "756",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F1/epoch_003.pt",
+      "sha256": "2171d4ebb2b593afc3458257eead534fd00d7001764e0a23b199a73656d7c674",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "44",
+      "epoch": "4",
+      "optimizer_steps": "1008",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F1/epoch_004.pt",
+      "sha256": "00ef6269d351d2f488aa18a6a3e26d9abe1e2e32009232551faeb4f19f4653da",
+      "reused": "False"
+    },
+    {
+      "group": "F1",
+      "seed": "44",
+      "epoch": "5",
+      "optimizer_steps": "1260",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F1/epoch_005.pt",
+      "sha256": "095da7600f87e30b464db15fa6a39049b6e0191d3b32957de6051039ea0a0e58",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "44",
+      "epoch": "1",
+      "optimizer_steps": "252",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_001.pt",
+      "sha256": "55c86b16efd7bce3faafb586ea8333de13af46fef9eb883028439c4e1afbc016",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "44",
+      "epoch": "2",
+      "optimizer_steps": "504",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_002.pt",
+      "sha256": "16fcfc2a516b6da7737e11406f17f99327cceab5988768aaa7ccd4f7ef434bb4",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "44",
+      "epoch": "3",
+      "optimizer_steps": "756",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_003.pt",
+      "sha256": "ae4c950af8a377ae753989d2008ea2da76f3344c9fbd095c5f0ddc4204545ed5",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "44",
+      "epoch": "4",
+      "optimizer_steps": "1008",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_004.pt",
+      "sha256": "d34ea7263f5d5eed5afd6d7a72f60d6486de70f64a72652d9cc6f2e4cea12b73",
+      "reused": "False"
+    },
+    {
+      "group": "F2",
+      "seed": "44",
+      "epoch": "5",
+      "optimizer_steps": "1260",
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_005.pt",
+      "sha256": "d28af5337da0f9890a1229d8e71622b46dd1bcb9bdbee4106db54d6c6923d4b7",
+      "reused": "False"
+    }
+  ],
+  "code_sha256": {
+    "config.json": "7187142623c42323b7a9b76cf3870355f24f1ce2b71579cfeb8be934d932b940",
+    "epoch_evaluation.py": "026c7dca8e92251791807cd044c8340555d571ff0ceffdfee3fb0b7585755b8c",
+    "reassess_v80.py": "cbfd1ceec5fc53d084291502c615235fa40a9d26e0af384dc3f27b197fd94dd2",
+    "runtime81.py": "714ac4623cb133b0b2c61c399c8aee6e96624369d0d711dba0e86b51d7c025ba"
+  },
+  "new_epochs": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "reused_epochs": [
+    5
+  ],
+  "optimizer_updates": 0,
+  "uses_n2": false,
+  "uses_test": false,
+  "normalization_sha256": "2e87f5c22393f2da4fbe65b305eac524ff784b53659a9a98c3a223176a133384"
+}

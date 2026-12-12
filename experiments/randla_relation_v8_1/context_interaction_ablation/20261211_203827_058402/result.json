@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "new_trainings": 6,
+  "reused_trainings": 3,
+  "new_g0_evaluations": 30,
+  "new_g2_evaluations": 30,
+  "reused_g2_evaluations": 15,
+  "epochs": 5,
+  "optimizer_steps_per_training": 1260,
+  "use_n2": false,
+  "test_used": false,
+  "primary": "G2 Epoch 5 ALL_VAL foreground_miou",
+  "prediction_files": 18,
+  "code_sha256": {
+    "README.md": "45838f2904f39448993a1e0ce9025adf05cb635809765f05685f0ab42d121976",
+    "comparison81.py": "12862bb29360f87d4824c73e4ad5887ae11d90cfa758861526fcba9817cbdb86",
+    "config.json": "7187142623c42323b7a9b76cf3870355f24f1ce2b71579cfeb8be934d932b940",
+    "context_model.py": "34d6d36ac3520dc9baa130cddd9764661e6d723b3e272baff75afb2744b7afbe",
+    "epoch_evaluation.py": "026c7dca8e92251791807cd044c8340555d571ff0ceffdfee3fb0b7585755b8c",
+    "finish81.py": "d859a6f8413fcc06c96ce590af77f21c42cfb8605cc5c0a1059f650242f2a226",
+    "geometry_edge_encoder.py": "68f97219853b4fb7460c29727410e59d9de05d7b27fdbc0b1648a4c29b79ccf0",
+    "initialization81.py": "d57c818db594b24632e9555f766df21833d426300b61dc54f8b704c148cb27a7",
+    "reassess_v80.py": "cbfd1ceec5fc53d084291502c615235fa40a9d26e0af384dc3f27b197fd94dd2",
+    "relation_diagnostics.py": "c98637fe595045f03251f40124746b73a49187667cf7bf774ada69b03c725320",
+    "runtime81.py": "714ac4623cb133b0b2c61c399c8aee6e96624369d0d711dba0e86b51d7c025ba",
+    "semantic_context_interaction.py": "513b00b93b64335ede788b7b6255204ca36e8718ee4fa4418edec0a408bc237d",
+    "train81.py": "0a6d532042d239161c46f3eded4f1ffc1c69c37a568733369361050ef1077c39"
+  },
+  "cache": "/home/wwt/projects/power-corridor/data/processed/randla_relation_v8_1/20261211_203827_058402",
+  "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716",
+  "g2_reassessment": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_epoch_reassessment/20261211_202830_644311"
+}

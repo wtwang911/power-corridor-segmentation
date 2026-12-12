@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-12 · randla-v8.1-semantic-context
+
+- [V8.0-R](experiments/randla_geo_v8_0/geometry_epoch_reassessment/20261211_202830_644311/summary.md) 补齐 36 次 G2 评价。F2 第 4 轮领先 F0 3.4076 个百分点，第 5 轮落后 1.0912 个百分点。
+- [V8.1](experiments/randla_relation_v8_1/context_interaction_ablation/20261211_203827_058402/summary.md) 归档 6 次新训练、两套推理结果和残差诊断。固定第 5 轮 R1、R2 均未超过 R0，暂不采用 GSCI。
+
 ## 2026-12-11 · randla-v8.0-geometry-input
 
 - 核验 45 份逐轮权重、24 份几何缓存、45 次 G0 与 9 次 G2 评价。
