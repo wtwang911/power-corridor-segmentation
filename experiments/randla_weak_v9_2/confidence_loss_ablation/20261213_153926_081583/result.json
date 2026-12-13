@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "run_id": "20261213_153926_081583",
+  "primary": "G2 ALL_VAL Epoch 20 foreground_miou",
+  "new_runs": 6,
+  "reused": 3,
+  "epochs": 20,
+  "optimizer_updates_per_run": 5040,
+  "training_updates": 30240,
+  "smoke_steps_excluded": 9,
+  "new_checkpoints": 120,
+  "reused_checkpoints": 60,
+  "validation_g2_new": 48,
+  "validation_g0_new": 30,
+  "uses_test": false,
+  "n2": false,
+  "code_sha256": {
+    "audit_block_confidence.py": "8be348864c8ea1b72fb1ee17a53bc2dea4840a11e22d9495b3c243c900a1f810",
+    "compare_confidence.py": "3ffcded787ff0a0a1ffb4a05ed490b51a6d19f9a3d8b7f34e0ba6bdaf6a5c2e5",
+    "confidence_audit.py": "e6c448164e5e83408e43971cfeb4bbacb93d107b274f7f1750d8b945bc165625",
+    "confidence_weighted_loss.py": "632300ae900aabdc2c2414566cd58a22fa595cd8299c674fe912b157d0acf36c",
+    "config.json": "d8433551e841a38a380766367fbce13cbf0634564aa97547fe0f23dd03c1570f",
+    "evaluate_confidence.py": "321c9adeb3715a382bf13094ab95225c5dd66ad8985f5fc3264b2500c9e0a447",
+    "late_stability.py": "b118ed4b262a983534e8c555dfa5bbedd01156db802539a90b4db9ffb720b9f2",
+    "probe_training_fit.py": "4926a673182e60bcb3688294a8b7d7988594c03a98090d369a63d1ef46ecb344",
+    "runtime92.py": "1457848ab446315bed1d3e42622c56912c062b15fad3dc8439e41ae022b58ed1",
+    "train_confidence.py": "b0dd45cf965da177ec8f2ed3c3e28767ecf4acdd415d8d08f088d897fb510c9d",
+    "verify_confidence.py": "aaa0110388eb053420ec3b946e980991cc243b20e3ec65d0b6fa30009c11e834"
+  },
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-Bu",
+    "code/randla_weak_v9_2/compare_confidence.py",
+    "20261213_153926_081583"
+  ],
+  "hashes": {
+    "confidence_audit.json": "62eb3bb1f2db149dbb44d1a8f874895b97b971c2d24914d8c2cbda4c4ecab4a4",
+    "config.json": "dfea0e7681e671523e441c9a8bf57fbf1a5cb98bce7fcaecfeadf966a6d9f1fe",
+    "evaluation_audit.json": "87b33a1e6d88d5cee2612e7e991ad196356c8d77df93b2bb402ec8a8804367f4",
+    "checkpoint_manifest.csv": "4a15dbf0c3bc9f87d4a9203d2b4636c4a101f30f69e18ecbec4e599aeb8bcd34"
+  },
+  "primary_stats": [
+    {
+      "protocol": "G2",
+      "scope": "ALL_VAL",
+      "epoch": 20,
+      "metric": "foreground_miou",
+      "group": "C0",
+      "mean": 0.39268087321003414,
+      "sample_std": 0.044430767434634894,
+      "n": 3
+    },
+    {
+      "protocol": "G2",
+      "scope": "ALL_VAL",
+      "epoch": 20,
+      "metric": "foreground_miou",
+      "group": "C1",
+      "mean": 0.3852621537444654,
+      "sample_std": 0.11326687331773408,
+      "n": 3
+    },
+    {
+      "protocol": "G2",
+      "scope": "ALL_VAL",
+      "epoch": 20,
+      "metric": "foreground_miou",
+      "group": "C2",
+      "mean": 0.3811451035521705,
+      "sample_std": 0.12209141160769744,
+      "n": 3
+    }
+  ]
+}

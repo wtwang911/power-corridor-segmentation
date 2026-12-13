@@ -1,0 +1,50 @@
+{
+  "baseline_run": "20261212_231725_724483",
+  "tag": "randla-v9.0-long-training",
+  "groups": {
+    "C0": "V9.0 L0 E2",
+    "C1": "confidence",
+    "C2": "n_class * confidence / sum_class_confidence within each block"
+  },
+  "expected_events": [
+    925670,
+    46903,
+    26267,
+    33352
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 20,
+  "epochs_g2": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    15,
+    20
+  ],
+  "epochs_g0": [
+    1,
+    5,
+    10,
+    15,
+    20
+  ],
+  "primary": "G2 ALL_VAL Epoch 20 foreground_miou",
+  "sampler": "S0",
+  "supervision": "V7-B",
+  "ignore": 255,
+  "confidence_weighting": [
+    "C1",
+    "C2"
+  ],
+  "n2": false,
+  "class_weights": null,
+  "extra_probe": "epoch 20 S0 eval only, no optimizer",
+  "tasp_rules": "experiments/tasp_v4/label_generation/20261209_182616_714975/frozen_rules.json"
+}

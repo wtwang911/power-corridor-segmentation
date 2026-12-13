@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "mode": "eval",
+  "blocks": 252,
+  "optimizer_updates": 0,
+  "checkpoints": [
+    {
+      "group": "C0",
+      "seed": 42,
+      "epoch": 20,
+      "checkpoint": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_0/long_training_sampling/20261212_231725_724483/seed_42/L0/epoch_020.pt",
+      "sha256": "9da044313852d61f87a10bd5613caeb86581ba1bff380f5b1297eba814da5065",
+      "unchanged": true
+    },
+    {
+      "group": "C1",
+      "seed": 42,
+      "epoch": 20,
+      "checkpoint": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583/seed_42/C1/epoch_020.pt",
+      "sha256": "ebc133fe28789dc7fe638f0eb3a44b6512c35e140dacc65ad8592f704035d3ac",
+      "unchanged": true
+    },
+    {
+      "group": "C2",
+      "seed": 42,
+      "epoch": 20,
+      "checkpoint": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583/seed_42/C2/epoch_020.pt",
+      "sha256": "16c56ac7b1e84fa144d6da7fcec08dec937ad66cef9be9278ce055028fd8a7bc",
+      "unchanged": true
+    },
+    {
+      "group": "C0",
+      "seed": 43,
+      "epoch": 20,
+      "checkpoint": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_0/long_training_sampling/20261212_231725_724483/seed_43/L0/epoch_020.pt",
+      "sha256": "157414046b5dfbd60e1e3f3aec69c918d29e1976444b7ca15da35b39bebfb4be",
+      "unchanged": true
+    },
+    {
+      "group": "C1",
+      "seed": 43,
+      "epoch": 20,
+      "checkpoint": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583/seed_43/C1/epoch_020.pt",
+      "sha256": "9062cec163dd8d791f22e97ad810ff618be2c75ed260e7d6e16783c98fd26b60",
+      "unchanged": true
+    },
+    {
+      "group": "C2",
+      "seed": 43,
+      "epoch": 20,
+      "checkpoint": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583/seed_43/C2/epoch_020.pt",
+      "sha256": "e52402724f8af9c128462320404e25dd6d05110e0b9fe9b6f4b79190bd3d6779",
+      "unchanged": true
+    },
+    {
+      "group": "C0",
+      "seed": 44,
+      "epoch": 20,
+      "checkpoint": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_0/long_training_sampling/20261212_231725_724483/seed_44/L0/epoch_020.pt",
+      "sha256": "8d2e1f25075d62d0b3712ff9ba95a518321593f9d5678db9b3536c9a3a55cf68",
+      "unchanged": true
+    },
+    {
+      "group": "C1",
+      "seed": 44,
+      "epoch": 20,
+      "checkpoint": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583/seed_44/C1/epoch_020.pt",
+      "sha256": "7fc268d91a904d3ac6366fdc07165afea7703520dbb88d06dca4d2762d283d71",
+      "unchanged": true
+    },
+    {
+      "group": "C2",
+      "seed": 44,
+      "epoch": 20,
+      "checkpoint": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583/seed_44/C2/epoch_020.pt",
+      "sha256": "c7129940d9c635306d5d99a38dfd7a56079fd30b7640df714d624015827cf81e",
+      "unchanged": true
+    }
+  ],
+  "code_sha256": {
+    "audit_block_confidence.py": "8be348864c8ea1b72fb1ee17a53bc2dea4840a11e22d9495b3c243c900a1f810",
+    "compare_confidence.py": "3ffcded787ff0a0a1ffb4a05ed490b51a6d19f9a3d8b7f34e0ba6bdaf6a5c2e5",
+    "confidence_audit.py": "e6c448164e5e83408e43971cfeb4bbacb93d107b274f7f1750d8b945bc165625",
+    "confidence_weighted_loss.py": "632300ae900aabdc2c2414566cd58a22fa595cd8299c674fe912b157d0acf36c",
+    "config.json": "d8433551e841a38a380766367fbce13cbf0634564aa97547fe0f23dd03c1570f",
+    "evaluate_confidence.py": "321c9adeb3715a382bf13094ab95225c5dd66ad8985f5fc3264b2500c9e0a447",
+    "late_stability.py": "b118ed4b262a983534e8c555dfa5bbedd01156db802539a90b4db9ffb720b9f2",
+    "probe_training_fit.py": "4926a673182e60bcb3688294a8b7d7988594c03a98090d369a63d1ef46ecb344",
+    "runtime92.py": "1457848ab446315bed1d3e42622c56912c062b15fad3dc8439e41ae022b58ed1",
+    "train_confidence.py": "b0dd45cf965da177ec8f2ed3c3e28767ecf4acdd415d8d08f088d897fb510c9d",
+    "verify_confidence.py": "aaa0110388eb053420ec3b946e980991cc243b20e3ec65d0b6fa30009c11e834"
+  },
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-Bu",
+    "code/randla_weak_v9_2/probe_training_fit.py",
+    "20261213_153926_081583"
+  ]
+}

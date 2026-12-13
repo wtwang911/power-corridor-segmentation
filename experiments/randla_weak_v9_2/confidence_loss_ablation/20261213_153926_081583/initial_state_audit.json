@@ -1,0 +1,86 @@
+{
+  "42_C1": {
+    "C0": {
+      "model": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+      "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+      "seed": 42,
+      "group": "L0",
+      "order": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8",
+      "training_from_scratch": true
+    },
+    "model": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+    "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+    "initial_exact": true,
+    "order_exact": true
+  },
+  "42_C2": {
+    "C0": {
+      "model": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+      "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+      "seed": 42,
+      "group": "L0",
+      "order": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8",
+      "training_from_scratch": true
+    },
+    "model": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+    "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+    "initial_exact": true,
+    "order_exact": true
+  },
+  "43_C1": {
+    "C0": {
+      "model": "64862ea8c1b807dd91b6910d1c5c4efad4d42a23330e91a09af22e11993e7e54",
+      "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+      "seed": 43,
+      "group": "L0",
+      "order": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8",
+      "training_from_scratch": true
+    },
+    "model": "64862ea8c1b807dd91b6910d1c5c4efad4d42a23330e91a09af22e11993e7e54",
+    "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+    "initial_exact": true,
+    "order_exact": true
+  },
+  "43_C2": {
+    "C0": {
+      "model": "64862ea8c1b807dd91b6910d1c5c4efad4d42a23330e91a09af22e11993e7e54",
+      "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+      "seed": 43,
+      "group": "L0",
+      "order": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8",
+      "training_from_scratch": true
+    },
+    "model": "64862ea8c1b807dd91b6910d1c5c4efad4d42a23330e91a09af22e11993e7e54",
+    "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+    "initial_exact": true,
+    "order_exact": true
+  },
+  "44_C1": {
+    "C0": {
+      "model": "6441317eb1e498a6616f7ccfc5bc58b3059ad2079b66ca73115421d5dd56d642",
+      "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+      "seed": 44,
+      "group": "L0",
+      "order": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8",
+      "training_from_scratch": true
+    },
+    "model": "6441317eb1e498a6616f7ccfc5bc58b3059ad2079b66ca73115421d5dd56d642",
+    "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+    "initial_exact": true,
+    "order_exact": true
+  },
+  "44_C2": {
+    "C0": {
+      "model": "6441317eb1e498a6616f7ccfc5bc58b3059ad2079b66ca73115421d5dd56d642",
+      "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+      "seed": 44,
+      "group": "L0",
+      "order": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8",
+      "training_from_scratch": true
+    },
+    "model": "6441317eb1e498a6616f7ccfc5bc58b3059ad2079b66ca73115421d5dd56d642",
+    "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+    "initial_exact": true,
+    "order_exact": true
+  }
+}

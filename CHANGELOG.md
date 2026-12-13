@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-13 · randla-v9.2-confidence-loss
+
+- 归档 [V9.2 代码](code/randla_weak_v9_2/README.md)、[三种子结果](experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583/summary.md)、置信度审计、损失验收和来源分层回放。新增 120 份检查点保留在本地。
+- C1、C2 在预设轮中各自择优时均有 3/3 配对优势，固定第 20 轮与后三次均值均低于 C0。继续采用等权 CE，保留 C1 为候选，完整记录 C2 种子 44 的异常。
+
 ## 2026-12-13 · randla-v9.1-class-balanced-loss
 
 - 归档 [V9.1 代码](code/randla_weak_v9_1/README.md)、[运行记录](experiments/randla_weak_v9_1/class_balanced_loss/20261213_144446_485554/summary.md)、损失验收、逐块审计和配对统计。60 份新增检查点与 60 份引用检查点保留在本地。

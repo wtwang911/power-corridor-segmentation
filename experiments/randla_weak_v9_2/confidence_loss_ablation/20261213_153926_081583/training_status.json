@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "new_runs": 6,
+  "reused": 3,
+  "optimizer_updates_per_new_run": 5040,
+  "C2_block_mass_checks": 15120
+}
