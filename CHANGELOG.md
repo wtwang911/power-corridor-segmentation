@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-13 · randla-v9.0-long-training
+
+- [V9.0 结果](experiments/randla_weak_v9_0/long_training_sampling/20261212_231725_724483/summary.md) 包含 6 次 20 轮训练、48 次 G2、30 次 G0 和 120 份检查点的本地校验清单。保留首次计划生成中断记录。
+- 第 20 轮 G2 前景 mIoU 为 L0 39.2681%、L1 23.8671%。动态采样提高覆盖率，三个种子精度均下降。保留 L0 固定采样。
+
 ## 2026-12-12 · randla-v8.1-semantic-context
 
 - [V8.0-R](experiments/randla_geo_v8_0/geometry_epoch_reassessment/20261211_202830_644311/summary.md) 补齐 36 次 G2 评价。F2 第 4 轮领先 F0 3.4076 个百分点，第 5 轮落后 1.0912 个百分点。

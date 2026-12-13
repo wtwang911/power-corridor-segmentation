@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "seed_pairs": 3,
+  "optimizer_steps": 30240,
+  "verified_checkpoint_sha256": 120,
+  "plans_verified": 84,
+  "supervision_event_totals_verified": 120,
+  "full_scene_confusions_verified": 78,
+  "ordered_slots_verified": 30240,
+  "source_sha256": "2ee72d62118ee6b3019b86561ffc1b10c9265945bf89504f9445a216ee12edab",
+  "scenes": [
+    "0923",
+    "1116",
+    "2428"
+  ]
+}

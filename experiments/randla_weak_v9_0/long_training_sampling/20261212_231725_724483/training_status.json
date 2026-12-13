@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "training_runs": 6,
+  "optimizer_steps_per_run": 5040,
+  "checkpoints": 120
+}

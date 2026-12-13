@@ -1,0 +1,4 @@
+{
+  "status": "FAIL",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v9_0/build_training_plan.py\", line 79, in <module>\n    build(out,data)\n  File \"/home/wwt/projects/power-corridor/code/randla_weak_v9_0/build_training_plan.py\", line 17, in build\n    old=Path(prior[\"sampling_data\"])\n        ^^^^\nNameError: name 'Path' is not defined\n"
+}

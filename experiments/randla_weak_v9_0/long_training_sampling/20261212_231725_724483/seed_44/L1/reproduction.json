@@ -1,0 +1,14 @@
+[
+  {
+    "seed": 44,
+    "group": "L1",
+    "epoch": 1,
+    "loss_exact": true,
+    "full_model_exact": true,
+    "input_target_step_loss_exact": true,
+    "adam_exact": true,
+    "pair_exact": true,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_001.pt",
+    "reference_sha256": "54cecb43e5f2d2dc329cb4c4e285b83628553b612a6b25bf42cbeeced90120aa"
+  }
+]

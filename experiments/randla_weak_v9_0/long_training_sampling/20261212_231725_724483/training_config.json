@@ -1,0 +1,46 @@
+{
+  "code_sha256": {
+    "exposure90.py": "910f523b77a1c153417f7b4cd68c56410ebfed82e88e5f1d52a800d9c25c7df1",
+    "train_long.py": "67a4e2cc7173648a143414f2f5a8a77ae67aa60c0683c1202375c54f3429427d",
+    "runtime90.py": "6a2e2cb9c054ae68104cd6c78a7d5940fa415b8df3c1ba7bc6f316d75d8f75ee",
+    "config.json": "9ba821d5ebe25c7f1e0320d5763191da81c5ce937e0670f070bbba4a048bed5f",
+    "build_training_plan.py": "c5c6cb391eeba7a4b39ff4349110870fa6d1f63eb4b6511c00ecccb9aa46518c"
+  },
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-Bu",
+    "code/randla_weak_v9_0/train_long.py",
+    "20261212_231725_724483"
+  ],
+  "plan_sha256": "7fdabf44145d539ab8e61efb6d8055a3e2f85e5325ba1b5a5e1ec604ce91694c",
+  "historical_rng_reset_after_init": true,
+  "torch": "2.10.0+cu126",
+  "reused_sources": {
+    "code/randla_geo_v8_0/runtime.py": "88b58caeb144416190a09c5761d384b3bd68d25dfb8c0bc853cc975e983b6bac",
+    "code/randla_net_baseline/upstream/network/RandLANet.py": "3599819fff631aa85967f9a24699ef3a3e354aa3d03a21fd7381ab2005dee114",
+    "code/randla_net_baseline/upstream/network/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/randla_net_baseline/upstream/network/pytorch_utils.py": "a6eeee714e31c707263ea36bd3abbe982c80d59eadf25f8b889b3fac4f61872c",
+    "code/randla_relation_v8_1/runtime81.py": "714ac4623cb133b0b2c61c399c8aee6e96624369d0d711dba0e86b51d7c025ba",
+    "code/randla_weak_v6/dataset.py": "03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f",
+    "code/randla_weak_v6/evaluate.py": "bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a",
+    "code/randla_weak_v6/losses.py": "6307faaba226cf484572217f6aaad8c8b3db016819662e44ded6ab194a361986",
+    "code/randla_weak_v7/compare_results.py": "1cdf7017828525ef129642af7d1985acacecf75c47f2d3e4b52e26f9a85eb432",
+    "code/randla_weak_v7/dataset.py": "932f67e7214aa94d63357ff43e6e060692d00a51c43c26a5790879ac3a5db7a7",
+    "code/randla_weak_v7/evaluate.py": "acda43be2f997ee1fe6703d01427a80b5f128c1397f082d027a66a395cde6893",
+    "code/randla_weak_v7/reproducibility_check.py": "10eae199346e1d74cb069165fb667ec8d73fa247e4fac1a730a89bd1d3b54048",
+    "code/randla_weak_v7/sampling.py": "5215e7f554a33c183293dedb9a052b30de177b73ea831b5461421c46d7912639",
+    "code/randla_weak_v7/train.py": "a0ad16bb2841a351be13decbc4e671c338a26e67ccaf26ae898c54883bdcee87",
+    "code/randla_weak_v7_1/dynamic_sampling.py": "4fe3ea4065c414402c382329a543b7bea624b73426bc5dbd349063b7cbaff5c2",
+    "code/randla_weak_v7_2/calibrate_batchnorm.py": "9f29d4a90d64f5368b06ccebac9fae44638aa8bc17dbeafab0607fc2aea2aac5",
+    "code/randla_weak_v7_2/evaluate_calibration.py": "2d1a1ecefbe34ddcb2d813a704eadb49c6b29cd5eb401506c3d5e0040796b99f",
+    "code/randla_weak_v7_3/audit_bn_configuration.py": "22531ba995b02c5cf279ab0ae7ac3687ee392c52e606d9f191c475b669449517",
+    "code/randla_weak_v7_3/configure_bn_momentum.py": "6e7eb9949516f5a551456194483af19a93d981d557233f7c67a0acbe38fffc1e",
+    "code/randla_weak_v7_3/evaluate_epoch_calibration.py": "78adb7d019750561fcafff5099a8c16c2a453229db9f3b889938d7c1b84fab7b",
+    "code/randla_weak_v7_3/train_momentum_ablation.py": "930aaa95659a318d4621863c66d3768682c9c6cf933e5640964a1f808e395e49",
+    "code/randla_weak_v7_5/common.py": "014fffdf885454b59e530a97e71813335cffb4234adcab9c253e448abcea3269",
+    "code/randla_weak_v7_multiseed/diagnostics.py": "108da2f72ab37bf4fbef0723274352244afd969f47ce605e40ca24217887569f",
+    "code/randla_weak_v7_multiseed/run.py": "dc2a79ed34c68528f7a563d906f781866aa5aa8761c8059d91c62c2615a07fbb",
+    "code/randla_weak_v9_0/runtime90.py": "6a2e2cb9c054ae68104cd6c78a7d5940fa415b8df3c1ba7bc6f316d75d8f75ee",
+    "code/randla_weak_v9_0/train_long.py": "67a4e2cc7173648a143414f2f5a8a77ae67aa60c0683c1202375c54f3429427d"
+  }
+}

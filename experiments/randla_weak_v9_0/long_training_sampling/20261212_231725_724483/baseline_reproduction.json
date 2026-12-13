@@ -1,0 +1,1657 @@
+{
+  "status": "PASS",
+  "verified_weights": 120,
+  "training": [
+    {
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_001.pt",
+      "reference_sha256": "f9ec531f7c8b4723697ad547efbe6643d5e142cd37259089a8691f812d7a1eaf"
+    },
+    {
+      "seed": 42,
+      "group": "L0",
+      "epoch": 2,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_002.pt",
+      "reference_sha256": "eeab16a3282b278d86adda1afafc297505d694a35427d651426c269baed21b6a"
+    },
+    {
+      "seed": 42,
+      "group": "L0",
+      "epoch": 3,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_003.pt",
+      "reference_sha256": "2723b7f89a19d635a677546d46d538a68bc94ebabeca1e7d5e8af45774a5c898"
+    },
+    {
+      "seed": 42,
+      "group": "L0",
+      "epoch": 4,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_004.pt",
+      "reference_sha256": "c5bdd2bfe8b453c3aac014d7bf70e3b367947744858d70b7d9515b8af8c1b63a"
+    },
+    {
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_005.pt",
+      "reference_sha256": "a59d4bc8a7977396dcebcfecd28cdf1c0a9e9a9e16b5c0f77fdc6bda2fa3cd2a"
+    },
+    {
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "pair_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_001.pt",
+      "reference_sha256": "f9ec531f7c8b4723697ad547efbe6643d5e142cd37259089a8691f812d7a1eaf"
+    },
+    {
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_001.pt",
+      "reference_sha256": "a0d3650fef24005fbb008d17c18b15a4d1f59cc0ed1daa84c3f0f6c1378e28f6"
+    },
+    {
+      "seed": 43,
+      "group": "L0",
+      "epoch": 2,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_002.pt",
+      "reference_sha256": "8d6a6dfbc23fae6c479bfdc9891b77309f7c43c5b7f19f3badd88963aa0fb1b5"
+    },
+    {
+      "seed": 43,
+      "group": "L0",
+      "epoch": 3,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_003.pt",
+      "reference_sha256": "6d90a4df48a59809b2834b34dfc4b001ed9dc22120ea65c5389fbe6926e450db"
+    },
+    {
+      "seed": 43,
+      "group": "L0",
+      "epoch": 4,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_004.pt",
+      "reference_sha256": "38bce6516e93d336535d48c6d5a3297872fa73c601173e5196e6e4bd6cb8d097"
+    },
+    {
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_005.pt",
+      "reference_sha256": "30b2f803fc2a305b5fc999725c3eac874e2d92ab58c0b951d164af28c42d9523"
+    },
+    {
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "pair_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_001.pt",
+      "reference_sha256": "a0d3650fef24005fbb008d17c18b15a4d1f59cc0ed1daa84c3f0f6c1378e28f6"
+    },
+    {
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_001.pt",
+      "reference_sha256": "54cecb43e5f2d2dc329cb4c4e285b83628553b612a6b25bf42cbeeced90120aa"
+    },
+    {
+      "seed": 44,
+      "group": "L0",
+      "epoch": 2,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_002.pt",
+      "reference_sha256": "bafcbbe333b79b96fa3393bcfa19fcd1e7c77ffb389dd48285edf6dd55c83057"
+    },
+    {
+      "seed": 44,
+      "group": "L0",
+      "epoch": 3,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_003.pt",
+      "reference_sha256": "3a6721add17f74a8fa181a8c16ee3b1d7995b6e53c0bfea70e7bc760c23bc2fb"
+    },
+    {
+      "seed": 44,
+      "group": "L0",
+      "epoch": 4,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_004.pt",
+      "reference_sha256": "2e42e7fc23f798c64861fe655a621562779205805afbf80079f29c3df17e2d81"
+    },
+    {
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_005.pt",
+      "reference_sha256": "9ce38d53df521a41013279d6d9fca8250b9a7a8732d952a95007e7be1b974d19"
+    },
+    {
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "loss_exact": true,
+      "full_model_exact": true,
+      "input_target_step_loss_exact": true,
+      "adam_exact": true,
+      "pair_exact": true,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_001.pt",
+      "reference_sha256": "54cecb43e5f2d2dc329cb4c4e285b83628553b612a6b25bf42cbeeced90120aa"
+    }
+  ],
+  "validation": [
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 2,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 3,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 4,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G2",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 42,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 43,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L0",
+      "epoch": 5,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": null
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "0923",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "1116",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    },
+    {
+      "protocol": "G0",
+      "seed": 44,
+      "group": "L1",
+      "epoch": 1,
+      "scope": "2428",
+      "historical_matrix_exact": true,
+      "metrics_exact": true,
+      "l1_matches_l0": true
+    }
+  ],
+  "plans": {
+    "G2": {
+      "scenes": [
+        {
+          "scene": "0923",
+          "method": "G2",
+          "blocks": 1193,
+          "points": 2085685,
+          "scored_once": true,
+          "raw_sha256": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+          "fine_sha256": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+          "plan_sha256": "59b472793e2c4e122783920f264007cd4da4a71d8a86ec3e6524d260a628dfd0",
+          "indices_sha256": "170b8ad27dc9bf7b7923438897f3477cb02797388f89d4c417b11d8df71dfa1b"
+        },
+        {
+          "scene": "1116",
+          "method": "G2",
+          "blocks": 1441,
+          "points": 2312865,
+          "scored_once": true,
+          "raw_sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+          "fine_sha256": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+          "plan_sha256": "b7cc6fbe16b23f4cd86dcc27e22c70b8cc14ef36eebe6f251569f7b0f8d149ff",
+          "indices_sha256": "fd01e8ffbe5b5b100858583ffcc716dfe34b3a3552f05c9a6eb6743fec3d6564"
+        },
+        {
+          "scene": "2428",
+          "method": "G2",
+          "blocks": 1226,
+          "points": 2112699,
+          "scored_once": true,
+          "raw_sha256": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+          "fine_sha256": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74",
+          "plan_sha256": "88091a384eb9ccd7640524fddbdcf6e5125b038e52037b99eac6a14573b93e1c",
+          "indices_sha256": "e69ea8d43b88eec1a5dad55ca78a77a8d6e6647cdffb9bf8a7fec46b95cbf376"
+        }
+      ],
+      "seconds": 21.964997243000198,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_relation_v8_1/context_interaction_ablation/20261211_203827_058402/epoch_metrics_g2.csv",
+      "sha256": "615accdbfd33a0ef837ec0c560295cfd29761b86a1be4665633c4151da5223d8"
+    },
+    "G0": {
+      "scenes": [
+        {
+          "scene": "0923",
+          "method": "G0",
+          "blocks": 510,
+          "points": 2085685,
+          "scored_once": true,
+          "raw_sha256": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+          "fine_sha256": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+          "plan_sha256": "f2fa4d7a87f54983410f9d5fa264e4771e7a196d2968c47447a7635a595de226",
+          "indices_sha256": "5cf6a2c0c0ff578c66c176e6f015102d9463012e338fd1031f0085ec8f096b3b"
+        },
+        {
+          "scene": "1116",
+          "method": "G0",
+          "blocks": 565,
+          "points": 2312865,
+          "scored_once": true,
+          "raw_sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+          "fine_sha256": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+          "plan_sha256": "39830b1a3e7166615bfff6f9412ce324ff8e4f8a72ae3f28c0adebae14e3b95c",
+          "indices_sha256": "ac106632ee136120324088a87f1dddb9bc951e07224ae480bc905835a42bfe5f"
+        },
+        {
+          "scene": "2428",
+          "method": "G0",
+          "blocks": 516,
+          "points": 2112699,
+          "scored_once": true,
+          "raw_sha256": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+          "fine_sha256": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74",
+          "plan_sha256": "bc2425ff2a8a478625f32a775869e1e8bc4b4b8cb7f1be46d510b6bee9edcfbb",
+          "indices_sha256": "2dd2a26f9d121a5d57a1572fbd0c2e4503426d3f0213ba1071d6cffb156df342"
+        }
+      ],
+      "seconds": 10.191364307000185,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_relation_v8_1/context_interaction_ablation/20261211_203827_058402/epoch_metrics_g0.csv",
+      "sha256": "44194adcbc769cb666db4350efbf360d43cc4a2deb0c3d575430befd4159afa5"
+    }
+  },
+  "source_sha256": {
+    "compare_long.py": "214f62c04aa60828c231edb6d8a41acb2dba090ed5db3744135055807268120a",
+    "exposure90.py": "910f523b77a1c153417f7b4cd68c56410ebfed82e88e5f1d52a800d9c25c7df1",
+    "train_long.py": "67a4e2cc7173648a143414f2f5a8a77ae67aa60c0683c1202375c54f3429427d",
+    "evaluate_checkpoints.py": "b4c89b0f0cce30de95da052aa4ba8e2cd668a543cdd69935032e0d1a83d84f04",
+    "runtime90.py": "6a2e2cb9c054ae68104cd6c78a7d5940fa415b8df3c1ba7bc6f316d75d8f75ee",
+    "config.json": "9ba821d5ebe25c7f1e0320d5763191da81c5ce937e0670f070bbba4a048bed5f",
+    "verify_run.py": "2ee72d62118ee6b3019b86561ffc1b10c9265945bf89504f9445a216ee12edab",
+    "build_training_plan.py": "c5c6cb391eeba7a4b39ff4349110870fa6d1f63eb4b6511c00ecccb9aa46518c"
+  },
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-Bu",
+    "code/randla_weak_v9_0/evaluate_checkpoints.py",
+    "20261212_231725_724483"
+  ]
+}

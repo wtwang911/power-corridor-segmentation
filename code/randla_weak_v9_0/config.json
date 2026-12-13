@@ -1,0 +1,39 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "groups": {
+    "L0": "S0",
+    "L1": "S1"
+  },
+  "epochs": 20,
+  "epochs_g2": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    15,
+    20
+  ],
+  "epochs_g0": [
+    1,
+    5,
+    10,
+    15,
+    20
+  ],
+  "primary": "G2 ALL_VAL Epoch 20 foreground_miou",
+  "supervision": "V7-B",
+  "dynamic_center_pool": "V7-A",
+  "bn_momentum": 0.01,
+  "blocks": 252,
+  "raw_training_points": 47908813,
+  "protocol": "RAW",
+  "v71": "experiments/randla_v7_1/dynamic_sampling_ablation/20261209_211052_009400",
+  "v81": "experiments/randla_relation_v8_1/context_interaction_ablation/20261211_203827_058402",
+  "g2_dir": "data/processed/inference_v7_5/20261210_214837_973136"
+}

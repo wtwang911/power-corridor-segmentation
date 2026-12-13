@@ -1,0 +1,57 @@
+[
+  {
+    "seed": 42,
+    "group": "L0",
+    "epoch": 1,
+    "loss_exact": true,
+    "full_model_exact": true,
+    "input_target_step_loss_exact": true,
+    "adam_exact": true,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_001.pt",
+    "reference_sha256": "f9ec531f7c8b4723697ad547efbe6643d5e142cd37259089a8691f812d7a1eaf"
+  },
+  {
+    "seed": 42,
+    "group": "L0",
+    "epoch": 2,
+    "loss_exact": true,
+    "full_model_exact": true,
+    "input_target_step_loss_exact": true,
+    "adam_exact": true,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_002.pt",
+    "reference_sha256": "eeab16a3282b278d86adda1afafc297505d694a35427d651426c269baed21b6a"
+  },
+  {
+    "seed": 42,
+    "group": "L0",
+    "epoch": 3,
+    "loss_exact": true,
+    "full_model_exact": true,
+    "input_target_step_loss_exact": true,
+    "adam_exact": true,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_003.pt",
+    "reference_sha256": "2723b7f89a19d635a677546d46d538a68bc94ebabeca1e7d5e8af45774a5c898"
+  },
+  {
+    "seed": 42,
+    "group": "L0",
+    "epoch": 4,
+    "loss_exact": true,
+    "full_model_exact": true,
+    "input_target_step_loss_exact": true,
+    "adam_exact": true,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_004.pt",
+    "reference_sha256": "c5bdd2bfe8b453c3aac014d7bf70e3b367947744858d70b7d9515b8af8c1b63a"
+  },
+  {
+    "seed": 42,
+    "group": "L0",
+    "epoch": 5,
+    "loss_exact": true,
+    "full_model_exact": true,
+    "input_target_step_loss_exact": true,
+    "adam_exact": true,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_005.pt",
+    "reference_sha256": "a59d4bc8a7977396dcebcfecd28cdf1c0a9e9a9e16b5c0f77fdc6bda2fa3cd2a"
+  }
+]

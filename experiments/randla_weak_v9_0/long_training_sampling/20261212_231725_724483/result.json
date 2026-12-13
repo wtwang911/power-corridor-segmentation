@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "run_id": "20261212_231725_724483",
+  "primary": "G2 ALL_VAL Epoch 20 foreground_miou",
+  "runs": 6,
+  "epochs": 120,
+  "updates_per_run": 5040,
+  "checkpoints": 120,
+  "validation_g2": 48,
+  "validation_g0": 30,
+  "scoped_metrics": 390,
+  "uses_test": false,
+  "uses_n2": false,
+  "training_from_scratch": true,
+  "supervision": "TASP-4A E2",
+  "code_sha256": {
+    "compare_long.py": "214f62c04aa60828c231edb6d8a41acb2dba090ed5db3744135055807268120a",
+    "exposure90.py": "910f523b77a1c153417f7b4cd68c56410ebfed82e88e5f1d52a800d9c25c7df1",
+    "train_long.py": "67a4e2cc7173648a143414f2f5a8a77ae67aa60c0683c1202375c54f3429427d",
+    "evaluate_checkpoints.py": "b4c89b0f0cce30de95da052aa4ba8e2cd668a543cdd69935032e0d1a83d84f04",
+    "runtime90.py": "6a2e2cb9c054ae68104cd6c78a7d5940fa415b8df3c1ba7bc6f316d75d8f75ee",
+    "config.json": "9ba821d5ebe25c7f1e0320d5763191da81c5ce937e0670f070bbba4a048bed5f",
+    "verify_run.py": "2ee72d62118ee6b3019b86561ffc1b10c9265945bf89504f9445a216ee12edab",
+    "build_training_plan.py": "c5c6cb391eeba7a4b39ff4349110870fa6d1f63eb4b6511c00ecccb9aa46518c"
+  },
+  "config_sha256": "a2c2534715cd73a97ca1a0b6d6789cc24497ade08d421cee907e138e0b6b0e3b",
+  "manifest_sha256": "07f49f7503054e3c55feea83dea414010b36c9c4b8cdfec77e86ab5d66813d5f",
+  "sampling_sha256": "7fdabf44145d539ab8e61efb6d8055a3e2f85e5325ba1b5a5e1ec604ce91694c",
+  "data": "/home/wwt/projects/power-corridor/data/processed/sampling_v9_0/20261212_231725_724483",
+  "output": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_0/long_training_sampling/20261212_231725_724483",
+  "primary_stats": [
+    {
+      "protocol": "G2",
+      "scope": "ALL_VAL",
+      "epoch": 20,
+      "metric": "foreground_miou",
+      "group": "L0",
+      "mean": 0.39268087321003414,
+      "sample_std": 0.044430767434634894,
+      "n": 3
+    },
+    {
+      "protocol": "G2",
+      "scope": "ALL_VAL",
+      "epoch": 20,
+      "metric": "foreground_miou",
+      "group": "L1",
+      "mean": 0.2386710538698131,
+      "sample_std": 0.13365137696799467,
+      "n": 3
+    }
+  ]
+}

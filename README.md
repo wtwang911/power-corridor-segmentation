@@ -28,6 +28,7 @@
 | [V8.0 全场景几何输入](experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/summary.md) | XYZ、K64 及多尺度 PCA 的同种子双协议对照 |
 | [V8.0-R 逐轮补评](experiments/randla_geo_v8_0/geometry_epoch_reassessment/20261211_202830_644311/summary.md) | F2 前四轮 G2 平均收益为正，固定末轮收益不稳定，保留为长程复核候选 |
 | [V8.1 语义上下文交互](experiments/randla_relation_v8_1/context_interaction_ablation/20261211_203827_058402/summary.md) | R1、R2 末轮 G2 均低于 XYZ，保留原网络、TASP-4A 和冻结 G2 作为主对照 |
+| [V9.0 长程训练与动态采样](experiments/randla_weak_v9_0/long_training_sampling/20261212_231725_724483/interpretation.md) | TASP-4A、XYZ、BN 0.01。预设第 20 轮 G2 以固定采样领先，保留 L0 |
 | [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
 
 自 TASP-2B 起，1116 用于主要拓扑结构开发，2428 用于稀疏设施辅助开发。实际点云观察显示 0923 无真实杆塔，只有少量路灯和高度碎片化的导线，适合评价结构缺失及背景干扰。0923 曾参与方法开发，继续按冻结参数评估。报告同时列出三个场景、`TOPOLOGY_DEV`（1116+2428）和 `ALL_VAL`（三个原验证场景）。原冻结数据划分继续沿用。
