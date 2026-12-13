@@ -1,0 +1,43 @@
+{
+  "baseline_run": "20261212_231725_724483",
+  "tag": "randla-v9.0-long-training",
+  "groups": {
+    "W0": "V9.0 L0 reused",
+    "W1": "sqrt(n_background/n_class)"
+  },
+  "expected_events": [
+    925670,
+    46903,
+    26267,
+    33352
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 20,
+  "epochs_g2": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    15,
+    20
+  ],
+  "epochs_g0": [
+    1,
+    5,
+    10,
+    15,
+    20
+  ],
+  "primary": "G2 ALL_VAL Epoch 20 foreground_miou",
+  "sampler": "S0",
+  "supervision": "V7-B",
+  "ignore": 255,
+  "confidence_weighting": false,
+  "n2": false
+}

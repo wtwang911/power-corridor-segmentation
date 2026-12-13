@@ -1,0 +1,306 @@
+{
+  "metrics": {
+    "confusion_matrix": [
+      [
+        6419517,
+        8276,
+        290
+      ],
+      [
+        13437,
+        8459,
+        2391
+      ],
+      [
+        4032,
+        19133,
+        35471
+      ]
+    ],
+    "gt_counts": [
+      6428083,
+      24287,
+      58636
+    ],
+    "pred_counts": [
+      6436986,
+      35868,
+      38152
+    ],
+    "valid_points": 6511006,
+    "oa": 0.9926955988060832,
+    "miou": 0.5793586788572265,
+    "foreground_miou": 0.3710576280880722,
+    "classes": {
+      "Background": {
+        "precision": 0.9972861522457871,
+        "recall": 0.9986674098638739,
+        "f1": 0.9979763031197112,
+        "iou": 0.9959607803955348
+      },
+      "Tower": {
+        "precision": 0.23583695773391325,
+        "recall": 0.34829332564746573,
+        "f1": 0.281240129665032,
+        "iou": 0.16362968121324667
+      },
+      "Line": {
+        "precision": 0.9297284546026421,
+        "recall": 0.6049355344839348,
+        "f1": 0.7329627639790056,
+        "iou": 0.5784855749628978
+      }
+    },
+    "errors": {
+      "background_to_tower": 8276,
+      "background_to_line": 290,
+      "tower_to_line": 2391,
+      "line_to_tower": 19133
+    },
+    "topology_dev": {
+      "confusion_matrix": [
+        [
+          4337165,
+          5862,
+          265
+        ],
+        [
+          13437,
+          8459,
+          2391
+        ],
+        [
+          3313,
+          19133,
+          35471
+        ]
+      ],
+      "gt_counts": [
+        4343292,
+        24287,
+        57917
+      ],
+      "pred_counts": [
+        4353915,
+        33454,
+        38127
+      ],
+      "valid_points": 4425496,
+      "oa": 0.9899670003091179,
+      "miou": 0.5839962638876158,
+      "foreground_miou": 0.3786178797336431,
+      "classes": {
+        "Background": {
+          "precision": 0.9961528876884367,
+          "recall": 0.9985893188853063,
+          "f1": 0.9973696153259316,
+          "iou": 0.9947530321955614
+        },
+        "Tower": {
+          "precision": 0.25285466610868657,
+          "recall": 0.34829332564746573,
+          "f1": 0.29299804298505394,
+          "iou": 0.17164481960959377
+        },
+        "Line": {
+          "precision": 0.9303380806252787,
+          "recall": 0.6124453959977209,
+          "f1": 0.7386406230477698,
+          "iou": 0.5855909398576924
+        }
+      },
+      "errors": {
+        "background_to_tower": 5862,
+        "background_to_line": 265,
+        "tower_to_line": 2391,
+        "line_to_tower": 19133
+      }
+    },
+    "by_scene": {
+      "0923": {
+        "confusion_matrix": [
+          [
+            2082352,
+            2414,
+            25
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            719,
+            0,
+            0
+          ]
+        ],
+        "gt_counts": [
+          2084791,
+          0,
+          719
+        ],
+        "pred_counts": [
+          2083071,
+          2414,
+          25
+        ],
+        "valid_points": 2085510,
+        "oa": 0.9984857420966574,
+        "miou": 0.3328285806988858,
+        "foreground_miou": 0.0,
+        "classes": {
+          "Background": {
+            "precision": 0.9996548365370167,
+            "recall": 0.9988300985566418,
+            "f1": 0.9992422973697306,
+            "iou": 0.9984857420966574
+          },
+          "Tower": {
+            "precision": 0.0,
+            "recall": null,
+            "f1": 0.0,
+            "iou": 0.0
+          },
+          "Line": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "iou": 0.0
+          }
+        },
+        "errors": {
+          "background_to_tower": 2414,
+          "background_to_line": 25,
+          "tower_to_line": 0,
+          "line_to_tower": 0
+        }
+      },
+      "1116": {
+        "confusion_matrix": [
+          [
+            2234315,
+            889,
+            231
+          ],
+          [
+            12872,
+            6678,
+            2391
+          ],
+          [
+            3229,
+            16846,
+            35400
+          ]
+        ],
+        "gt_counts": [
+          2235435,
+          21941,
+          55475
+        ],
+        "pred_counts": [
+          2250416,
+          24413,
+          38022
+        ],
+        "valid_points": 2312851,
+        "oa": 0.9842367709809235,
+        "miou": 0.589996854805821,
+        "foreground_miou": 0.38881956039038157,
+        "classes": {
+          "Background": {
+            "precision": 0.9928453228203141,
+            "recall": 0.9994989789459322,
+            "f1": 0.9961610405695597,
+            "iou": 0.9923514436366996
+          },
+          "Tower": {
+            "precision": 0.273542784581985,
+            "recall": 0.3043616972790666,
+            "f1": 0.2881304741769858,
+            "iou": 0.1683133380381087
+          },
+          "Line": {
+            "precision": 0.9310399242543791,
+            "recall": 0.6381252816584047,
+            "f1": 0.7572435479213236,
+            "iou": 0.6093257827426545
+          }
+        },
+        "errors": {
+          "background_to_tower": 889,
+          "background_to_line": 231,
+          "tower_to_line": 2391,
+          "line_to_tower": 16846
+        }
+      },
+      "2428": {
+        "confusion_matrix": [
+          [
+            2102850,
+            4973,
+            34
+          ],
+          [
+            565,
+            1781,
+            0
+          ],
+          [
+            84,
+            2287,
+            71
+          ]
+        ],
+        "gt_counts": [
+          2107857,
+          2346,
+          2442
+        ],
+        "pred_counts": [
+          2103499,
+          9041,
+          105
+        ],
+        "valid_points": 2112645,
+        "oa": 0.9962402580651268,
+        "miou": 0.4037992566300141,
+        "foreground_miou": 0.10704011897518279,
+        "classes": {
+          "Background": {
+            "precision": 0.999691466456604,
+            "recall": 0.9976246016688988,
+            "f1": 0.9986569646451167,
+            "iou": 0.9973175319396768
+          },
+          "Tower": {
+            "precision": 0.19699148324300408,
+            "recall": 0.7591645353793691,
+            "f1": 0.3128128567664881,
+            "iou": 0.18540495523631065
+          },
+          "Line": {
+            "precision": 0.6761904761904762,
+            "recall": 0.029074529074529076,
+            "f1": 0.055751864939144094,
+            "iou": 0.028675282714054926
+          }
+        },
+        "errors": {
+          "background_to_tower": 4973,
+          "background_to_line": 34,
+          "tower_to_line": 0,
+          "line_to_tower": 2287
+        }
+      }
+    }
+  },
+  "weight": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_1/class_balanced_loss/20261213_144446_485554/seed_43/W1/epoch_002.pt",
+  "sha256": "eafcde5b622d50c11e6c6ded8a3f0b2ec614741ca6415a81850ee7d537734b4d",
+  "state": {
+    "state_sha256": "d3f5a1ae9fabcf046c55cbde4cc5a4b350467f9fc0c2fb6c7b3855ce3c7aeb2b",
+    "params_sha256": "f0297e9dafd9a2e39905bbbada2111bfff8e13fb484bd0e57af0f563f37bef41",
+    "bn_sha256": "4f1a9c7da54a370a83fe9df03075bb5f7fc2ad7f9acaac7b67a9415f127a8fdd"
+  }
+}

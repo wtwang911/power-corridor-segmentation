@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "new_g2": 24,
+  "new_g0": 15,
+  "reused_g2": 24,
+  "reused_g0": 15,
+  "W0_metrics_recomputed": true,
+  "model_and_bn_unchanged": true,
+  "plans": {
+    "G2": {
+      "scenes": [
+        {
+          "scene": "0923",
+          "method": "G2",
+          "blocks": 1193,
+          "points": 2085685,
+          "scored_once": true,
+          "raw_sha256": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+          "fine_sha256": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+          "plan_sha256": "59b472793e2c4e122783920f264007cd4da4a71d8a86ec3e6524d260a628dfd0",
+          "indices_sha256": "170b8ad27dc9bf7b7923438897f3477cb02797388f89d4c417b11d8df71dfa1b"
+        },
+        {
+          "scene": "1116",
+          "method": "G2",
+          "blocks": 1441,
+          "points": 2312865,
+          "scored_once": true,
+          "raw_sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+          "fine_sha256": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+          "plan_sha256": "b7cc6fbe16b23f4cd86dcc27e22c70b8cc14ef36eebe6f251569f7b0f8d149ff",
+          "indices_sha256": "fd01e8ffbe5b5b100858583ffcc716dfe34b3a3552f05c9a6eb6743fec3d6564"
+        },
+        {
+          "scene": "2428",
+          "method": "G2",
+          "blocks": 1226,
+          "points": 2112699,
+          "scored_once": true,
+          "raw_sha256": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+          "fine_sha256": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74",
+          "plan_sha256": "88091a384eb9ccd7640524fddbdcf6e5125b038e52037b99eac6a14573b93e1c",
+          "indices_sha256": "e69ea8d43b88eec1a5dad55ca78a77a8d6e6647cdffb9bf8a7fec46b95cbf376"
+        }
+      ],
+      "blocks": 3860,
+      "seconds": 21.22522168200021
+    },
+    "G0": {
+      "scenes": [
+        {
+          "scene": "0923",
+          "method": "G0",
+          "blocks": 510,
+          "points": 2085685,
+          "scored_once": true,
+          "raw_sha256": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+          "fine_sha256": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+          "plan_sha256": "f2fa4d7a87f54983410f9d5fa264e4771e7a196d2968c47447a7635a595de226",
+          "indices_sha256": "5cf6a2c0c0ff578c66c176e6f015102d9463012e338fd1031f0085ec8f096b3b"
+        },
+        {
+          "scene": "1116",
+          "method": "G0",
+          "blocks": 565,
+          "points": 2312865,
+          "scored_once": true,
+          "raw_sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+          "fine_sha256": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+          "plan_sha256": "39830b1a3e7166615bfff6f9412ce324ff8e4f8a72ae3f28c0adebae14e3b95c",
+          "indices_sha256": "ac106632ee136120324088a87f1dddb9bc951e07224ae480bc905835a42bfe5f"
+        },
+        {
+          "scene": "2428",
+          "method": "G0",
+          "blocks": 516,
+          "points": 2112699,
+          "scored_once": true,
+          "raw_sha256": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+          "fine_sha256": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74",
+          "plan_sha256": "bc2425ff2a8a478625f32a775869e1e8bc4b4b8cb7f1be46d510b6bee9edcfbb",
+          "indices_sha256": "2dd2a26f9d121a5d57a1572fbd0c2e4503426d3f0213ba1071d6cffb156df342"
+        }
+      ],
+      "blocks": 1591,
+      "seconds": 13.02282600799981
+    }
+  },
+  "code_sha256": {
+    "audit_block_weights.py": "e65284c7ef907bd184f7706a1fc9731910529b7deb76bdbe3757c0b808a206ad",
+    "audit_loss_weights.py": "ad2f82df4f5d0aef270bf35ed1eb0e08edad749d5b6d939bae3c228a70ce82d3",
+    "class_balanced_loss.py": "4a5c8751bd35e53e5306c25c1dac9155f33fa1bad6b485098ab9a94e490fea75",
+    "compare_weighted.py": "e16a2c3de8309da0334e1482b4b7b72a87666eb49704c0f7511899d750baf968",
+    "config.json": "84e954edcb4623ae3168984da6fdd719dc55710a305b750265406599e00ec4da",
+    "evaluate_weighted.py": "5a4dccdb62ba8a1607255c6d6a5792e82911400a2c9a09f41ea4faae9657840b",
+    "runtime91.py": "9ca6c7dea934f977258a2c7f14082204d36f663d6e72bf84112c32f44e899df7",
+    "train_weighted.py": "cef3c1f6ec5d56d2f63a8181be82bb98d691d4433751460cc4d8e4c25c1ee1e0",
+    "verify_weighted.py": "ee450847e879a1e689322cbe6c4ed07f6f344e6b0aa2385977fdc844151f7ec1"
+  },
+  "graph_vs_eager_probes": 351,
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-Bu",
+    "code/randla_weak_v9_1/evaluate_weighted.py",
+    "20261213_144446_485554"
+  ]
+}

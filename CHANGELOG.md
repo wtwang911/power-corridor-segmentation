@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-13 · randla-v9.1-class-balanced-loss
+
+- 归档 [V9.1 代码](code/randla_weak_v9_1/README.md)、[运行记录](experiments/randla_weak_v9_1/class_balanced_loss/20261213_144446_485554/summary.md)、损失验收、逐块审计和配对统计。60 份新增检查点与 60 份引用检查点保留在本地。
+- G2 第 4 轮 W1 前景 mIoU 达 50.3598%，第 20 轮却从 W0 的 39.2681% 降至 29.9701%。不采用这一类别权重，后续对照沿用 V9.0 L0。
+
 ## 2026-12-13 · randla-v9.0-long-training
 
 - [V9.0 结果](experiments/randla_weak_v9_0/long_training_sampling/20261212_231725_724483/summary.md) 包含 6 次 20 轮训练、48 次 G2、30 次 G0 和 120 份检查点的本地校验清单。保留首次计划生成中断记录。

@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "unit_weights_e2_loss_and_grad_exact": true,
+  "ignore_invariant": true,
+  "ignore_gradient_zero": true,
+  "single_class_tests": 3,
+  "zero_denominator_error": "当前批次没有有效监督点",
+  "loss": 0.4579940736293793,
+  "manual_fp64": 0.4579940864469969,
+  "analytic_gradient_pass": true,
+  "finite": true,
+  "ones": [
+    {
+      "step": 1,
+      "loss": 1.3050895929336548,
+      "grad": 2.577669382095337
+    },
+    {
+      "step": 2,
+      "loss": 1.2801737785339355,
+      "grad": 2.6721506118774414
+    },
+    {
+      "step": 3,
+      "loss": 1.163622498512268,
+      "grad": 2.1703014373779297
+    }
+  ],
+  "W1": [
+    {
+      "step": 1,
+      "loss": 1.3050895929336548,
+      "grad": 2.577669382095337
+    },
+    {
+      "step": 2,
+      "loss": 1.2801737785339355,
+      "grad": 2.6721506118774414
+    },
+    {
+      "step": 3,
+      "loss": 1.2293540239334106,
+      "grad": 3.1654016971588135
+    }
+  ]
+}

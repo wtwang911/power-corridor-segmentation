@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "pairing": [
+    {
+      "seed": 42,
+      "model": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+      "steps": 5040,
+      "order_exact": true,
+      "weights": 20
+    },
+    {
+      "seed": 43,
+      "model": "64862ea8c1b807dd91b6910d1c5c4efad4d42a23330e91a09af22e11993e7e54",
+      "steps": 5040,
+      "order_exact": true,
+      "weights": 20
+    },
+    {
+      "seed": 44,
+      "model": "6441317eb1e498a6616f7ccfc5bc58b3059ad2079b66ca73115421d5dd56d642",
+      "steps": 5040,
+      "order_exact": true,
+      "weights": 20
+    }
+  ],
+  "shared_blocks": 252,
+  "verified_raw_steps": 15120,
+  "all_weight_files": 120,
+  "planned_full_scene_evaluations": 78,
+  "scoped_records": 390,
+  "paired_fixed_rows": 5460,
+  "bn_rows": 4320,
+  "source_sha256": {
+    "audit_block_weights.py": "e65284c7ef907bd184f7706a1fc9731910529b7deb76bdbe3757c0b808a206ad",
+    "audit_loss_weights.py": "ad2f82df4f5d0aef270bf35ed1eb0e08edad749d5b6d939bae3c228a70ce82d3",
+    "class_balanced_loss.py": "4a5c8751bd35e53e5306c25c1dac9155f33fa1bad6b485098ab9a94e490fea75",
+    "compare_weighted.py": "e16a2c3de8309da0334e1482b4b7b72a87666eb49704c0f7511899d750baf968",
+    "config.json": "84e954edcb4623ae3168984da6fdd719dc55710a305b750265406599e00ec4da",
+    "evaluate_weighted.py": "5a4dccdb62ba8a1607255c6d6a5792e82911400a2c9a09f41ea4faae9657840b",
+    "runtime91.py": "9ca6c7dea934f977258a2c7f14082204d36f663d6e72bf84112c32f44e899df7",
+    "train_weighted.py": "cef3c1f6ec5d56d2f63a8181be82bb98d691d4433751460cc4d8e4c25c1ee1e0",
+    "verify_weighted.py": "ee450847e879a1e689322cbe6c4ed07f6f344e6b0aa2385977fdc844151f7ec1"
+  }
+}
