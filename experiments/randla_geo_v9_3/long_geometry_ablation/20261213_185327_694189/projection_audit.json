@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "models": 120,
+  "training_events": 1032192,
+  "blocks": 252,
+  "independent_eval": true,
+  "parameters_unchanged": true,
+  "updates": 0,
+  "points_per_first_block_check": 4096,
+  "method": "RMS of Xg Wg before bias/BN, signed projection <Xg Wg, XW> / ||XW||^2, float64",
+  "M0_channel_gradients": "not available in historical records",
+  "code_sha256": {
+    "audit_geometry_cache.py": "12397a764e3cb31f391d871d963b4bd11832104f2eb4e4b13ecdceb5259372c1",
+    "compare_geometry_long.py": "ad9b9f3f4fa8cc9c4da7b0134167ca36769d7562d2f5df5d0684f0c2bb7d5227",
+    "config.json": "4e013e0563a9abd4b79522d5af36502819605e08deeb451f0011efd9608f719e",
+    "evaluate_geometry_long.py": "ad267d7963508e84070931f1605e571fad732b3f552be490fe913b15bac9c5d0",
+    "probe_projection.py": "cf094ce9c9b68de9c5c8114998c6b57741e61843666557596f1cb04f1010a77c",
+    "runtime93.py": "ae77d60492d4320453781e39a274e5f3b1f200aac4140e84853cf047194b5201",
+    "train_geometry_long.py": "ade881af72e092f780599189d7e99a036e98b526e1d38e08f19ac383da2d93db",
+    "verify_geometry_long.py": "d9ccfcb71962d952d1853662e31a8d61caab5e0e791cfcdbfa413ea480636ba1"
+  },
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-Bu",
+    "code/randla_geo_v9_3/probe_projection.py",
+    "20261213_185327_694189"
+  ]
+}

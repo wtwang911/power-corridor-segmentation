@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "trajectories": [
+    {
+      "seed": 42,
+      "order_matches": 5040,
+      "inputs_and_supervision": 5040,
+      "first_F2_losses_exact": 1260,
+      "same_shape_tensors": 225
+    },
+    {
+      "seed": 43,
+      "order_matches": 5040,
+      "inputs_and_supervision": 5040,
+      "first_F2_losses_exact": 1260,
+      "same_shape_tensors": 225
+    },
+    {
+      "seed": 44,
+      "order_matches": 5040,
+      "inputs_and_supervision": 5040,
+      "first_F2_losses_exact": 1260,
+      "same_shape_tensors": 225
+    }
+  ],
+  "models": 120,
+  "historical_F2": 15,
+  "cache_files": 24,
+  "exact_reproduction_scopes": 150,
+  "paired_rows": 7140,
+  "scoped_metrics": 390,
+  "BN_records": 4320,
+  "test_data_used": false
+}

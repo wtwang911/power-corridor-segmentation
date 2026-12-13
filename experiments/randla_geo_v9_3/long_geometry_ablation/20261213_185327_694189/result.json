@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "run_id": "20261213_185327_694189",
+  "primary": "G2 ALL_VAL Epoch 20 foreground_miou",
+  "new_runs": 3,
+  "reused": 3,
+  "epochs": 20,
+  "optimizer_updates_per_run": 5040,
+  "training_updates": 15120,
+  "new_checkpoints": 60,
+  "reused_checkpoints": 60,
+  "new_g2": 24,
+  "new_g0": 15,
+  "historical_F2_G0_replays": 9,
+  "uses_test": false,
+  "n2": false,
+  "code_sha256": {
+    "audit_geometry_cache.py": "12397a764e3cb31f391d871d963b4bd11832104f2eb4e4b13ecdceb5259372c1",
+    "compare_geometry_long.py": "ad9b9f3f4fa8cc9c4da7b0134167ca36769d7562d2f5df5d0684f0c2bb7d5227",
+    "config.json": "4e013e0563a9abd4b79522d5af36502819605e08deeb451f0011efd9608f719e",
+    "evaluate_geometry_long.py": "ad267d7963508e84070931f1605e571fad732b3f552be490fe913b15bac9c5d0",
+    "probe_projection.py": "cf094ce9c9b68de9c5c8114998c6b57741e61843666557596f1cb04f1010a77c",
+    "runtime93.py": "ae77d60492d4320453781e39a274e5f3b1f200aac4140e84853cf047194b5201",
+    "train_geometry_long.py": "ade881af72e092f780599189d7e99a036e98b526e1d38e08f19ac383da2d93db",
+    "verify_geometry_long.py": "d9ccfcb71962d952d1853662e31a8d61caab5e0e791cfcdbfa413ea480636ba1"
+  },
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-Bu",
+    "code/randla_geo_v9_3/verify_geometry_long.py",
+    "20261213_185327_694189"
+  ],
+  "primary_stats": [
+    {
+      "protocol": "G2",
+      "scope": "ALL_VAL",
+      "epoch": 20,
+      "metric": "foreground_miou",
+      "group": "M0",
+      "mean": 0.39268087321003414,
+      "sample_std": 0.044430767434634894,
+      "n": 3
+    },
+    {
+      "protocol": "G2",
+      "scope": "ALL_VAL",
+      "epoch": 20,
+      "metric": "foreground_miou",
+      "group": "M1",
+      "mean": 0.38809253692376827,
+      "sample_std": 0.14074838792896452,
+      "n": 3
+    }
+  ],
+  "hashes": {
+    "config.json": "d8cfc1c80a518beb590dc1ab6f76faeab7719885689bbb7412ad0dff54893875",
+    "baseline_run_reference.json": "450a506dadb49d0722e49f3a3ed1cbe4b2aa521257d08241f1d24c0498d3ff99",
+    "baseline_reproduction.json": "c837669e2cad3dd6b1d40a0612a9888ce11de5a1111850782beaf4e88a75b247",
+    "verification_audit.json": "36d912bd7476822f0fe0a68c214db5bcaf1abf2ed2f4de790d20346a51a891ab",
+    "geometry_cache_audit.json": "a6c87685458ff38e3bc712ee028c887d66c1984d2f1d3e43bf8eb91d706ae9c3",
+    "feature_alignment_audit.json": "7215e2665a521512e6b724cce83e10cf2087d919b6ddc2b89077ee42675a31e8",
+    "checkpoint_manifest.csv": "08eb2cae6176edb20bc474685fa260c2cad82949d4b253c2261c72834c1811b4"
+  }
+}

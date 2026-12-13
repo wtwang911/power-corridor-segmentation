@@ -1,0 +1,19 @@
+{
+  "baseline_run":"20261212_231725_724483",
+  "baseline_tag":"randla-v9.0-long-training",
+  "v80_run":"20261211_185654_436716",
+  "v80r_run":"20261211_202830_644311",
+  "v80r_tag":"randla-v8.1-semantic-context",
+  "groups":{"M0":"V9.0 L0","M1":"V8.0 F2 from scratch"},
+  "seeds":[42,43,44],
+  "epochs":20,
+  "epochs_g2":[1,2,3,4,5,10,15,20],
+  "epochs_g0":[1,5,10,15,20],
+  "primary":"G2 ALL_VAL Epoch 20 foreground_miou",
+  "supervision":"V7-B",
+  "training":"S0, E2, FP32, BN 0.01",
+  "scales":[16,32,64],
+  "features":["linearity","planarity","scattering","verticality","height_range","neighbor_radius"],
+  "probe":"all 252 fixed training blocks, isolated fc0.conv copy, before bias and BN",
+  "n2":false
+}

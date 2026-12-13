@@ -1,0 +1,242 @@
+[
+  {
+    "seed": 42,
+    "group": "M1",
+    "epoch": 1,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_001.pt",
+    "sha256": "26a6736c30d877034278c260bff3fde5ae190492c95f1893ce2be1f88ea77146"
+  },
+  {
+    "seed": 42,
+    "group": "M1",
+    "epoch": 2,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_002.pt",
+    "sha256": "8681509b8ed02ed4d61f00f6ab46d0a02146cc525fc635c8bdb32184d395acf2"
+  },
+  {
+    "seed": 42,
+    "group": "M1",
+    "epoch": 3,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_003.pt",
+    "sha256": "8ab878a70dbebadb074cecf4d056f49ccf5ea440e9cf5fbbe97ff17cf014421d"
+  },
+  {
+    "seed": 42,
+    "group": "M1",
+    "epoch": 4,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_004.pt",
+    "sha256": "56aa48d90d17335d192b457e31d0f07e1b7f6a86afdf972faf7e07cfaa150c56"
+  },
+  {
+    "seed": 42,
+    "group": "M1",
+    "epoch": 5,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_42/F2/epoch_005.pt",
+    "sha256": "c309e7392544c45819ed751323881c65bd07666c9a56954d3a800d5f28d1044b"
+  },
+  {
+    "seed": 43,
+    "group": "M1",
+    "epoch": 1,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_001.pt",
+    "sha256": "5bd9226694bb48a3d4a5777a4f50313ec46df1a5477dfa00932a554dc95aa4ff"
+  },
+  {
+    "seed": 43,
+    "group": "M1",
+    "epoch": 2,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_002.pt",
+    "sha256": "87cc135f403927706a72b719d49c55bd936a7a134ab8f037e953689b606aebf7"
+  },
+  {
+    "seed": 43,
+    "group": "M1",
+    "epoch": 3,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_003.pt",
+    "sha256": "e748f4dfb259f9c4461269bd7f74ef35eeadb88e6fc2b511014c92dfd5b80a85"
+  },
+  {
+    "seed": 43,
+    "group": "M1",
+    "epoch": 4,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_004.pt",
+    "sha256": "f983f4bd903d2666ddf6c184cad9cea195e303f03d554dcdc69e83c1897d6905"
+  },
+  {
+    "seed": 43,
+    "group": "M1",
+    "epoch": 5,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_43/F2/epoch_005.pt",
+    "sha256": "fae338307894feda77dbfa2424f217d6164530fc6fc8a43b45dc646890acea4e"
+  },
+  {
+    "seed": 44,
+    "group": "M1",
+    "epoch": 1,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_001.pt",
+    "sha256": "55c86b16efd7bce3faafb586ea8333de13af46fef9eb883028439c4e1afbc016"
+  },
+  {
+    "seed": 44,
+    "group": "M1",
+    "epoch": 2,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_002.pt",
+    "sha256": "16fcfc2a516b6da7737e11406f17f99327cceab5988768aaa7ccd4f7ef434bb4"
+  },
+  {
+    "seed": 44,
+    "group": "M1",
+    "epoch": 3,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_003.pt",
+    "sha256": "ae4c950af8a377ae753989d2008ea2da76f3344c9fbd095c5f0ddc4204545ed5"
+  },
+  {
+    "seed": 44,
+    "group": "M1",
+    "epoch": 4,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_004.pt",
+    "sha256": "d34ea7263f5d5eed5afd6d7a72f60d6486de70f64a72652d9cc6f2e4cea12b73"
+  },
+  {
+    "seed": 44,
+    "group": "M1",
+    "epoch": 5,
+    "exact": {
+      "full_model": true,
+      "Adam": true,
+      "input_target": true,
+      "step_losses": true,
+      "gradients": true,
+      "parameters": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_geo_v8_0/geometry_feature_ablation/20261211_185654_436716/seed_44/F2/epoch_005.pt",
+    "sha256": "d28af5337da0f9890a1229d8e71622b46dd1bcb9bdbee4106db54d6c6923d4b7"
+  }
+]

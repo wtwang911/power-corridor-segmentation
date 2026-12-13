@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-13 · randla-v9.3-long-geometry
+
+- 归档 [V9.3 代码](code/randla_geo_v9_3/README.md)、[长程复核](experiments/randla_geo_v9_3/long_geometry_ablation/20261213_185327_694189/summary.md)、几何缓存审计、首层响应及逐步复现记录。60 份新增检查点与几何缓存仅保存在本地。
+- F2 在预设轮各自择优时三种子均有提升，末轮前景 mIoU 从 39.2681% 降至 38.8093%，后三次均值从 44.1637% 降至 37.6874%。保留 M0 作为基础对照，M1 作为候选。
+
 ## 2026-12-13 · randla-v9.2-confidence-loss
 
 - 归档 [V9.2 代码](code/randla_weak_v9_2/README.md)、[三种子结果](experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583/summary.md)、置信度审计、损失验收和来源分层回放。新增 120 份检查点保留在本地。

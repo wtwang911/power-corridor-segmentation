@@ -1,0 +1,68 @@
+{
+  "42": {
+    "seed": 42,
+    "M0": "604e7e1e58f5081694d9e6aec79000421e3bc50aee1da303d6039fc7d61f6b39",
+    "M1": "26f41adc83ced7ed361daa07fa5666199498a8bc216bf1e970b95b0772e41809",
+    "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+    "rng": {
+      "cpu_rng_sha256": "59f6f61fcca93de48b5c3989b78f2b5c0e31efcb9c68f6009f8e753a6bb7d575",
+      "cuda_rng_sha256": "810b075d9ed47f6f5c4d06c632baa470028778dada059311e9fbfd39a79c0215",
+      "python_rng_sha256": "a52169fac48aa2d80acadd41f776ce38656ab70adc3b32c80c1fb1f0ee56b71f",
+      "numpy_rng_sha256": "02fc13a505f18eb03bcc6b372d339140bc9263d29043dcea7b10fd94351e5b97"
+    },
+    "F2_exact": true,
+    "shared_identical": 225,
+    "extra_zero": true,
+    "xyz_exact": true,
+    "parameters": [
+      1236539,
+      1236683
+    ],
+    "expanded_tensor": "fc0.conv.weight",
+    "order": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8"
+  },
+  "43": {
+    "seed": 43,
+    "M0": "64862ea8c1b807dd91b6910d1c5c4efad4d42a23330e91a09af22e11993e7e54",
+    "M1": "226a2e6162df58d621fdeede01da8f0134212f1c6e534a15f1eeae17557d0902",
+    "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+    "rng": {
+      "cpu_rng_sha256": "df1ef089a52d7fb058ac0c2aa7af319ae96feee6053040b53e215a90f3d9187d",
+      "cuda_rng_sha256": "6ee0b1a6b25c27e7e2067e1ef8c6d3fadf61a6dfc8663c24dae418a86d9c4d57",
+      "python_rng_sha256": "a4514b792ce994268ee4bc77c0c5a3fc24b14400e9ab8d182b1a78f069da0024",
+      "numpy_rng_sha256": "625f376bcc9113411da285cd7455a28698ac46e6972f4f48ce482558270bfa28"
+    },
+    "F2_exact": true,
+    "shared_identical": 225,
+    "extra_zero": true,
+    "xyz_exact": true,
+    "parameters": [
+      1236539,
+      1236683
+    ],
+    "expanded_tensor": "fc0.conv.weight",
+    "order": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8"
+  },
+  "44": {
+    "seed": 44,
+    "M0": "6441317eb1e498a6616f7ccfc5bc58b3059ad2079b66ca73115421d5dd56d642",
+    "M1": "254cf3bd3f43d7b002b17127bb2f91b639875bd8bbc8e09d83d5ce8c047571f9",
+    "adam": "e250c1a9ebf796f2a479e7bac018d3ffc554c9f0f33dc697c810e00f47bcd15b",
+    "rng": {
+      "cpu_rng_sha256": "ba457af0cf6b688a842fe52e81f19515c51447b1bc9479cf48b11dcfae0be077",
+      "cuda_rng_sha256": "075dcdd1b497a973ef504f719d3be974b83192119eb35da8d2a893a19cb81524",
+      "python_rng_sha256": "ff279415ca6d9eb6233011a93f20099063a59999ac6ba4fcd5f149d7d25869d1",
+      "numpy_rng_sha256": "dd90edf2a31425f528d9b0b862768050d543a659b6af0717bf71cb9484fb4122"
+    },
+    "F2_exact": true,
+    "shared_identical": 225,
+    "extra_zero": true,
+    "xyz_exact": true,
+    "parameters": [
+      1236539,
+      1236683
+    ],
+    "expanded_tensor": "fc0.conv.weight",
+    "order": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8"
+  }
+}
