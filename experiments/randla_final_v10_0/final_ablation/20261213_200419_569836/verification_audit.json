@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checkpoints_verified": 300,
+  "new_weights": 120,
+  "steps_per_run": 5040,
+  "paired_groups": 5,
+  "paired_seeds": 3,
+  "paired_slots_per_seed": 5040,
+  "P0_exact_steps": 3780,
+  "P0_exact_epoch_states": 15,
+  "P0_common_G0_scope_checks": 30,
+  "evaluation_rows": 975,
+  "new_G2_scene_predictions_verified": 144,
+  "fixed_epoch_interaction": true,
+  "uses_test": false
+}

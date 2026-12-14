@@ -1,0 +1,374 @@
+{
+  "status": "PASS",
+  "unique_models": 26,
+  "selections": [
+    {
+      "selection": "epoch20",
+      "group": "A0",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.510074843920556
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A0",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.510074843920556
+    },
+    {
+      "selection": "epoch20",
+      "group": "A0",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.30556128028066654
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A0",
+      "seed": 43,
+      "epoch": 4,
+      "foreground_miou": 0.45278112029014905
+    },
+    {
+      "selection": "epoch20",
+      "group": "A0",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.25221921479435316
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A0",
+      "seed": 44,
+      "epoch": 10,
+      "foreground_miou": 0.5221857570963413
+    },
+    {
+      "selection": "epoch20",
+      "group": "A1",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.4202058130946575
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A1",
+      "seed": 42,
+      "epoch": 15,
+      "foreground_miou": 0.5151473860434184
+    },
+    {
+      "selection": "epoch20",
+      "group": "A1",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.34142338549080287
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A1",
+      "seed": 43,
+      "epoch": 5,
+      "foreground_miou": 0.49696299902338253
+    },
+    {
+      "selection": "epoch20",
+      "group": "A1",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.416413421044642
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A1",
+      "seed": 44,
+      "epoch": 10,
+      "foreground_miou": 0.5093748713753575
+    },
+    {
+      "selection": "epoch20",
+      "group": "A2",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.51552231922218
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A2",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.51552231922218
+    },
+    {
+      "selection": "epoch20",
+      "group": "A2",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.30995358592852335
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A2",
+      "seed": 43,
+      "epoch": 4,
+      "foreground_miou": 0.5296042696047736
+    },
+    {
+      "selection": "epoch20",
+      "group": "A2",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.3303105560826929
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A2",
+      "seed": 44,
+      "epoch": 3,
+      "foreground_miou": 0.5411747774927856
+    },
+    {
+      "selection": "epoch20",
+      "group": "A3",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.5285502643066379
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A3",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.5285502643066379
+    },
+    {
+      "selection": "epoch20",
+      "group": "A3",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.2470552781196641
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A3",
+      "seed": 43,
+      "epoch": 4,
+      "foreground_miou": 0.5046347947118562
+    },
+    {
+      "selection": "epoch20",
+      "group": "A3",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.38867206834500284
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A3",
+      "seed": 44,
+      "epoch": 2,
+      "foreground_miou": 0.5404932881814728
+    },
+    {
+      "selection": "epoch20",
+      "group": "A4",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.43770563309238897
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A4",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.43770563309238897
+    },
+    {
+      "selection": "epoch20",
+      "group": "A4",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.45982925397545815
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A4",
+      "seed": 43,
+      "epoch": 4,
+      "foreground_miou": 0.5258114337489239
+    },
+    {
+      "selection": "epoch20",
+      "group": "A4",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.25288547166011643
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A4",
+      "seed": 44,
+      "epoch": 2,
+      "foreground_miou": 0.49419473943053455
+    }
+  ],
+  "replays": [
+    {
+      "seed": 42,
+      "keys": [
+        [
+          "A1",
+          42,
+          15
+        ],
+        [
+          "A1",
+          42,
+          20
+        ],
+        [
+          "A2",
+          42,
+          20
+        ],
+        [
+          "A3",
+          42,
+          20
+        ]
+      ],
+      "exact": true,
+      "status": "PASS",
+      "model_eval": true,
+      "forward_blocks": 3860,
+      "graph_replay_vs_eager_probes": 36,
+      "cuda_graph": true,
+      "seconds": 76.12436947300012,
+      "peak_allocated_mib": 52.53466796875
+    },
+    {
+      "seed": 43,
+      "keys": [
+        [
+          "A1",
+          43,
+          5
+        ],
+        [
+          "A1",
+          43,
+          20
+        ],
+        [
+          "A2",
+          43,
+          4
+        ],
+        [
+          "A2",
+          43,
+          20
+        ],
+        [
+          "A3",
+          43,
+          4
+        ],
+        [
+          "A3",
+          43,
+          20
+        ]
+      ],
+      "exact": true,
+      "status": "PASS",
+      "model_eval": true,
+      "forward_blocks": 3860,
+      "graph_replay_vs_eager_probes": 54,
+      "cuda_graph": true,
+      "seconds": 106.63307299100006,
+      "peak_allocated_mib": 66.0400390625
+    },
+    {
+      "seed": 44,
+      "keys": [
+        [
+          "A1",
+          44,
+          10
+        ],
+        [
+          "A1",
+          44,
+          20
+        ],
+        [
+          "A2",
+          44,
+          3
+        ],
+        [
+          "A2",
+          44,
+          20
+        ],
+        [
+          "A3",
+          44,
+          2
+        ],
+        [
+          "A3",
+          44,
+          20
+        ]
+      ],
+      "exact": true,
+      "status": "PASS",
+      "model_eval": true,
+      "forward_blocks": 3860,
+      "graph_replay_vs_eager_probes": 54,
+      "cuda_graph": true,
+      "seconds": 104.25662728499992,
+      "peak_allocated_mib": 66.0400390625
+    }
+  ],
+  "plan": [
+    {
+      "scene": "0923",
+      "method": "G2",
+      "blocks": 1193,
+      "points": 2085685,
+      "scored_once": true,
+      "raw_sha256": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+      "fine_sha256": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+      "plan_sha256": "59b472793e2c4e122783920f264007cd4da4a71d8a86ec3e6524d260a628dfd0",
+      "indices_sha256": "170b8ad27dc9bf7b7923438897f3477cb02797388f89d4c417b11d8df71dfa1b"
+    },
+    {
+      "scene": "1116",
+      "method": "G2",
+      "blocks": 1441,
+      "points": 2312865,
+      "scored_once": true,
+      "raw_sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+      "fine_sha256": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+      "plan_sha256": "b7cc6fbe16b23f4cd86dcc27e22c70b8cc14ef36eebe6f251569f7b0f8d149ff",
+      "indices_sha256": "fd01e8ffbe5b5b100858583ffcc716dfe34b3a3552f05c9a6eb6743fec3d6564"
+    },
+    {
+      "scene": "2428",
+      "method": "G2",
+      "blocks": 1226,
+      "points": 2112699,
+      "scored_once": true,
+      "raw_sha256": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+      "fine_sha256": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74",
+      "plan_sha256": "88091a384eb9ccd7640524fddbdcf6e5125b038e52037b99eac6a14573b93e1c",
+      "indices_sha256": "e69ea8d43b88eec1a5dad55ca78a77a8d6e6647cdffb9bf8a7fec46b95cbf376"
+    }
+  ],
+  "model_and_bn_unchanged": true,
+  "local_replays": "/home/wwt/projects/power-corridor/data/processed/inference_v10_1/20261213_205629_049267"
+}

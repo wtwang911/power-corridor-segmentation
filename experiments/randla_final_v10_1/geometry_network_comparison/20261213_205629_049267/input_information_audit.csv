@@ -1,0 +1,20 @@
+method,variant,requires_coarse,uses_xyz,xyz_only_inference,can_reject,uses_fine_for_inference,geometry,training_supervision,notes
+V5,reject,True,True,False,True,False,K64,none,200700 only for foreground
+V5,force_background,True,True,False,False,False,K64,none,200700 only for foreground
+TASP-4A,reject,True,True,False,True,False,K64 + frozen propagation,none,200700 only for foreground
+TASP-4A,force_background,True,True,False,False,False,K64 + frozen propagation,none,200700 only for foreground
+A0,raw,False,True,True,False,False,XYZ only,V5.1,G2 global; apply masks after inference only
+A0,prior_all_candidates,True,True,False,False,False,XYZ only,V5.1,G2 global; apply masks after inference only
+A0,prior_electric_only,True,True,False,False,False,XYZ only,V5.1,G2 global; apply masks after inference only
+A1,raw,False,True,True,False,False,XYZ only,TASP-4A,G2 global; apply masks after inference only
+A1,prior_all_candidates,True,True,False,False,False,XYZ only,TASP-4A,G2 global; apply masks after inference only
+A1,prior_electric_only,True,True,False,False,False,XYZ only,TASP-4A,G2 global; apply masks after inference only
+A2,raw,False,True,True,False,False,XYZ only,TASP-4A,G2 global; apply masks after inference only
+A2,prior_all_candidates,True,True,False,False,False,XYZ only,TASP-4A,G2 global; apply masks after inference only
+A2,prior_electric_only,True,True,False,False,False,XYZ only,TASP-4A,G2 global; apply masks after inference only
+A3,raw,False,True,True,False,False,full scene XYZ K16/32/64,TASP-4A,G2 global; apply masks after inference only
+A3,prior_all_candidates,True,True,False,False,False,full scene XYZ K16/32/64,TASP-4A,G2 global; apply masks after inference only
+A3,prior_electric_only,True,True,False,False,False,full scene XYZ K16/32/64,TASP-4A,G2 global; apply masks after inference only
+A4,raw,False,True,True,False,False,full scene XYZ K16/32/64,TASP-4A,G2 global; apply masks after inference only
+A4,prior_all_candidates,True,True,False,False,False,full scene XYZ K16/32/64,TASP-4A,G2 global; apply masks after inference only
+A4,prior_electric_only,True,True,False,False,False,full scene XYZ K16/32/64,TASP-4A,G2 global; apply masks after inference only

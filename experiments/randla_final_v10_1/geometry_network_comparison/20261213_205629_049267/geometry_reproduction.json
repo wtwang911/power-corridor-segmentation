@@ -1,0 +1,63 @@
+{
+  "gates": {
+    "fraction": 0.5,
+    "topology_target_count": 4174,
+    "topology_cut_count": 4174,
+    "minimum_score": 2.195963904261589,
+    "minimum_score_hex": "0x1.1915586000000p+1"
+  },
+  "masks": {
+    "all_candidates": [
+      200700,
+      200601,
+      200900
+    ],
+    "electric_only": [
+      200700
+    ]
+  },
+  "scenes": {
+    "0923": {
+      "points": 2085685,
+      "raw": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+      "historical_J3": "9aa1a2069015e8571aae8264bef8956b831b6c0d8a27b717df825e331a6a8d90",
+      "historical_4A": "ec73244e69b0a46206b9a1f4a64a6ec1a2106d0a0aecc01961a980ed7fbb673a",
+      "cache_sha256": "88de39f53b27f6e49e85413c13c8922bc2b74eee79195786a7aabe66fff89e5a",
+      "pointwise_exact": true,
+      "added": 13,
+      "valid": 2085510,
+      "fine_sha256": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+      "V5_counts_exact": true,
+      "TASP_4A_matrix_exact": true
+    },
+    "1116": {
+      "points": 2312865,
+      "raw": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+      "historical_J3": "49b0d7e8f298e95ffe47bc77a2793946237375ddd263ac5bfd0a8c55a2592f7a",
+      "historical_4A": "74e662779073f68acddf79897eb3ce723b100b33ee91f2dbd2ac6799f871522c",
+      "cache_sha256": "13fd36a6be3eec2c64d546fae2f144a9af474f99528dea2caf03b6ebc3ee2117",
+      "pointwise_exact": true,
+      "added": 6102,
+      "valid": 2312851,
+      "fine_sha256": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+      "V5_counts_exact": true,
+      "TASP_4A_matrix_exact": true
+    },
+    "2428": {
+      "points": 2112699,
+      "raw": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+      "historical_J3": "9539ae1958c4f8ec0a9acc2040e0da94d4733fa3c443447e2f75c86c6f32f512",
+      "historical_4A": "395a0c258adacd8fdf8c208d2ebab1e1628de1a32d64a0f2c1473b0cd7c001c4",
+      "cache_sha256": "ff60b84017143ba7c306c4406683647421740e72b56321b4a97559efa32e7566",
+      "pointwise_exact": true,
+      "added": 366,
+      "valid": 2112645,
+      "fine_sha256": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74",
+      "V5_counts_exact": true,
+      "TASP_4A_matrix_exact": true
+    }
+  },
+  "test_read": false,
+  "status": "PASS",
+  "all_masks_frozen_before_fine": true
+}

@@ -32,6 +32,8 @@
 | [V9.1 平方根类别加权交叉熵](experiments/randla_weak_v9_1/class_balanced_loss/20261213_144446_485554/interpretation.md) | 第 4 轮三种子均改善，第 20 轮背景误检显著增加，保留 V9.0 L0 等权 CE |
 | [V9.2 伪标签置信度加权对照](experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583/interpretation.md) | C1 提高 1116 的杆塔 IoU，C1、C2 未改善长程综合表现，继续用 C0 等权 CE |
 | [V9.3 多尺度几何输入长程复核](experiments/randla_geo_v9_3/long_geometry_ablation/20261213_185327_694189/interpretation.md) | F2 改善早期表现和 2428 的识别，末轮塔线混淆增加。保留 XYZ 对照和 F2 候选 |
+| [V10.0 组合消融](experiments/randla_final_v10_0/final_ablation/20261213_200419_569836/summary.md) | 当前正式方法候选 A1 使用 TASP-4A、XYZ、等权 CE。A0 为原始监督对照，A2–A4 为消融 |
+| [V10.1 几何与网络公平性审计](experiments/randla_final_v10_1/geometry_network_comparison/20261213_205629_049267/comparison_review.md) | 几何法依赖粗语义，网络原始推理只用 XYZ 或其派生量。分开报告拒绝、候选子集和额外先验 |
 | [算法路线](docs/research_plan.md) | V0–V7 阶段及评估边界 |
 
 自 TASP-2B 起，1116 用于主要拓扑结构开发，2428 用于稀疏设施辅助开发。实际点云观察显示 0923 无真实杆塔，只有少量路灯和高度碎片化的导线，适合评价结构缺失及背景干扰。0923 曾参与方法开发，继续按冻结参数评估。报告同时列出三个场景、`TOPOLOGY_DEV`（1116+2428）和 `ALL_VAL`（三个原验证场景）。原冻结数据划分继续沿用。

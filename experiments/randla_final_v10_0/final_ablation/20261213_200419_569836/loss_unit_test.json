@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "tests": {
+    "all_ones_exact": true,
+    "ignore_gradient_zero": true,
+    "single_and_absent_classes": true,
+    "zero_mass_rejected": true,
+    "mixed": [
+      [
+        1.0,
+        1.0,
+        0.5,
+        0.0,
+        0.5
+      ]
+    ],
+    "loss": 0.4533107280731201,
+    "manual": 0.45331072895482755,
+    "analytic_gradient": true
+  },
+  "checks": [
+    {
+      "slot": 2,
+      "loss": 1.2735825777053833,
+      "gradient_l2": 2.4158029556274414,
+      "manual": 1.2735825445191153
+    },
+    {
+      "slot": 3,
+      "loss": 1.199131727218628,
+      "gradient_l2": 3.0035624504089355,
+      "manual": 1.199131604544886
+    },
+    {
+      "slot": 4,
+      "loss": 1.1187641620635986,
+      "gradient_l2": 2.7213971614837646,
+      "manual": 1.1187641091060787
+    }
+  ],
+  "discarded": true
+}

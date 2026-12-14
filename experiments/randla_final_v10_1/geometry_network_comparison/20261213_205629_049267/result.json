@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "run_id": "20261213_205629_049267",
+  "V10_0": "/home/wwt/projects/power-corridor/experiments/randla_final_v10_0/final_ablation/20261213_200419_569836",
+  "reference_masks_exact": true,
+  "geometry_ignore_test": true,
+  "network_cm_exact": 150,
+  "effective_points": 6511006,
+  "uses_test": false,
+  "trained": false,
+  "physical_inference": 26,
+  "table_rows": {
+    "full_scene_comparison": 160,
+    "candidate_subset_comparison": 320,
+    "reject_handling_comparison": 60,
+    "candidate_prior_ablation": 300,
+    "recovered_vs_corrupted": 300,
+    "candidate_composition": 10,
+    "point_prediction_check": 150,
+    "prediction_coverage": 810,
+    "mean_std_comparison": 310,
+    "recovery_mean_std": 100
+  },
+  "hashes": {
+    "candidate_composition.csv": "b35546311cac0e9fea5532752c51ba7de0ea0220eabc2c528574a8f1f23b782e",
+    "candidate_prior_ablation.csv": "9c476abeef7c49042a2dddeb2c5818104ec1da1bb7287a5a1926cd9051014309",
+    "candidate_subset_comparison.csv": "89341003efd1c44151cab323e0dcf0ee3c8a3bbdc0a574084a5b7122b2358924",
+    "comparison_protocol.json": "5136bc5c673eae3d97ff9016a8cba3a044b2c9cf7192c62459b877282c89817a",
+    "full_scene_comparison.csv": "00192104e84f29eb60657e5c81dc8ebe3d5e3d7507854401011b7c8bca39a36f",
+    "geometry_reproduction.json": "89e0f563500b92bd242945d5147c6deb1daf4a38692b0794c95c5e100b8ccedc",
+    "input_information_audit.csv": "02b10aabe750fddc16863bef10a885eb8e0ee71caef0c51408162a4ae03382de",
+    "mean_std_comparison.csv": "922b4543b84e7bde205011794f7b1e883495c60d12abfba308c01da55371c0c2",
+    "network_reproduction.json": "d5fb18cb60b9f6558e840c7911df5473cffb116745b8c7e90a4b9c42161c968e",
+    "point_manifest.csv": "f1f29507e903facb92f28019d0e03aab584cef72238d6b6a9e17ae3c53999b80",
+    "point_prediction_check.csv": "b825954b80d26fad00d3c64612af473ada51695da707028d4a5410a34bb5a2c2",
+    "prediction_coverage.csv": "4d1d964794503fcacc91a50447c7189a08fa750d1fc95f72df33725788d69b0a",
+    "recovered_vs_corrupted.csv": "7e33c98738552d4ba98b5625ff5070765b24335b3d407be203e28d72b5f6eb5b",
+    "recovery_mean_std.csv": "24e18adc2438693330a9e7130be9babbf08955ddb555c6f854f90e3906f4616a",
+    "reject_handling_comparison.csv": "4b7e52cfe6c3db33572218e8d707ae1c63682cc08112c792f6a11d98130a9613",
+    "summary.md": "b45e4f90c431269154822800e028108684b523ce5f991ccbd067da23d49b665a"
+  }
+}

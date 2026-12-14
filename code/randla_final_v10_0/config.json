@@ -1,0 +1,76 @@
+{
+  "groups": {
+    "A0": [
+      "V5.1",
+      "XYZ",
+      "E2"
+    ],
+    "A1": [
+      "TASP-4A",
+      "XYZ",
+      "E2"
+    ],
+    "A2": [
+      "TASP-4A",
+      "XYZ",
+      "C1"
+    ],
+    "A3": [
+      "TASP-4A",
+      "F2",
+      "E2"
+    ],
+    "A4": [
+      "TASP-4A",
+      "F2",
+      "C1"
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 20,
+  "epochs_g2": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    15,
+    20
+  ],
+  "epochs_g0": [
+    1,
+    5,
+    10,
+    15,
+    20
+  ],
+  "primary": "G2 ALL_VAL Epoch 20 foreground_miou",
+  "late": [
+    10,
+    15,
+    20
+  ],
+  "best": "maximum scheduled per seed/group by ALL_VAL foreground_miou within protocol, earliest tie",
+  "paired": [
+    "10",
+    "21",
+    "31",
+    "43",
+    "42",
+    "41",
+    "40"
+  ],
+  "interaction": "A4-A3-A2+A1 fixed seed, epoch, protocol and scope",
+  "n2": false,
+  "prior92": "experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583",
+  "prior93": "experiments/randla_geo_v9_3/long_geometry_ablation/20261213_185327_694189",
+  "training": "S0 fixed 252, FP32, BN 0.01, no augmentation/scheduler/class weights; seed specific shared order",
+  "c1": "sum(confidence*CE)/sum(confidence) in each block, ignore 255 excluded",
+  "geometry": "V8.0 F2, 18 normalized geometry channels from full-scene XYZ, new channels initialized to zero",
+  "test_used": false
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scored_rows": 975,
+  "interactions": 1430,
+  "pair_rows": 13090,
+  "code_sha256": {
+    "audit_inputs.py": "30e5aab7e6101774b2963dae8e39698006c02e583ea030b771ca5ad661744fe1",
+    "compare_final.py": "f062f338cabd9912ac928d9d5e2251adcd0e5d02741e51ab26618c6bfef00ec2",
+    "config.json": "efd5d83d09f44c28acda98196bb8e6267bc4ae3ecfa668e5c0aa3b19b6969219",
+    "evaluate_final.py": "8244f4ced660e21951b384a4f2870f62230dbb1d1b1ee075139b099f77a5f013",
+    "runtime10.py": "55a38e6bfe69305f5fba244f2a6946cd2f1db3e44eae9f715fe8b4adfa7863f4",
+    "summary_final.py": "20ec635a0397b765bc8c453de0c762319bf5f67c4862818b6f98843231b61df0",
+    "train_final.py": "dc17f200d109a6860a5176d74e144457ce574e0ece34614fec38003a60ee4ae8",
+    "verify_final.py": "978327e5e98b552159a292afd661ef136fb1d3425b82959b5013729afc9785f1"
+  },
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-Bu",
+    "code/randla_final_v10_0/compare_final.py",
+    "20261213_200419_569836"
+  ]
+}

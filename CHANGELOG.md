@@ -1,5 +1,11 @@
 # 变更记录
 
+## 2026-12-14 · V10.0 与 V10.1
+
+- [组合消融](experiments/randla_final_v10_0/final_ablation/20261213_200419_569836/summary.md) 新增 6 次训练、复用 9 次，A1 的末轮和后期均值最高，A4 缺乏稳定联合收益。保留 A1 为正式方法候选。
+- [只读公平性审计](experiments/randla_final_v10_1/geometry_network_comparison/20261213_205629_049267/summary.md) 精确复现 150 份范围矩阵。报告拒绝点恢复与已正确点损伤，区分几何方法需要的粗语义与网络输入。仅开发集。
+- 共享归档提交，标签为 `randla-v10.0-final-ablation` 和 `randla-v10.1-geometry-network-comparison`。模型、预测和缓存均留在本地。
+
 ## 2026-12-13 · randla-v9.3-long-geometry
 
 - 归档 [V9.3 代码](code/randla_geo_v9_3/README.md)、[长程复核](experiments/randla_geo_v9_3/long_geometry_ablation/20261213_185327_694189/summary.md)、几何缓存审计、首层响应及逐步复现记录。60 份新增检查点与几何缓存仅保存在本地。

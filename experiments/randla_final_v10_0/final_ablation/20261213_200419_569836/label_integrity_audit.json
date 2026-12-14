@@ -1,0 +1,226 @@
+{
+  "status": "PASS",
+  "classes": [
+    "Background",
+    "Tower",
+    "Line",
+    "Ignore"
+  ],
+  "scene_sha256": {
+    "0040": {
+      "raw_sha256": "34272a4075112074535a701e9b6806d21ea84171ad614b160b80423a14dad804",
+      "V7-A": "e2d0258b86a13a8afdc6811b0b1d8c93bd3794740bb8b07363b027d1993a66af",
+      "V7-B": "5eaa5ca4340cd224c54dffb37d6da510c1f92c93cac1269a7a2fe42148bc42e5",
+      "points": 2555155,
+      "new": 290,
+      "sampled_new": 41
+    },
+    "0050": {
+      "raw_sha256": "ac2f7f06b346024dc0dcd33ed77e61a62d5e40aeef6fa2ef77843370a42b9240",
+      "V7-A": "5c984e2d5d0e2fdfb96882221851582c7c0826abb26c21766e2cfbb8846448e3",
+      "V7-B": "db77ea59ed7da9afc3cc32f6c5dec030ba7855f4c1938c0363f9262b634d95fc",
+      "points": 2390334,
+      "new": 1,
+      "sampled_new": 0
+    },
+    "0070": {
+      "raw_sha256": "30d370fdb5260f6bfc6eec94d702c826686da1afc521da94e960b07918452314",
+      "V7-A": "945da6287de49f4b51df05a57f39f0b726411d942255561977420fef738eea20",
+      "V7-B": "f75055e1130b94ccdbe4476b62a8a11172ee87e59b3a49ac06a706380fc94b0b",
+      "points": 3121211,
+      "new": 7,
+      "sampled_new": 7
+    },
+    "1109": {
+      "raw_sha256": "2621de27826de23e1ff57116ff46e55a9134577a5d37fa75692906b4c7c5ccfc",
+      "V7-A": "b3c75b562bae076ac1eeb5cc2dcf413bfd43b7edfadc8d57cd86c3c016ea37e7",
+      "V7-B": "51fe900166d5a6bc7721f67d1171fac151b8da0be4f399cee3d7d26b555bb5bb",
+      "points": 2401208,
+      "new": 219,
+      "sampled_new": 95
+    },
+    "1209": {
+      "raw_sha256": "3e6c73e21191fe5cb38ef3c007d7abbfd98f8f42cf12e7cc5d8d103d1431d427",
+      "V7-A": "323347f0c933544e9660e1d7531b988d6c2391ff20f97f1e5ee51d5632b3060b",
+      "V7-B": "f8a11db77fa39d52f02c0d3450d79e83b3cfa2cecd6680d724f24f18394585f1",
+      "points": 2179298,
+      "new": 283,
+      "sampled_new": 149
+    },
+    "1318": {
+      "raw_sha256": "243ede8ddf521e4053478d8b552578ec7353c3508bc97ee3ceb70eff96b8cf00",
+      "V7-A": "c3b2e87544c0ab7ad8763b27eb0a0dbf8185de32b02bda2bb5eb4098332ca9d4",
+      "V7-B": "7d4ffe19672b69c98355718954f13102d2cc5697c84e716231f874b9cbb7f005",
+      "points": 1865650,
+      "new": 6363,
+      "sampled_new": 2397
+    },
+    "1615": {
+      "raw_sha256": "4f3de1bab2f501644e1793e621e12a879cfdbcccf386e0561d2d9e8e30e15f8a",
+      "V7-A": "5ccfda09f9e106700236fc9612d0cd5b7f36ab34e9ebd6fb57a65385c95c0b42",
+      "V7-B": "df4623496dbd8bd1fd74c3f4e2a2a938a962f215ae6df4a35c484bbd3ef30638",
+      "points": 996773,
+      "new": 109,
+      "sampled_new": 84
+    },
+    "1622": {
+      "raw_sha256": "c985af5efca28f3ce5c41744a2bcdff044b87284cd78b48b7848a3fbf7cd7fc7",
+      "V7-A": "6b3ec1822441a18ffed096dd2960333f2890a99844b71c0881645cfc384957f8",
+      "V7-B": "7fa03a6c0fd9c3530c5dd0bb67199ab72b248ee51a56d821e4c8b5b4ea42e38c",
+      "points": 2928557,
+      "new": 30,
+      "sampled_new": 2
+    },
+    "1917": {
+      "raw_sha256": "eb09722b72b43b69af5706f97aa6ec19bd88aacf317e11a7b4611297ac7d2834",
+      "V7-A": "cdeb825d1d989724ea58fa034e64c96669180d99768d4cd1dbe0d7cb6dca586c",
+      "V7-B": "0eb9029681e9c42e4e6523fcdfbdb947ea64434e751ef715ffc41b96a9f740c6",
+      "points": 3497104,
+      "new": 297,
+      "sampled_new": 167
+    },
+    "2408": {
+      "raw_sha256": "063493c695a30eec8232f61f0640b8327b0fe5f68f66e4f03569d8009505b00f",
+      "V7-A": "71563427eafa528d34d5398fa8f2c2effcb1dccc111c679cce12a9f98aa853e5",
+      "V7-B": "470db0215adeac8b7ff4f373fb01de0d7087b6d373ec5f53b70aec9ba2ccdf16",
+      "points": 2123368,
+      "new": 35,
+      "sampled_new": 35
+    },
+    "2525": {
+      "raw_sha256": "aa99666ef5e37b3076735d3217d5d7d38ea02e4cefe32fa3994c67a97abbeb5b",
+      "V7-A": "cc7a18759705a96b350f91055617ea278ca2c277e805490d55a992642cbd5643",
+      "V7-B": "3b8dfbb48805ac850ccb3e931666dfc24ed9a97150194e989be5c0e310706811",
+      "points": 2519523,
+      "new": 26,
+      "sampled_new": 17
+    },
+    "3024": {
+      "raw_sha256": "9c00cbe1425bb5edb75956ce2131f9cfd08261b5214fa65fc6ab99d0af3f6b8e",
+      "V7-A": "e9f49348d1370995a8070b7365299f10347c520a4613447bcb6aa54ff0e072d7",
+      "V7-B": "fc12f13be50cce2d9d9028f54df47b1b9f87e5bc4ff4c5f3dd5ac9cfbcf596e6",
+      "points": 3409767,
+      "new": 134,
+      "sampled_new": 87
+    },
+    "3322": {
+      "raw_sha256": "50fedc1d633194f5a83cb5d10136f6fb053d9306358aec09380fe9d2f50f0916",
+      "V7-A": "0e151338fe25428d699aec81c3b6c584acd4801b2a4c5c73bbffa15aae486c7f",
+      "V7-B": "af3d9e9c5010185eb50333a0f22fd479ee445db1f1a7afdae52091b1b5a52e7a",
+      "points": 2637911,
+      "new": 41,
+      "sampled_new": 21
+    },
+    "3722": {
+      "raw_sha256": "4a86e6a14c658cce9bd41ff44d062e30e2c3a69a34a1fc12ee66615758361882",
+      "V7-A": "9d6ce520c0c61a90ebd908f4e0167eaf22dac6d1b4165c6d4306d768e3b13e65",
+      "V7-B": "55c1e5351f012ef8a9e15509ba3dde2f095653c6aa3666e86d09efa31371ebda",
+      "points": 2726661,
+      "new": 20,
+      "sampled_new": 18
+    },
+    "3940": {
+      "raw_sha256": "f30b2ef305b52bae28039e36becb9c4f8ea463d551a3fccafb9199b8cc92bcbd",
+      "V7-A": "f9b7df2add479244bab1d83483c9e45c341e6c0c407405281d723567007d80e3",
+      "V7-B": "1e052c9b3e508ceb3aa7c39971555c8afe5bfcd12627651d41da11b69e69d13d",
+      "points": 1237516,
+      "new": 0,
+      "sampled_new": 0
+    },
+    "4032": {
+      "raw_sha256": "5e95bec6000af8f97f0e343c78140b0ff1380d6c6d012cdd3f858f0259dfcc69",
+      "V7-A": "b501ddd1bee86413d306ea6874d507ded0fc8daea1515e900b193be3bc9d15be",
+      "V7-B": "f268fe2bbb5e0a7b37ca779e462c07846362456b75d41c1eb77efc958a9a3e78",
+      "points": 1885314,
+      "new": 209,
+      "sampled_new": 28
+    },
+    "4315": {
+      "raw_sha256": "4d5f5ccdad35df7a0558f485abc4701425c4bfd8cad9660b3b3214178d4e4cd8",
+      "V7-A": "2612b5e796274d95b1427b41f1a0caa092d55866a1f80c9575f7972534405952",
+      "V7-B": "121daa6cd753364d354cfbb0177bf50842bf7d0ac528c7ae498a8c3e9d8f0741",
+      "points": 1387072,
+      "new": 2525,
+      "sampled_new": 1033
+    },
+    "4324": {
+      "raw_sha256": "cd1d99fdd4694c29c989994d33f2968f6fb4d6025f12b1a6faece720baac739e",
+      "V7-A": "94526fbbae8b1210c8f5211984d69c5cd7fb4d8bdede402c8daacd1490f17393",
+      "V7-B": "db93daa13a9459733226f1a82f0e77067567c174c79d8a270ab6b9ddb14faa5e",
+      "points": 2037728,
+      "new": 5204,
+      "sampled_new": 1835
+    },
+    "4933": {
+      "raw_sha256": "8dba5b13a942784162ccb07b6f40986f96f813264dbbd711398ac433287ad95f",
+      "V7-A": "3921bd747f315db1ddbae0662d27a233293fd0fb6efb7055d8c8e8d46eeed9c3",
+      "V7-B": "a610e3cbbeef48cece486e84245b5a61814f11dc6a0792cb49cc7e740ba67cb7",
+      "points": 2437559,
+      "new": 626,
+      "sampled_new": 248
+    },
+    "5033": {
+      "raw_sha256": "67454d0544ac5721e02b32fe770013c5d19c7bae56a79c3ed20ce011173c7255",
+      "V7-A": "660b502aa9cb708bd0c91ddb322e94fc76860548f178e8bb531931a9cc55e691",
+      "V7-B": "99048bef9935ee97b40a1917cb1de728237ab0f5f598e4a51235118650a89053",
+      "points": 1989207,
+      "new": 259,
+      "sampled_new": 56
+    },
+    "5536": {
+      "raw_sha256": "4eaed0c6f0de7b924609f5076855b5dfc33d515dd4e30e3c3555d892599e59d7",
+      "V7-A": "1738da5c5f298c7475ed5fa3b2bc43fb0fa878471ddd8ff85abd3af42590132b",
+      "V7-B": "fddcb126aa90e20edbdc1e1d522c666af112f7d74f993ff67f8000047ab1d6f1",
+      "points": 1581897,
+      "new": 251,
+      "sampled_new": 116
+    }
+  },
+  "inventory": [
+    [
+      47172844,
+      54670,
+      56368,
+      624931
+    ],
+    [
+      47172844,
+      62028,
+      65939,
+      608002
+    ]
+  ],
+  "per_epoch": {
+    "V7-A": [
+      925670,
+      40875,
+      21263,
+      44384
+    ],
+    "V7-B": [
+      925670,
+      46903,
+      26267,
+      33352
+    ]
+  },
+  "valid": {
+    "V7-A": 987808,
+    "V7-B": 998840
+  },
+  "new_events": [
+    6028,
+    5004
+  ],
+  "new_distinct": [
+    3565,
+    2871
+  ],
+  "ignore_mask_changes": 11032,
+  "changed_blocks": 110,
+  "non_ignore_changes": 0,
+  "confidence_sum": 979902.0,
+  "order_verified_steps": 5040,
+  "V51_order_basis": "V7.4 raw + V5.1 SHA256; V5.1 has no orig_idx field",
+  "training_only": true
+}

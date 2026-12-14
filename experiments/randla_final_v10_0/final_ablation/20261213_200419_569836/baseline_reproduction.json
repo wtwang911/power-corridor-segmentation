@@ -1,0 +1,1520 @@
+{
+  "status": "PASS",
+  "training": [
+    {
+      "seed": 42,
+      "group": "A0",
+      "epoch": 1,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_001.pt",
+      "sha256": "bc7a5370c6e27cd2a27342209d448188e1f553a451719345ce3c28c067d832de"
+    },
+    {
+      "seed": 42,
+      "group": "A0",
+      "epoch": 2,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_002.pt",
+      "sha256": "0e70e3ad5568ea5296f4b8f5403c4abc2d79d278be4f635b557cb4631e83795f"
+    },
+    {
+      "seed": 42,
+      "group": "A0",
+      "epoch": 3,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_003.pt",
+      "sha256": "eb222d9bc9cf9668ce8e831d6f15f4a363e007dc86a13601870ccf807b950c45"
+    },
+    {
+      "seed": 42,
+      "group": "A0",
+      "epoch": 4,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_004.pt",
+      "sha256": "9a47ad8c4b50618483506c88b75edc6e559ef48e8d8b17f90b62a2013ebbce06"
+    },
+    {
+      "seed": 42,
+      "group": "A0",
+      "epoch": 5,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_005.pt",
+      "sha256": "3077d10ef99531468d9ab35d709c36695bcaaa82642a613a73d4721379c3d0d7"
+    },
+    {
+      "seed": 43,
+      "group": "A0",
+      "epoch": 1,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_001.pt",
+      "sha256": "d51d2f039aff16f2b74be3d157b800af0d8a31da4b26273b0a48a3900e07c0cc"
+    },
+    {
+      "seed": 43,
+      "group": "A0",
+      "epoch": 2,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_002.pt",
+      "sha256": "94d7490cf44fd271498a746e09f058505252440a1bb9bef6271bb08bc68c5f9b"
+    },
+    {
+      "seed": 43,
+      "group": "A0",
+      "epoch": 3,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_003.pt",
+      "sha256": "cf5d7e3c8fe339a7ece98b166484f2c6d523e07f88b3ab0f781f8a1ac3a8855f"
+    },
+    {
+      "seed": 43,
+      "group": "A0",
+      "epoch": 4,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_004.pt",
+      "sha256": "f55de467533fd7718b810a7ca8920a25a97aba762dcf9120b5394a7e35a6df76"
+    },
+    {
+      "seed": 43,
+      "group": "A0",
+      "epoch": 5,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_005.pt",
+      "sha256": "28ff677b9f6ec07ddc21b65a0213b65aa09ecbe77526bc92d942c0b3cf885bde"
+    },
+    {
+      "seed": 44,
+      "group": "A0",
+      "epoch": 1,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_001.pt",
+      "sha256": "c22af663542774aba78c0940d47aad8917db298a509ce32d36ddb13fc964b24a"
+    },
+    {
+      "seed": 44,
+      "group": "A0",
+      "epoch": 2,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_002.pt",
+      "sha256": "276649ac55720de1d1c55515d87032de07dd94ad273f160b443a87bbdbc81efd"
+    },
+    {
+      "seed": 44,
+      "group": "A0",
+      "epoch": 3,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_003.pt",
+      "sha256": "e517406e9d5b3db3cce51e55556ebf40f72dc6b62f955f121942d313fc9911c6"
+    },
+    {
+      "seed": 44,
+      "group": "A0",
+      "epoch": 4,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_004.pt",
+      "sha256": "d791152828ac23e9008140c77ca1c497b83bf734aec54791cbdc474098c2cfda"
+    },
+    {
+      "seed": 44,
+      "group": "A0",
+      "epoch": 5,
+      "exact": {
+        "stepwise_input_target_loss_grad_params_adam": true,
+        "state": true,
+        "epoch_loss": true,
+        "adam": true
+      },
+      "steps": 252,
+      "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_005.pt",
+      "sha256": "381fd66460d377aa286cb7456507b3e330d05780088aa9b0a095ef5242af7ef2"
+    }
+  ],
+  "validation": [
+    {
+      "seed": 42,
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "current": [
+        [
+          6264290,
+          28844,
+          134949
+        ],
+        [
+          5878,
+          1679,
+          16730
+        ],
+        [
+          1667,
+          3841,
+          53128
+        ]
+      ],
+      "historical": [
+        [
+          6264290,
+          28844,
+          134949
+        ],
+        [
+          5878,
+          1679,
+          16730
+        ],
+        [
+          1667,
+          3841,
+          53128
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "current": [
+        [
+          4228406,
+          20598,
+          94288
+        ],
+        [
+          5878,
+          1679,
+          16730
+        ],
+        [
+          1286,
+          3557,
+          53074
+        ]
+      ],
+      "historical": [
+        [
+          4228406,
+          20598,
+          94288
+        ],
+        [
+          5878,
+          1679,
+          16730
+        ],
+        [
+          1286,
+          3557,
+          53074
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "epoch": 1,
+      "scope": "0923",
+      "current": [
+        [
+          2035884,
+          8246,
+          40661
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          381,
+          284,
+          54
+        ]
+      ],
+      "historical": [
+        [
+          2035884,
+          8246,
+          40661
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          381,
+          284,
+          54
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "epoch": 1,
+      "scope": "1116",
+      "current": [
+        [
+          2170943,
+          10614,
+          53878
+        ],
+        [
+          5177,
+          1159,
+          15605
+        ],
+        [
+          373,
+          2604,
+          52498
+        ]
+      ],
+      "historical": [
+        [
+          2170943,
+          10614,
+          53878
+        ],
+        [
+          5177,
+          1159,
+          15605
+        ],
+        [
+          373,
+          2604,
+          52498
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "epoch": 1,
+      "scope": "2428",
+      "current": [
+        [
+          2057463,
+          9984,
+          40410
+        ],
+        [
+          701,
+          520,
+          1125
+        ],
+        [
+          913,
+          953,
+          576
+        ]
+      ],
+      "historical": [
+        [
+          2057463,
+          9984,
+          40410
+        ],
+        [
+          701,
+          520,
+          1125
+        ],
+        [
+          913,
+          953,
+          576
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "epoch": 5,
+      "scope": "ALL_VAL",
+      "current": [
+        [
+          6306786,
+          17880,
+          103417
+        ],
+        [
+          5522,
+          10689,
+          8076
+        ],
+        [
+          1598,
+          54126,
+          2912
+        ]
+      ],
+      "historical": [
+        [
+          6306786,
+          17880,
+          103417
+        ],
+        [
+          5522,
+          10689,
+          8076
+        ],
+        [
+          1598,
+          54126,
+          2912
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "epoch": 5,
+      "scope": "TOPOLOGY_DEV",
+      "current": [
+        [
+          4256141,
+          11024,
+          76127
+        ],
+        [
+          5522,
+          10689,
+          8076
+        ],
+        [
+          1162,
+          53843,
+          2912
+        ]
+      ],
+      "historical": [
+        [
+          4256141,
+          11024,
+          76127
+        ],
+        [
+          5522,
+          10689,
+          8076
+        ],
+        [
+          1162,
+          53843,
+          2912
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "epoch": 5,
+      "scope": "0923",
+      "current": [
+        [
+          2050645,
+          6856,
+          27290
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          436,
+          283,
+          0
+        ]
+      ],
+      "historical": [
+        [
+          2050645,
+          6856,
+          27290
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          436,
+          283,
+          0
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "epoch": 5,
+      "scope": "1116",
+      "current": [
+        [
+          2193808,
+          5509,
+          36118
+        ],
+        [
+          4841,
+          9047,
+          8053
+        ],
+        [
+          373,
+          52377,
+          2725
+        ]
+      ],
+      "historical": [
+        [
+          2193808,
+          5509,
+          36118
+        ],
+        [
+          4841,
+          9047,
+          8053
+        ],
+        [
+          373,
+          52377,
+          2725
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 42,
+      "epoch": 5,
+      "scope": "2428",
+      "current": [
+        [
+          2062333,
+          5515,
+          40009
+        ],
+        [
+          681,
+          1642,
+          23
+        ],
+        [
+          789,
+          1466,
+          187
+        ]
+      ],
+      "historical": [
+        [
+          2062333,
+          5515,
+          40009
+        ],
+        [
+          681,
+          1642,
+          23
+        ],
+        [
+          789,
+          1466,
+          187
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "current": [
+        [
+          6233958,
+          61780,
+          132345
+        ],
+        [
+          3371,
+          20225,
+          691
+        ],
+        [
+          2912,
+          55551,
+          173
+        ]
+      ],
+      "historical": [
+        [
+          6233958,
+          61780,
+          132345
+        ],
+        [
+          3371,
+          20225,
+          691
+        ],
+        [
+          2912,
+          55551,
+          173
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "current": [
+        [
+          4212680,
+          41043,
+          89569
+        ],
+        [
+          3371,
+          20225,
+          691
+        ],
+        [
+          2462,
+          55282,
+          173
+        ]
+      ],
+      "historical": [
+        [
+          4212680,
+          41043,
+          89569
+        ],
+        [
+          3371,
+          20225,
+          691
+        ],
+        [
+          2462,
+          55282,
+          173
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 1,
+      "scope": "0923",
+      "current": [
+        [
+          2021278,
+          20737,
+          42776
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          450,
+          269,
+          0
+        ]
+      ],
+      "historical": [
+        [
+          2021278,
+          20737,
+          42776
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          450,
+          269,
+          0
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 1,
+      "scope": "1116",
+      "current": [
+        [
+          2161728,
+          23677,
+          50030
+        ],
+        [
+          2050,
+          19210,
+          681
+        ],
+        [
+          584,
+          54873,
+          18
+        ]
+      ],
+      "historical": [
+        [
+          2161728,
+          23677,
+          50030
+        ],
+        [
+          2050,
+          19210,
+          681
+        ],
+        [
+          584,
+          54873,
+          18
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 1,
+      "scope": "2428",
+      "current": [
+        [
+          2050952,
+          17366,
+          39539
+        ],
+        [
+          1321,
+          1015,
+          10
+        ],
+        [
+          1878,
+          409,
+          155
+        ]
+      ],
+      "historical": [
+        [
+          2050952,
+          17366,
+          39539
+        ],
+        [
+          1321,
+          1015,
+          10
+        ],
+        [
+          1878,
+          409,
+          155
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 5,
+      "scope": "ALL_VAL",
+      "current": [
+        [
+          6135291,
+          10252,
+          282540
+        ],
+        [
+          9662,
+          8934,
+          5691
+        ],
+        [
+          2992,
+          48014,
+          7630
+        ]
+      ],
+      "historical": [
+        [
+          6135291,
+          10252,
+          282540
+        ],
+        [
+          9662,
+          8934,
+          5691
+        ],
+        [
+          2992,
+          48014,
+          7630
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 5,
+      "scope": "TOPOLOGY_DEV",
+      "current": [
+        [
+          4141428,
+          6228,
+          195636
+        ],
+        [
+          9662,
+          8934,
+          5691
+        ],
+        [
+          2573,
+          47745,
+          7599
+        ]
+      ],
+      "historical": [
+        [
+          4141428,
+          6228,
+          195636
+        ],
+        [
+          9662,
+          8934,
+          5691
+        ],
+        [
+          2573,
+          47745,
+          7599
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 5,
+      "scope": "0923",
+      "current": [
+        [
+          1993863,
+          4024,
+          86904
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          419,
+          269,
+          31
+        ]
+      ],
+      "historical": [
+        [
+          1993863,
+          4024,
+          86904
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          419,
+          269,
+          31
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 5,
+      "scope": "1116",
+      "current": [
+        [
+          2117368,
+          3502,
+          114565
+        ],
+        [
+          8778,
+          7781,
+          5382
+        ],
+        [
+          1035,
+          46992,
+          7448
+        ]
+      ],
+      "historical": [
+        [
+          2117368,
+          3502,
+          114565
+        ],
+        [
+          8778,
+          7781,
+          5382
+        ],
+        [
+          1035,
+          46992,
+          7448
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 43,
+      "epoch": 5,
+      "scope": "2428",
+      "current": [
+        [
+          2024060,
+          2726,
+          81071
+        ],
+        [
+          884,
+          1153,
+          309
+        ],
+        [
+          1538,
+          753,
+          151
+        ]
+      ],
+      "historical": [
+        [
+          2024060,
+          2726,
+          81071
+        ],
+        [
+          884,
+          1153,
+          309
+        ],
+        [
+          1538,
+          753,
+          151
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 1,
+      "scope": "ALL_VAL",
+      "current": [
+        [
+          6356912,
+          10233,
+          60938
+        ],
+        [
+          6736,
+          17152,
+          399
+        ],
+        [
+          2232,
+          55421,
+          983
+        ]
+      ],
+      "historical": [
+        [
+          6356912,
+          10233,
+          60938
+        ],
+        [
+          6736,
+          17152,
+          399
+        ],
+        [
+          2232,
+          55421,
+          983
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 1,
+      "scope": "TOPOLOGY_DEV",
+      "current": [
+        [
+          4291533,
+          7493,
+          44266
+        ],
+        [
+          6736,
+          17152,
+          399
+        ],
+        [
+          1784,
+          55150,
+          983
+        ]
+      ],
+      "historical": [
+        [
+          4291533,
+          7493,
+          44266
+        ],
+        [
+          6736,
+          17152,
+          399
+        ],
+        [
+          1784,
+          55150,
+          983
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 1,
+      "scope": "0923",
+      "current": [
+        [
+          2065379,
+          2740,
+          16672
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          448,
+          271,
+          0
+        ]
+      ],
+      "historical": [
+        [
+          2065379,
+          2740,
+          16672
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          448,
+          271,
+          0
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 1,
+      "scope": "1116",
+      "current": [
+        [
+          2211108,
+          3984,
+          20343
+        ],
+        [
+          5551,
+          16009,
+          381
+        ],
+        [
+          395,
+          54180,
+          900
+        ]
+      ],
+      "historical": [
+        [
+          2211108,
+          3984,
+          20343
+        ],
+        [
+          5551,
+          16009,
+          381
+        ],
+        [
+          395,
+          54180,
+          900
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 1,
+      "scope": "2428",
+      "current": [
+        [
+          2080425,
+          3509,
+          23923
+        ],
+        [
+          1185,
+          1143,
+          18
+        ],
+        [
+          1389,
+          970,
+          83
+        ]
+      ],
+      "historical": [
+        [
+          2080425,
+          3509,
+          23923
+        ],
+        [
+          1185,
+          1143,
+          18
+        ],
+        [
+          1389,
+          970,
+          83
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 5,
+      "scope": "ALL_VAL",
+      "current": [
+        [
+          6339393,
+          9104,
+          79586
+        ],
+        [
+          6617,
+          17577,
+          93
+        ],
+        [
+          2055,
+          55891,
+          690
+        ]
+      ],
+      "historical": [
+        [
+          6339393,
+          9104,
+          79586
+        ],
+        [
+          6617,
+          17577,
+          93
+        ],
+        [
+          2055,
+          55891,
+          690
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 5,
+      "scope": "TOPOLOGY_DEV",
+      "current": [
+        [
+          4278158,
+          6506,
+          58628
+        ],
+        [
+          6617,
+          17577,
+          93
+        ],
+        [
+          1535,
+          55692,
+          690
+        ]
+      ],
+      "historical": [
+        [
+          4278158,
+          6506,
+          58628
+        ],
+        [
+          6617,
+          17577,
+          93
+        ],
+        [
+          1535,
+          55692,
+          690
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 5,
+      "scope": "0923",
+      "current": [
+        [
+          2061235,
+          2598,
+          20958
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          520,
+          199,
+          0
+        ]
+      ],
+      "historical": [
+        [
+          2061235,
+          2598,
+          20958
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          520,
+          199,
+          0
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 5,
+      "scope": "1116",
+      "current": [
+        [
+          2206970,
+          3437,
+          25028
+        ],
+        [
+          5831,
+          16020,
+          90
+        ],
+        [
+          289,
+          54598,
+          588
+        ]
+      ],
+      "historical": [
+        [
+          2206970,
+          3437,
+          25028
+        ],
+        [
+          5831,
+          16020,
+          90
+        ],
+        [
+          289,
+          54598,
+          588
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "seed": 44,
+      "epoch": 5,
+      "scope": "2428",
+      "current": [
+        [
+          2071188,
+          3069,
+          33600
+        ],
+        [
+          786,
+          1557,
+          3
+        ],
+        [
+          1246,
+          1094,
+          102
+        ]
+      ],
+      "historical": [
+        [
+          2071188,
+          3069,
+          33600
+        ],
+        [
+          786,
+          1557,
+          3
+        ],
+        [
+          1246,
+          1094,
+          102
+        ]
+      ],
+      "exact": true
+    }
+  ],
+  "plans": {
+    "G0": {
+      "scenes": [
+        {
+          "scene": "0923",
+          "method": "G0",
+          "blocks": 510,
+          "points": 2085685,
+          "scored_once": true,
+          "raw_sha256": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+          "fine_sha256": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+          "plan_sha256": "f2fa4d7a87f54983410f9d5fa264e4771e7a196d2968c47447a7635a595de226",
+          "indices_sha256": "5cf6a2c0c0ff578c66c176e6f015102d9463012e338fd1031f0085ec8f096b3b"
+        },
+        {
+          "scene": "1116",
+          "method": "G0",
+          "blocks": 565,
+          "points": 2312865,
+          "scored_once": true,
+          "raw_sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+          "fine_sha256": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+          "plan_sha256": "39830b1a3e7166615bfff6f9412ce324ff8e4f8a72ae3f28c0adebae14e3b95c",
+          "indices_sha256": "ac106632ee136120324088a87f1dddb9bc951e07224ae480bc905835a42bfe5f"
+        },
+        {
+          "scene": "2428",
+          "method": "G0",
+          "blocks": 516,
+          "points": 2112699,
+          "scored_once": true,
+          "raw_sha256": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+          "fine_sha256": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74",
+          "plan_sha256": "bc2425ff2a8a478625f32a775869e1e8bc4b4b8cb7f1be46d510b6bee9edcfbb",
+          "indices_sha256": "2dd2a26f9d121a5d57a1572fbd0c2e4503426d3f0213ba1071d6cffb156df342"
+        }
+      ],
+      "blocks": 1591,
+      "seconds": 11.669177509999827
+    },
+    "G2": {
+      "scenes": [
+        {
+          "scene": "0923",
+          "method": "G2",
+          "blocks": 1193,
+          "points": 2085685,
+          "scored_once": true,
+          "raw_sha256": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+          "fine_sha256": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d",
+          "plan_sha256": "59b472793e2c4e122783920f264007cd4da4a71d8a86ec3e6524d260a628dfd0",
+          "indices_sha256": "170b8ad27dc9bf7b7923438897f3477cb02797388f89d4c417b11d8df71dfa1b"
+        },
+        {
+          "scene": "1116",
+          "method": "G2",
+          "blocks": 1441,
+          "points": 2312865,
+          "scored_once": true,
+          "raw_sha256": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+          "fine_sha256": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22",
+          "plan_sha256": "b7cc6fbe16b23f4cd86dcc27e22c70b8cc14ef36eebe6f251569f7b0f8d149ff",
+          "indices_sha256": "fd01e8ffbe5b5b100858583ffcc716dfe34b3a3552f05c9a6eb6743fec3d6564"
+        },
+        {
+          "scene": "2428",
+          "method": "G2",
+          "blocks": 1226,
+          "points": 2112699,
+          "scored_once": true,
+          "raw_sha256": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+          "fine_sha256": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74",
+          "plan_sha256": "88091a384eb9ccd7640524fddbdcf6e5125b038e52037b99eac6a14573b93e1c",
+          "indices_sha256": "e69ea8d43b88eec1a5dad55ca78a77a8d6e6647cdffb9bf8a7fec46b95cbf376"
+        }
+      ],
+      "blocks": 3860,
+      "seconds": 27.074239788999876
+    }
+  },
+  "weights": 300,
+  "P0_note": "前五轮核对全部模型与逐步轨迹。V7.4 RAW 只在 G0 公共评价轮 1、5 复核矩阵。",
+  "model_and_bn_unchanged": true,
+  "new_g2": 48,
+  "new_g0": 30,
+  "reused_g2": 72,
+  "reused_g0": 45,
+  "command": [
+    "/home/wwt/.venvs/whu-randla/bin/python",
+    "-Bu",
+    "code/randla_final_v10_0/evaluate_final.py",
+    "20261213_200419_569836"
+  ],
+  "code_sha256": {
+    "audit_inputs.py": "30e5aab7e6101774b2963dae8e39698006c02e583ea030b771ca5ad661744fe1",
+    "compare_final.py": "f062f338cabd9912ac928d9d5e2251adcd0e5d02741e51ab26618c6bfef00ec2",
+    "config.json": "efd5d83d09f44c28acda98196bb8e6267bc4ae3ecfa668e5c0aa3b19b6969219",
+    "evaluate_final.py": "8244f4ced660e21951b384a4f2870f62230dbb1d1b1ee075139b099f77a5f013",
+    "runtime10.py": "55a38e6bfe69305f5fba244f2a6946cd2f1db3e44eae9f715fe8b4adfa7863f4",
+    "summary_final.py": "20ec635a0397b765bc8c453de0c762319bf5f67c4862818b6f98843231b61df0",
+    "train_final.py": "dc17f200d109a6860a5176d74e144457ce574e0ece34614fec38003a60ee4ae8",
+    "verify_final.py": "978327e5e98b552159a292afd661ef136fb1d3425b82959b5013729afc9785f1"
+  }
+}

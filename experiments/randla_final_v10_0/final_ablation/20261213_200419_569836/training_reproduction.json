@@ -1,0 +1,212 @@
+[
+  {
+    "seed": 42,
+    "group": "A0",
+    "epoch": 1,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_001.pt",
+    "sha256": "bc7a5370c6e27cd2a27342209d448188e1f553a451719345ce3c28c067d832de"
+  },
+  {
+    "seed": 42,
+    "group": "A0",
+    "epoch": 2,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_002.pt",
+    "sha256": "0e70e3ad5568ea5296f4b8f5403c4abc2d79d278be4f635b557cb4631e83795f"
+  },
+  {
+    "seed": 42,
+    "group": "A0",
+    "epoch": 3,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_003.pt",
+    "sha256": "eb222d9bc9cf9668ce8e831d6f15f4a363e007dc86a13601870ccf807b950c45"
+  },
+  {
+    "seed": 42,
+    "group": "A0",
+    "epoch": 4,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_004.pt",
+    "sha256": "9a47ad8c4b50618483506c88b75edc6e559ef48e8d8b17f90b62a2013ebbce06"
+  },
+  {
+    "seed": 42,
+    "group": "A0",
+    "epoch": 5,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_42/P0/epoch_005.pt",
+    "sha256": "3077d10ef99531468d9ab35d709c36695bcaaa82642a613a73d4721379c3d0d7"
+  },
+  {
+    "seed": 43,
+    "group": "A0",
+    "epoch": 1,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_001.pt",
+    "sha256": "d51d2f039aff16f2b74be3d157b800af0d8a31da4b26273b0a48a3900e07c0cc"
+  },
+  {
+    "seed": 43,
+    "group": "A0",
+    "epoch": 2,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_002.pt",
+    "sha256": "94d7490cf44fd271498a746e09f058505252440a1bb9bef6271bb08bc68c5f9b"
+  },
+  {
+    "seed": 43,
+    "group": "A0",
+    "epoch": 3,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_003.pt",
+    "sha256": "cf5d7e3c8fe339a7ece98b166484f2c6d523e07f88b3ab0f781f8a1ac3a8855f"
+  },
+  {
+    "seed": 43,
+    "group": "A0",
+    "epoch": 4,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_004.pt",
+    "sha256": "f55de467533fd7718b810a7ca8920a25a97aba762dcf9120b5394a7e35a6df76"
+  },
+  {
+    "seed": 43,
+    "group": "A0",
+    "epoch": 5,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_43/P0/epoch_005.pt",
+    "sha256": "28ff677b9f6ec07ddc21b65a0213b65aa09ecbe77526bc92d942c0b3cf885bde"
+  },
+  {
+    "seed": 44,
+    "group": "A0",
+    "epoch": 1,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_001.pt",
+    "sha256": "c22af663542774aba78c0940d47aad8917db298a509ce32d36ddb13fc964b24a"
+  },
+  {
+    "seed": 44,
+    "group": "A0",
+    "epoch": 2,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_002.pt",
+    "sha256": "276649ac55720de1d1c55515d87032de07dd94ad273f160b443a87bbdbc81efd"
+  },
+  {
+    "seed": 44,
+    "group": "A0",
+    "epoch": 3,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_003.pt",
+    "sha256": "e517406e9d5b3db3cce51e55556ebf40f72dc6b62f955f121942d313fc9911c6"
+  },
+  {
+    "seed": 44,
+    "group": "A0",
+    "epoch": 4,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_004.pt",
+    "sha256": "d791152828ac23e9008140c77ca1c497b83bf734aec54791cbdc474098c2cfda"
+  },
+  {
+    "seed": 44,
+    "group": "A0",
+    "epoch": 5,
+    "exact": {
+      "stepwise_input_target_loss_grad_params_adam": true,
+      "state": true,
+      "epoch_loss": true,
+      "adam": true
+    },
+    "steps": 252,
+    "reference": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/seed_44/P0/epoch_005.pt",
+    "sha256": "381fd66460d377aa286cb7456507b3e330d05780088aa9b0a095ef5242af7ef2"
+  }
+]

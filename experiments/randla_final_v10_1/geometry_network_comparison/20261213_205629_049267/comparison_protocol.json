@@ -1,0 +1,251 @@
+{
+  "run_id": "20261213_205629_049267",
+  "V10_0": "/home/wwt/projects/power-corridor/experiments/randla_final_v10_0/final_ablation/20261213_200419_569836",
+  "method": "frozen G2",
+  "primary": "epoch20",
+  "auxiliary": "scheduled_best per group and seed by G2 ALL_VAL; same checkpoint for all scenes",
+  "selections": [
+    {
+      "selection": "epoch20",
+      "group": "A0",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.510074843920556
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A0",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.510074843920556
+    },
+    {
+      "selection": "epoch20",
+      "group": "A0",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.30556128028066654
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A0",
+      "seed": 43,
+      "epoch": 4,
+      "foreground_miou": 0.45278112029014905
+    },
+    {
+      "selection": "epoch20",
+      "group": "A0",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.25221921479435316
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A0",
+      "seed": 44,
+      "epoch": 10,
+      "foreground_miou": 0.5221857570963413
+    },
+    {
+      "selection": "epoch20",
+      "group": "A1",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.4202058130946575
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A1",
+      "seed": 42,
+      "epoch": 15,
+      "foreground_miou": 0.5151473860434184
+    },
+    {
+      "selection": "epoch20",
+      "group": "A1",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.34142338549080287
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A1",
+      "seed": 43,
+      "epoch": 5,
+      "foreground_miou": 0.49696299902338253
+    },
+    {
+      "selection": "epoch20",
+      "group": "A1",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.416413421044642
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A1",
+      "seed": 44,
+      "epoch": 10,
+      "foreground_miou": 0.5093748713753575
+    },
+    {
+      "selection": "epoch20",
+      "group": "A2",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.51552231922218
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A2",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.51552231922218
+    },
+    {
+      "selection": "epoch20",
+      "group": "A2",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.30995358592852335
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A2",
+      "seed": 43,
+      "epoch": 4,
+      "foreground_miou": 0.5296042696047736
+    },
+    {
+      "selection": "epoch20",
+      "group": "A2",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.3303105560826929
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A2",
+      "seed": 44,
+      "epoch": 3,
+      "foreground_miou": 0.5411747774927856
+    },
+    {
+      "selection": "epoch20",
+      "group": "A3",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.5285502643066379
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A3",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.5285502643066379
+    },
+    {
+      "selection": "epoch20",
+      "group": "A3",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.2470552781196641
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A3",
+      "seed": 43,
+      "epoch": 4,
+      "foreground_miou": 0.5046347947118562
+    },
+    {
+      "selection": "epoch20",
+      "group": "A3",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.38867206834500284
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A3",
+      "seed": 44,
+      "epoch": 2,
+      "foreground_miou": 0.5404932881814728
+    },
+    {
+      "selection": "epoch20",
+      "group": "A4",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.43770563309238897
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A4",
+      "seed": 42,
+      "epoch": 20,
+      "foreground_miou": 0.43770563309238897
+    },
+    {
+      "selection": "epoch20",
+      "group": "A4",
+      "seed": 43,
+      "epoch": 20,
+      "foreground_miou": 0.45982925397545815
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A4",
+      "seed": 43,
+      "epoch": 4,
+      "foreground_miou": 0.5258114337489239
+    },
+    {
+      "selection": "epoch20",
+      "group": "A4",
+      "seed": 44,
+      "epoch": 20,
+      "foreground_miou": 0.25288547166011643
+    },
+    {
+      "selection": "scheduled_best",
+      "group": "A4",
+      "seed": 44,
+      "epoch": 2,
+      "foreground_miou": 0.49419473943053455
+    }
+  ],
+  "coarse_masks": {
+    "all_candidates": [
+      200700,
+      200601,
+      200900
+    ],
+    "electric_only": [
+      200700
+    ]
+  },
+  "candidate_origin": "raw H5 semantics, not derived from XYZ",
+  "auxiliary_prior": "keep model classification inside mask and set every other prediction to Background",
+  "ignore": "exclude human 255; count predicted 255 as rejection and FN; also force Background separately",
+  "counts": "true rows 0/1/2 and prediction columns 0/1/2/255; null for undefined ratios",
+  "coverage": "assigned / all human-valid; covered_accuracy=correct / assigned; OA=correct / human-valid",
+  "information": "geometry needs coarse codes; raw networks use XYZ or XYZ-derived features at inference",
+  "model_selection": "development validation only; not an independent test",
+  "test_used": false,
+  "training": false,
+  "source_sha256": {
+    "network_predictions.py": "830382ae9544b8f72838690ed3d5e11f3de0cb0299048f219972e1b0eed0816c",
+    "run_comparison.py": "77c59bf8c3023fc8ae4b0129fce0eeabe26345186ce8ba61de34ae9a391ed88a",
+    "fair_metrics.py": "8b35ec55dbc8e65a0d43fb3304852b7a670beb0633cb651b0e67b7bbaec86b5e",
+    "geometry_replay.py": "4a970e6ae9c9bc2179c7099aa199b6fe296d6e5250e1f9f2597791610d84e71e"
+  },
+  "v10_0_sha256": {
+    "result.json": "aaa7c0ca4980d77b9ada5931dfc787532bc8aad32e1d862925792eb9b0f9c153",
+    "checkpoint_manifest.csv": "cbf1168ed67088b63da45990ec0260595fe6bc541f064a4583006fcc7f6ab3d3",
+    "epoch_metrics_g2.csv": "bbfd7e46d78143eb0f6d74d682e225fe99ea376b12e2872e10c68fc6da7c525b",
+    "g2_point_manifest.csv": "dbd78a9604d5a0140c81b839f4ff94d6dcc09e9a6d387db014df98820f595ada",
+    "baseline_run_reference.json": "ea5003e995722a9318d92c369a7997923d5dd64319fb757f1c004f644ebb5967"
+  }
+}

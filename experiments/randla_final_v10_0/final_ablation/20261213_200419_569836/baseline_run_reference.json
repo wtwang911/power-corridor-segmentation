@@ -1,0 +1,239 @@
+{
+  "reference": {
+    "baseline": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154",
+    "diagnosis": "/home/wwt/projects/power-corridor/experiments/randla_v7_5/neighborhood_consistency/20261210_214837_973136",
+    "baseline_commit": "a02dc849780623ac10c2c85b7ea438a9798ecca4",
+    "diagnosis_commit": "b71e2c69d3a7ad24c44d3437a4dde153b36e2c5e",
+    "protocol": {
+      "label_versions": {
+        "V7-A": "data/processed/pseudo_labels_v5_1/from_v5_20261205_201658_560350",
+        "V7-B": "data/processed/pseudo_labels_tasp_v4a/20261209_182616_714975",
+        "V7-C": "data/processed/pseudo_labels_tasp_v4b/20261209_182616_714975"
+      },
+      "tasp4_archive": "experiments/tasp_v4/label_generation/20261209_182616_714975",
+      "v6_reference": "experiments/randla_v6/short_train/E2_20261205_205617_903306/config.json",
+      "sampling_dir": "data/processed/sampling_v6/20261205_204923_312901",
+      "sampling_pilot_config": "experiments/randla_v6/sampling_pilot/20261205_204923_312901/config.json",
+      "split_version": "v1.0",
+      "model": {
+        "num_layers": 4,
+        "d_out": [
+          16,
+          64,
+          128,
+          256
+        ],
+        "num_classes": 3
+      },
+      "mode": "E2",
+      "ignore": 255,
+      "input": "centered XYZ",
+      "precision": "FP32",
+      "points_per_block": 4096,
+      "knn": 16,
+      "batch_size": 1,
+      "epochs": 5,
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "class_weights": null,
+      "augmentation": false,
+      "scheduler": null,
+      "dynamic_sampling": false,
+      "seed": 42,
+      "repeatability_steps": 20,
+      "cublas_workspace_config": ":4096:8",
+      "exposure_floor": {
+        "minimum_distinct_fraction": 0.01,
+        "minimum_blocks": 5
+      },
+      "selection": "maximum ALL_VAL Foreground mIoU, earliest epoch on ties",
+      "git_head": "8439c28191266b1fa52d722aaedb8eb69cdae0f2",
+      "command": [
+        "/home/wwt/.venvs/whu-randla/bin/python",
+        "-B",
+        "code/randla_weak_v7/train.py"
+      ],
+      "source_config_sha256": "05e6d7cf17c16aec85acefd94b1bae5d3d4681bb29df2c90bde90e595355cc87",
+      "torch": "2.10.0+cu126",
+      "cuda": "12.6",
+      "upstream_commit": "75adeacdb796db07e69ba990c36409c5d3ee886b",
+      "upstream_remote": "https://github.com/tsunghan-wu/RandLA-Net-pytorch.git",
+      "source_sha256": {
+        "reproducibility_check.py": "10eae199346e1d74cb069165fb667ec8d73fa247e4fac1a730a89bd1d3b54048",
+        "evaluate.py": "acda43be2f997ee1fe6703d01427a80b5f128c1397f082d027a66a395cde6893",
+        "sampling.py": "5215e7f554a33c183293dedb9a052b30de177b73ea831b5461421c46d7912639",
+        "train.py": "a0ad16bb2841a351be13decbc4e671c338a26e67ccaf26ae898c54883bdcee87",
+        "dataset.py": "932f67e7214aa94d63357ff43e6e060692d00a51c43c26a5790879ac3a5db7a7",
+        "compare_results.py": "1cdf7017828525ef129642af7d1985acacecf75c47f2d3e4b52e26f9a85eb432"
+      },
+      "reused_v6_sha256": {
+        "train.py": "a998e0acc4641f673b9cb69761ce7fc77f061d9fc3856c32abb88dddec661f46",
+        "evaluate.py": "bd54923bd628fb5bf9b686d511c05b61fe9366b6dd77f067916a7ed08a04398a",
+        "dataset.py": "03ddb4c7c60dafb2a4e346dbda0c8bf4c73eaec41d7ef8142ed4e56365f7ed1f",
+        "losses.py": "6307faaba226cf484572217f6aaad8c8b3db016819662e44ded6ab194a361986"
+      },
+      "torch_num_threads": 4,
+      "validation_scenes": [
+        "0923",
+        "1116",
+        "2428"
+      ],
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "tf32": false,
+      "pythonhashseed": "42",
+      "test_data_used": false,
+      "new_provenance": {
+        "tower": 5,
+        "line": 6
+      },
+      "split_manifest_sha256": "7aaaf738e5f686aa1f9834286450797ac289b6afc088b362841b53d28406db6f",
+      "sampling_order_sha256": "18bfb97ad68eba0a9e79546e433d6fe8fc3891e25f5d35366ed3f38c21526400",
+      "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "cudnn_version": 91002,
+      "determinism": {
+        "deterministic_algorithms": true,
+        "warn_only": false
+      }
+    },
+    "initial": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/initial_state_audit.json",
+    "labels": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/label_integrity_audit.csv",
+    "weight_manifest": "/home/wwt/projects/power-corridor/experiments/randla_v7_4/stable_bn_label_ablation/20261210_203513_745154/checkpoint_manifest.csv",
+    "historical_g2": "/home/wwt/projects/power-corridor/experiments/randla_v7_5/neighborhood_consistency/20261210_214837_973136/full_scene_metrics.csv",
+    "model_source": {
+      "42": {
+        "seed": "42",
+        "group": "P1",
+        "stage": "RAW",
+        "epoch": "5",
+        "kind": "epoch",
+        "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_42/M2/epoch_005.pt",
+        "sha256": "a59d4bc8a7977396dcebcfecd28cdf1c0a9e9a9e16b5c0f77fdc6bda2fa3cd2a",
+        "reused": "True"
+      },
+      "43": {
+        "seed": "43",
+        "group": "P1",
+        "stage": "RAW",
+        "epoch": "5",
+        "kind": "epoch",
+        "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_43/M2/epoch_005.pt",
+        "sha256": "30b2f803fc2a305b5fc999725c3eac874e2d92ab58c0b951d164af28c42d9523",
+        "reused": "True"
+      },
+      "44": {
+        "seed": "44",
+        "group": "P1",
+        "stage": "RAW",
+        "epoch": "5",
+        "kind": "epoch",
+        "path": "/home/wwt/projects/power-corridor/experiments/randla_v7_3/bn_momentum_ablation/20261210_191335_991232/seed_44/M2/epoch_005.pt",
+        "sha256": "9ce38d53df521a41013279d6d9fca8250b9a7a8732d952a95007e7be1b974d19",
+        "reused": "True"
+      }
+    },
+    "validation_inputs": {
+      "0923": {
+        "raw": "ad10c914c7ddf80be6130c7b3991d6f6488ac8558894c362d548d8e279d3bd29",
+        "fine": "28ba89f8e4cd8a726e2f5a9ef4a3292b269bb8561906f08cb38fa8f153ddb42d"
+      },
+      "1116": {
+        "raw": "39ed117f930023f88d88b1708b3810ce526013d40db624d59fe57d55de18343f",
+        "fine": "d6143f10fea1e59c27c964e595515e0f4afdb3678bebb2e67f129f4ca6f8fc22"
+      },
+      "2428": {
+        "raw": "0d595771878534b22f5d773496e50a1558ea69c6ac9b30a90d12471f3268c658",
+        "fine": "e15be9670f10f5fbddc1f4d89f1e5358d01f0aa3cca6f6a6f6ac38599f1d9e74"
+      }
+    },
+    "plans": {
+      "0923": {
+        "G0_G1": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_0923_G0_G1.npz",
+          "indices_sha256": "5cf6a2c0c0ff578c66c176e6f015102d9463012e338fd1031f0085ec8f096b3b",
+          "sha256": "f2fa4d7a87f54983410f9d5fa264e4771e7a196d2968c47447a7635a595de226"
+        },
+        "full_scene": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_0923_full_scene.npz",
+          "indices_sha256": "170b8ad27dc9bf7b7923438897f3477cb02797388f89d4c417b11d8df71dfa1b",
+          "sha256": "59b472793e2c4e122783920f264007cd4da4a71d8a86ec3e6524d260a628dfd0"
+        }
+      },
+      "1116": {
+        "G0_G1": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_1116_G0_G1.npz",
+          "indices_sha256": "ac106632ee136120324088a87f1dddb9bc951e07224ae480bc905835a42bfe5f",
+          "sha256": "39830b1a3e7166615bfff6f9412ce324ff8e4f8a72ae3f28c0adebae14e3b95c"
+        },
+        "full_scene": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_1116_full_scene.npz",
+          "indices_sha256": "fd01e8ffbe5b5b100858583ffcc716dfe34b3a3552f05c9a6eb6743fec3d6564",
+          "sha256": "b7cc6fbe16b23f4cd86dcc27e22c70b8cc14ef36eebe6f251569f7b0f8d149ff"
+        }
+      },
+      "2428": {
+        "G0_G1": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_2428_G0_G1.npz",
+          "indices_sha256": "2dd2a26f9d121a5d57a1572fbd0c2e4503426d3f0213ba1071d6cffb156df342",
+          "sha256": "bc2425ff2a8a478625f32a775869e1e8bc4b4b8cb7f1be46d510b6bee9edcfbb"
+        },
+        "full_scene": {
+          "path": "/home/wwt/projects/power-corridor/data/processed/inference_v7_5/20261210_214837_973136/plan_2428_full_scene.npz",
+          "indices_sha256": "e69ea8d43b88eec1a5dad55ca78a77a8d6e6647cdffb9bf8a7fec46b95cbf376",
+          "sha256": "88091a384eb9ccd7640524fddbdcf6e5125b038e52037b99eac6a14573b93e1c"
+        }
+      }
+    }
+  },
+  "groups": {
+    "A1": {
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_0/long_training_sampling/20261212_231725_724483",
+      "role": "L0",
+      "tag": "randla-v9.0-long-training",
+      "commit": "32f148f986785146e603e32aea5742dfc5228102",
+      "hashes": {
+        "config.json": "a2c2534715cd73a97ca1a0b6d6789cc24497ade08d421cee907e138e0b6b0e3b",
+        "result.json": "51e4f42e2ced6b77c29483a5372123475bae282b8e3cb9f894e051331e2c93a5",
+        "training_history.csv": "07f49f7503054e3c55feea83dea414010b36c9c4b8cdfec77e86ab5d66813d5f",
+        "classwise_training_loss.csv": "2934ecdf325e9e407af83ce236881a332162290acb0b116aff10ff4549e4f327",
+        "epoch_metrics_g2.csv": "7c698c74e0268a22688afd272cb4cebca5654481368503bda1e34fac597a022b",
+        "epoch_metrics_g0.csv": "4b282e2c33076732d6fea9451445addc43a01be7565b3a912566c3be88c47930",
+        "verification_audit.json": "e94117783afe3719e6232146a694f6361bb1b5b9a09c92d7547c7c72ee17a6db"
+      }
+    },
+    "A2": {
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_weak_v9_2/confidence_loss_ablation/20261213_153926_081583",
+      "role": "C1",
+      "tag": "randla-v9.2-confidence-loss",
+      "commit": "b8df65482be074f16829fa2ba36bc9555b30e13e",
+      "hashes": {
+        "config.json": "dfea0e7681e671523e441c9a8bf57fbf1a5cb98bce7fcaecfeadf966a6d9f1fe",
+        "result.json": "c3ded5b7cf75eaf048a15d5f9ff03f876752254ff1071f79ca6135ee9839e3de",
+        "training_history.csv": "4a15dbf0c3bc9f87d4a9203d2b4636c4a101f30f69e18ecbec4e599aeb8bcd34",
+        "classwise_training_loss.csv": "e6ba7477308f66ca498243e95717b64c12fe59160487c5fd1dfe3c51a79fe0d6",
+        "epoch_metrics_g2.csv": "2bb50bb51d82d59a988c2fbcd282f1903597221fce46140e89eb1a5dc3ff2ba8",
+        "epoch_metrics_g0.csv": "72df910b9ee97c7d0e79eb0b6f657ebc7e76a90c81749ca4bb1df2c4f95e9e27",
+        "verification_audit.json": "06d0f8fad1bcd67e4493d9cc6fc1aaabae0447d6a6600b04b9912756159d3b8a"
+      }
+    },
+    "A3": {
+      "path": "/home/wwt/projects/power-corridor/experiments/randla_geo_v9_3/long_geometry_ablation/20261213_185327_694189",
+      "role": "M1",
+      "tag": "randla-v9.3-long-geometry",
+      "commit": "ac711ea9d3137cb3b797d6b02cc1a21d9e3775b7",
+      "hashes": {
+        "config.json": "d8cfc1c80a518beb590dc1ab6f76faeab7719885689bbb7412ad0dff54893875",
+        "result.json": "2e19c6032ef7e61f10998fa5e223060cdb67c871caec080862a4a0d63124975e",
+        "training_history.csv": "08eb2cae6176edb20bc474685fa260c2cad82949d4b253c2261c72834c1811b4",
+        "classwise_training_loss.csv": "05d9cce80d3ce13a450bad64f46cd06ac7445505f145361b74f6d0164137dc9d",
+        "epoch_metrics_g2.csv": "653d644203e6b40121324c8ec65856e194c2f0dbb3e8bee119a60257b39a0022",
+        "epoch_metrics_g0.csv": "24224dc917f3cb77a2810eeb7f2eb66839f2933a41ccb5de0348af696ba82fd2",
+        "verification_audit.json": "36d912bd7476822f0fe0a68c214db5bcaf1abf2ed2f4de790d20346a51a891ab"
+      }
+    }
+  },
+  "weights": 180,
+  "order_sha256": "852704098aa2f588f43f79b3206dad88cbf3e181cc611f7c3ac91a822b65d7f8",
+  "P0_tag": "randla-v7.4-stable-bn-label-ablation",
+  "sampling_plan_sha256": "7fdabf44145d539ab8e61efb6d8055a3e2f85e5325ba1b5a5e1ec604ce91694c"
+}
